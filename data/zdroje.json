@@ -2075,6 +2075,14 @@
    "velky": "img/zdroje/130-5_s357_velky.jpg",
    "vyrez_soubor": "n130-5-s357-pag707-1783-08-23-joannes-syn-tobiase-bitnara-tkalce-nizka-srbska-c26.jpg"
   },
+  "130-5|394": {
+   "signatura": "130-5",
+   "snimek": 394,
+   "url": "https://aron.vychodoceskearchivy.cz/apu/f895f8aa-2abe-4ebb-8520-fd9ad10ac8f0/dao/f895f8aa-2abe-4ebb-8520-fd9ad10ac8f0/file/bacd956e-7cfe-4e9b-b5d7-b7e7b34c5784",
+   "vyrez": "celá strana",
+   "nahled": "img/zdroje/130-5_s394.jpg",
+   "velky": "img/zdroje/130-5_s394_velky.jpg"
+  },
   "130-5|44": {
    "signatura": "130-5",
    "snimek": 44,
@@ -2145,6 +2153,30 @@
    "velky": "img/zdroje/130-7420_s044_velky.jpg",
    "vyrez_soubor": "maroul-josef-1874-index-130-7420-s44.jpg"
   },
+  "130-7423|11": {
+   "signatura": "130-7423",
+   "snimek": 11,
+   "url": "https://aron.vychodoceskearchivy.cz/apu/4c6bed76-57f7-4258-9055-888edf66c911/dao/4c6bed76-57f7-4258-9055-888edf66c911/file/5c78b256-f69d-46fa-b681-d95eedea9475",
+   "vyrez": "celá strana",
+   "nahled": "img/zdroje/130-7423_s011.jpg",
+   "velky": "img/zdroje/130-7423_s011_velky.jpg"
+  },
+  "130-7423|12": {
+   "signatura": "130-7423",
+   "snimek": 12,
+   "url": "https://aron.vychodoceskearchivy.cz/apu/4c6bed76-57f7-4258-9055-888edf66c911/dao/4c6bed76-57f7-4258-9055-888edf66c911/file/1b4b3220-eb71-469c-bb08-35a5705898b8",
+   "vyrez": "celá strana",
+   "nahled": "img/zdroje/130-7423_s012.jpg",
+   "velky": "img/zdroje/130-7423_s012_velky.jpg"
+  },
+  "130-7423|14": {
+   "signatura": "130-7423",
+   "snimek": 14,
+   "url": "https://aron.vychodoceskearchivy.cz/apu/4c6bed76-57f7-4258-9055-888edf66c911/dao/4c6bed76-57f7-4258-9055-888edf66c911/file/355a1d5a-0220-4496-8419-3120a6aee32b",
+   "vyrez": "celá strana",
+   "nahled": "img/zdroje/130-7423_s014.jpg",
+   "velky": "img/zdroje/130-7423_s014_velky.jpg"
+  },
   "130-7423|5": {
    "signatura": "130-7423",
    "snimek": 5,
@@ -2162,6 +2194,14 @@
    "nahled": "img/zdroje/130-7423_s008.jpg",
    "velky": "img/zdroje/130-7423_s008_velky.jpg",
    "vyrez_soubor": "z130-7423-s8-pag8-1849-03-06-jan-hruby-vymenkar-c52-60-let.jpg"
+  },
+  "130-7423|9": {
+   "signatura": "130-7423",
+   "snimek": 9,
+   "url": "https://aron.vychodoceskearchivy.cz/apu/4c6bed76-57f7-4258-9055-888edf66c911/dao/4c6bed76-57f7-4258-9055-888edf66c911/file/909b8cbc-c334-4771-a057-a6545a5b68d3",
+   "vyrez": "celá strana",
+   "nahled": "img/zdroje/130-7423_s009.jpg",
+   "velky": "img/zdroje/130-7423_s009_velky.jpg"
   },
   "14-4|55": {
    "signatura": "14-4",

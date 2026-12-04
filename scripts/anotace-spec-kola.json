@@ -3623,6 +3623,755 @@
    ],
    "plyne": "V rejstříku zemřelých 1785–1833 (130-44, s. 95) je sice nadpis „Lit. K:“, ale pod ním jsou od roku 1785 jen příjmení na P (Prausner, Paul, Pichtel…). Obsah písmena K sem nikdo nepopsal. Úmrtí Jana Klimše z č. 5 v letech 1785–1833 proto v tomto rejstříku pod K nelze dohledat.",
    "plyne_v_obrazku": true
+  },
+  {
+   "key": "CDIAL-201-4a-564|27",
+   "src": "img/zdroje/CDIAL-201-4a-564_s027_velky.jpg",
+   "crop": [
+    40,
+    880,
+    1000,
+    1140
+   ],
+   "entry": [
+    90,
+    1000,
+    890,
+    1088
+   ],
+   "marks": [
+    {
+     "box": [
+      95,
+      1003,
+      205,
+      1050
+     ],
+     "lat": "Decembris 11 11",
+     "cs": "narozena i pokřtěna 11. prosince (1842)"
+    },
+    {
+     "box": [
+      208,
+      1008,
+      258,
+      1048
+     ],
+     "lat": "32",
+     "cs": "dům č. 32"
+    },
+    {
+     "box": [
+      260,
+      1003,
+      425,
+      1060
+     ],
+     "lat": "Barbara Catharina binominis",
+     "cs": "Barbora Kateřina (dvě jména)"
+    },
+    {
+     "box": [
+      548,
+      1003,
+      692,
+      1030
+     ],
+     "lat": "Theodorus Onyskow Czolij",
+     "cs": "otec Fedir Čolij, řečený Onyskův"
+    },
+    {
+     "box": [
+      548,
+      1028,
+      692,
+      1088
+     ],
+     "lat": "Maria Onyskow Rogutów filia",
+     "cs": "matka (Anna/)Marie, dcera Onyska Roguta"
+    },
+    {
+     "box": [
+      730,
+      1003,
+      885,
+      1050
+     ],
+     "lat": "Theodorus Czolij Stefaniszyn, Maria Danitowa",
+     "cs": "kmotři"
+    },
+    {
+     "box": [
+      730,
+      1050,
+      885,
+      1085
+     ],
+     "lat": "Obstetrix Pelagia Rogut",
+     "cs": "porodní bába Pelagie Rogutová (babička dítěte)"
+    }
+   ],
+   "plyne": "„Onyskow“ tu není samostatné příjmení, ale přízvisko podle Onysyma (Onyska) Roguta: nese ho jeho dcera i zeť Fedir Čolij z domu č. 32 v Brjuchovyčích. Rodina Onyskivů v Brjuchovyčích tedy existovala, s Marií Onyskivnou z Mereščiva (1881) ji ale nic v tomto svazku nespojuje.",
+   "title": "Křest Barbory Kateřiny Čolijové – Brjuchovyči č. 32, 11. 12. 1842",
+   "zdroj": "ЦДІАЛ (CDIAL) f. 201, op. 4a, spr. 564, snímek 27, levá strana"
+  },
+  {
+   "key": "CDIAL-201-4a-564|39",
+   "src": "img/zdroje/CDIAL-201-4a-564_s039_velky.jpg",
+   "crop": [
+    990,
+    690,
+    1960,
+    900
+   ],
+   "entry": [
+    1005,
+    758,
+    1795,
+    885
+   ],
+   "marks": [
+    {
+     "box": [
+      1005,
+      762,
+      1100,
+      845
+     ],
+     "lat": "8. 8. марта 1849",
+     "cs": "narozen i pokřtěn 8. března 1849"
+    },
+    {
+     "box": [
+      1118,
+      812,
+      1182,
+      852
+     ],
+     "lat": "54",
+     "cs": "dům č. 54"
+    },
+    {
+     "box": [
+      1180,
+      778,
+      1292,
+      818
+     ],
+     "lat": "Іванъ",
+     "cs": "Ivan"
+    },
+    {
+     "box": [
+      1440,
+      758,
+      1578,
+      800
+     ],
+     "lat": "Петро Андрейковъ",
+     "cs": "otec Petro Andrejkiv",
+     "nejiste": true
+    },
+    {
+     "box": [
+      1440,
+      796,
+      1578,
+      822
+     ],
+     "lat": "и Олена донька Павла",
+     "cs": "matka Olena, dcera Pavla"
+    },
+    {
+     "box": [
+      1440,
+      818,
+      1578,
+      885
+     ],
+     "lat": "и Марії Ми-ковихъ обыв. зъ Мерищова",
+     "cs": "a Marie Mi?kových, obyvatel z Mereščiva",
+     "nejiste": true
+    },
+    {
+     "box": [
+      1640,
+      762,
+      1790,
+      850
+     ],
+     "lat": "Дмитро Задорожный, Евфросина Василишина",
+     "cs": "kmotři",
+     "nejiste": true
+    }
+   ],
+   "plyne": "Jediné místo v celém svazku 564, kde se objeví příjmení začínající „Mi-“ u rodiny z Mereščiva. Druhá část slova na novém řádku čtu „-ковихъ“ (Mikových/Mykových), ne „-шковихъ“; Miškiv to podle písma spíš není. Jen stopa do otevřených otázek, nic do stromu.",
+   "title": "Křest Ivana Andrejkova – Brjuchovyči č. 54, 8. 3. 1849 (matka z Mereščiva)",
+   "zdroj": "ЦДІАЛ (CDIAL) f. 201, op. 4a, spr. 564, snímek 39, pravá strana"
+  },
+  {
+   "key": "CDIAL-201-4a-568|296",
+   "src": "img/zdroje/CDIAL-201-4a-568_s296_velky.jpg",
+   "crop": [
+    1040,
+    800,
+    1960,
+    1180
+   ],
+   "entry": [
+    1060,
+    845,
+    1900,
+    1112
+   ],
+   "title": "Sňatek Jana Olejnyka a Julie Myszkówové z Borščova – Mereščiv, 13. 2. 1876",
+   "zdroj": "ЦДІАЛ (CDIAL) f. 201, op. 4a, spr. 568, snímek 296, pravá strana (výtah oddaných filiálky Meryszczów 1876, Tom III, pag. 13)",
+   "marks": [
+    {
+     "box": [
+      1065,
+      850,
+      1112,
+      1007
+     ],
+     "lat": "die 13. Februarii 1876",
+     "cs": "sňatek 13. února 1876"
+    },
+    {
+     "box": [
+      1119,
+      925,
+      1152,
+      990
+     ],
+     "lat": "72/45",
+     "cs": "čísla domů 72/45"
+    },
+    {
+     "box": [
+      1152,
+      845,
+      1270,
+      1043
+     ],
+     "lat": "Joannes Olejnik coelebs Stephani Olejnik et Eudoxiae Joannis Wasylczyn rustici Meryszczoviensis filius",
+     "cs": "ženich Jan Olejnyk, svobodný, syn Štěpána Olejnyka a Eudokie, dcery Jana Vasylčyna, rolníků z Mereščiva",
+     "nejiste": true
+    },
+    {
+     "box": [
+      1310,
+      943,
+      1350,
+      975
+     ],
+     "lat": "34",
+     "cs": "ženichovi 34 let"
+    },
+    {
+     "box": [
+      1413,
+      849,
+      1512,
+      906
+     ],
+     "lat": "Iulia coelebs Simeonis",
+     "cs": "nevěsta Julie, svobodná, dcera Šimona"
+    },
+    {
+     "box": [
+      1413,
+      904,
+      1512,
+      940
+     ],
+     "lat": "Myszków",
+     "cs": "Myszków = Myškiv/Miškiv? (příjmení otce)"
+    },
+    {
+     "box": [
+      1413,
+      938,
+      1512,
+      995
+     ],
+     "lat": "et Annae Simeonis Łabinski(?)",
+     "cs": "a Anny, dcery Šimona Łabinského(?)",
+     "nejiste": true
+    },
+    {
+     "box": [
+      1413,
+      993,
+      1512,
+      1043
+     ],
+     "lat": "rustici e Borszów filia",
+     "cs": "rolníků z Borščova (Борщів)"
+    },
+    {
+     "box": [
+      1570,
+      948,
+      1615,
+      980
+     ],
+     "lat": "30",
+     "cs": "nevěstě 30 let (nar. asi 1846)"
+    },
+    {
+     "box": [
+      1660,
+      863,
+      1760,
+      980
+     ],
+     "lat": "Basilius Grodzik et Daniel Pryjma",
+     "cs": "svědci Vasyl Hrodzyk a Danylo Pryjma"
+    },
+    {
+     "box": [
+      1220,
+      1052,
+      1875,
+      1110
+     ],
+     "lat": "Sponsa produxit testimonium baptismale dd. Borszów die 24. Januarii 1876 Nro 15",
+     "cs": "nevěsta předložila křestní list z Borščova ze 24. 1. 1876, č. 15"
+    }
+   ],
+   "plyne": "První výskyt příjmení Myszków (Мишків = Miškiv?) ve všech dosud čtených výtazích Mereščiva a Brjuchovyčů. Nevěsta Julie (*asi 1846) pochází z Borščova u Přemyšlan, ne z Mereščiva, a vdává se za Jana Olejnyka. Nic ji nespojuje s Bartolomějem Miškivem (*1871) – může jít o příbuzenstvo (Borščiv sousedí s Mereščivem), ale je to jen stopa: do stromu se nezapisuje, patří do otevřených otázek. Další krok: křty Borščova (ř.-kat. farnost, CDIAL fond 201) kolem 1846 a 1871."
+  },
+  {
+   "key": "130-5|394",
+   "src": "img/zdroje/130-5_s394_velky.jpg",
+   "crop": [
+    1040,
+    560,
+    1900,
+    712
+   ],
+   "entry": [
+    1050,
+    570,
+    1890,
+    705
+   ],
+   "title": "Sňatek Jana Klimše ze Suchého Dolu a Kateřiny Šedé – Police, 13. 11. 1758",
+   "zdroj": "SOA Hradec Králové, Sbírka matrik, sign. 130-5 (Police, O), snímek 394, pravá strana (pag. 39), listopad 1758",
+   "marks": [
+    {
+     "box": [
+      1055,
+      575,
+      1100,
+      625
+     ],
+     "lat": "13",
+     "cs": "13. (listopadu 1758)"
+    },
+    {
+     "box": [
+      1085,
+      572,
+      1190,
+      602
+     ],
+     "lat": "Ex Suchodol",
+     "cs": "ze Suchého Dolu"
+    },
+    {
+     "box": [
+      1360,
+      600,
+      1780,
+      630
+     ],
+     "lat": "honestus Adolescens Joannes legitimus Filius",
+     "cs": "poctivý mládenec Jan, manželský syn"
+    },
+    {
+     "box": [
+      1085,
+      625,
+      1235,
+      655
+     ],
+     "lat": "Joannis Klimesch",
+     "cs": "Jana Klimše"
+    },
+    {
+     "box": [
+      1240,
+      625,
+      1780,
+      655
+     ],
+     "lat": "cum honesta Anicilla Catharina superstite legitima",
+     "cs": "s poctivou pannou Kateřinou, pozůstalou manželskou"
+    },
+    {
+     "box": [
+      1085,
+      650,
+      1320,
+      680
+     ],
+     "lat": "Filia post defunctum Adam Seda",
+     "cs": "dcerou po zemřelém Adamu Šedovi",
+     "nejiste": true
+    },
+    {
+     "box": [
+      1315,
+      650,
+      1780,
+      700
+     ],
+     "lat": "coram Testibus Joanne Matiegek & Wenceslao Matiegek & Catharina Krazkin",
+     "cs": "před svědky Janem a Václavem Matějkovými a Kateřinou Krázkovou(?)",
+     "nejiste": true
+    }
+   ],
+   "plyne": "Jediný sňatek ženicha jménem Jan Klimeš (Klimš) v polické oddací matrice 1757–1764 (snímky 391–413 čteny celé). Otec ženicha se také jmenuje Jan. Rozina Klimšová (*asi 1762), matka Josefa (1797) a Václava Martina (1799) Winterových, je v křtu 1799 zapsána jako „dcera Jana Klimše z č. 5 polického panství“ – tento pár (sňatek 1758) by jí věkem odpovídal, ale před rokem 1770 se čísla domů nepsala a Klimšů je na panství více (Václav Klimeš ze Suchého Dolu, Jiří Klimeš z Ravně). Je to jen kandidát: do stromu se nezapisuje, patří do otevřené otázky q-hruby-ventr-predci. Další krok: křest Rosiny Klimšové kolem 1759–1765 (index 130-42, lit. K / matrika 130-5) s rodiči Jan × Kateřina."
+  },
+  {
+   "key": "130-7423|9",
+   "src": "img/zdroje/130-7423_s009_velky.jpg",
+   "crop": [
+    990,
+    592,
+    1680,
+    700
+   ],
+   "entry": [
+    1010,
+    612,
+    1650,
+    694
+   ],
+   "title": "Úmrtí Franze Klimesche, podruha – Ledhuje č. 4, 26. 3. 1851",
+   "zdroj": "SOA Hradec Králové, Sbírka matrik, sign. 130-7423 (Ledhuje, Z 1842–1922), snímek 9, pravá strana, rok 1851",
+   "marks": [
+    {
+     "box": [
+      1026,
+      614,
+      1150,
+      692
+     ],
+     "lat": "26. März … gestorben, 28. früh 8 Uhr begraben",
+     "cs": "zemřel 26. března 1851, pohřben 28. 3. ráno",
+     "nejiste": true
+    },
+    {
+     "box": [
+      1148,
+      622,
+      1180,
+      662
+     ],
+     "lat": "4",
+     "cs": "dům č. 4"
+    },
+    {
+     "box": [
+      1183,
+      617,
+      1318,
+      642
+     ],
+     "lat": "Franz Klimesch",
+     "cs": "František Klimeš (Klimš)"
+    },
+    {
+     "box": [
+      1316,
+      617,
+      1378,
+      642
+     ],
+     "lat": "Inwohner",
+     "cs": "podruh (nájemník bez vlastního domu)"
+    },
+    {
+     "box": [
+      1183,
+      640,
+      1518,
+      658
+     ],
+     "lat": "versehen und begraben von Peter Hüßel Cooperator",
+     "cs": "zaopatřen a pohřben kaplanem Petrem Hüßelem"
+    },
+    {
+     "box": [
+      1592,
+      618,
+      1625,
+      646
+     ],
+     "lat": "71",
+     "cs": "71 let (nar. asi 1780)"
+    }
+   ],
+   "plyne": "Klimšové v Ledhujích v polovině 19. století skutečně žili. František (*asi 1780) je o generaci mladší než Rozina Klimšová (*asi 1762) – mohl by být její bratr nebo synovec, ale zápis rodiče neuvádí. Do stromu se nezapisuje; je to jen stopa k rodině Jana Klimše (otevřená otázka q-hruby-ventr-predci)."
+  },
+  {
+   "key": "130-7423|11",
+   "src": "img/zdroje/130-7423_s011_velky.jpg",
+   "crop": [
+    990,
+    940,
+    1680,
+    1012
+   ],
+   "entry": [
+    1010,
+    952,
+    1650,
+    1006
+   ],
+   "title": "Úmrtí Jakoba Klimesche, podruha – Ledhuje č. 53, 11. 2. 1855",
+   "zdroj": "SOA Hradec Králové, Sbírka matrik, sign. 130-7423 (Ledhuje, Z 1842–1922), snímek 11, pravá strana, rok 1855",
+   "marks": [
+    {
+     "box": [
+      1020,
+      955,
+      1150,
+      1004
+     ],
+     "lat": "11. Febr. früh … gestorben, 13. früh 10 Uhr begraben",
+     "cs": "zemřel 11. února 1855, pohřben 13. 2.",
+     "nejiste": true
+    },
+    {
+     "box": [
+      1150,
+      960,
+      1186,
+      1000
+     ],
+     "lat": "53",
+     "cs": "dům č. 53"
+    },
+    {
+     "box": [
+      1198,
+      955,
+      1300,
+      980
+     ],
+     "lat": "Jakob Klimesch",
+     "cs": "Jakub Klimeš (Klimš)"
+    },
+    {
+     "box": [
+      1298,
+      955,
+      1360,
+      980
+     ],
+     "lat": "Inwohner",
+     "cs": "podruh"
+    },
+    {
+     "box": [
+      1198,
+      978,
+      1512,
+      1004
+     ],
+     "lat": "versehen und begraben von Aemilian Kolář Cooperator",
+     "cs": "zaopatřen a pohřben kaplanem Emiliánem Kolářem"
+    },
+    {
+     "box": [
+      1602,
+      958,
+      1640,
+      990
+     ],
+     "lat": "76",
+     "cs": "76 let (nar. asi 1779)"
+    }
+   ],
+   "plyne": "Druhý Klimeš v Ledhujích, vrstevník Františka (č. 4, †1851). Oba mohou být sourozenci Rozininy generace o něco mladší (Rozina *asi 1762), ale matrika rodiče neuvádí. Pouze stopa, do stromu se nic nezapisuje."
+  },
+  {
+   "key": "130-7423|12",
+   "src": "img/zdroje/130-7423_s012_velky.jpg",
+   "crop": [
+    60,
+    548,
+    980,
+    640
+   ],
+   "entry": [
+    80,
+    556,
+    975,
+    632
+   ],
+   "title": "Úmrtí Wenzla Wintera, výměnkáře – Ledhuje č. 45, 28. 5. 1855",
+   "zdroj": "SOA Hradec Králové, Sbírka matrik, sign. 130-7423 (Ledhuje, Z 1842–1922), snímek 12, levá strana, rok 1855",
+   "marks": [
+    {
+     "box": [
+      94,
+      560,
+      196,
+      628
+     ],
+     "lat": "28. Mai nachmittags 5 Uhr gestorben, 30. früh 8 Uhr begraben",
+     "cs": "zemřel 28. května 1855 odpoledne, pohřben 30. 5.",
+     "nejiste": true
+    },
+    {
+     "box": [
+      196,
+      572,
+      242,
+      612
+     ],
+     "lat": "45",
+     "cs": "dům č. 45"
+    },
+    {
+     "box": [
+      244,
+      560,
+      440,
+      586
+     ],
+     "lat": "Wenzl Winter Ausgedinger",
+     "cs": "Václav Winter, výměnkář"
+    },
+    {
+     "box": [
+      244,
+      585,
+      475,
+      626
+     ],
+     "lat": "versehen von Victor Muníček Coop., begraben von Aemilian Kolář Cooperator",
+     "cs": "zaopatřil kaplan Viktor Muníček, pohřbil kaplan Emilián Kolář"
+    },
+    {
+     "box": [
+      565,
+      568,
+      602,
+      600
+     ],
+     "lat": "89",
+     "cs": "89 let (nar. asi 1766)"
+    },
+    {
+     "box": [
+      670,
+      560,
+      968,
+      604
+     ],
+     "lat": "Laut Todtenbeschauzettel vom 29. Mai 1855, N. Exh. 260, an Altersschwäche",
+     "cs": "podle ohledacího listu z 29. 5. 1855 (č. 260): sešlost věkem"
+    }
+   ],
+   "plyne": "Dům č. 45 je dům Winterů: 1819 se zde ženil František Winter, „syn Václava Wintra z č. 45“, 1826 zde hospodaří Josef Winter a 1856 zde bydlí František. Výměnkář Václav Winter z č. 45 je proto vážný kandidát na Františkova otce Václava (manžel Rosiny/Marie Anny Klimšové). Věk ale nesedí přesně: ženich z roku 1793 měl 33 let (nar. asi 1760), tady 89 let (nar. asi 1766). Rodiče ani manželka zapsáni nejsou. Datum úmrtí proto do stromu nezapisuji; je v otevřené otázce q-hruby-ventr-predci."
+  },
+  {
+   "key": "130-7423|14",
+   "src": "img/zdroje/130-7423_s014_velky.jpg",
+   "crop": [
+    40,
+    1150,
+    990,
+    1296
+   ],
+   "entry": [
+    60,
+    1160,
+    980,
+    1292
+   ],
+   "title": "Úmrtí Josefa Wintera, krejčího – Ledhuje č. 45, 21. 10. 1857",
+   "zdroj": "SOA Hradec Králové, Sbírka matrik, sign. 130-7423 (Ledhuje, Z 1842–1922), snímek 14, levá strana, rok 1857",
+   "marks": [
+    {
+     "box": [
+      80,
+      1162,
+      204,
+      1250
+     ],
+     "lat": "d. 21. Octbr 10 Uhr früh gestorben, d. 23. Octbr begraben",
+     "cs": "zemřel 21. října 1857 ráno, pohřben 23. 10."
+    },
+    {
+     "box": [
+      204,
+      1165,
+      246,
+      1205
+     ],
+     "lat": "45",
+     "cs": "dům č. 45"
+    },
+    {
+     "box": [
+      258,
+      1166,
+      410,
+      1200
+     ],
+     "lat": "Josef Winter",
+     "cs": "Josef Winter"
+    },
+    {
+     "box": [
+      408,
+      1166,
+      520,
+      1200
+     ],
+     "lat": "Schneider",
+     "cs": "krejčí"
+    },
+    {
+     "box": [
+      258,
+      1198,
+      520,
+      1286
+     ],
+     "lat": "aus Ledhuj, versehen von Aemilian Kolář Coop. und begraben von mir Victor Muníček Coop.",
+     "cs": "z Ledhují, zaopatřil kaplan Emilián Kolář, pohřbil kaplan Viktor Muníček"
+    },
+    {
+     "box": [
+      632,
+      1168,
+      682,
+      1202
+     ],
+     "lat": "60",
+     "cs": "60 let (nar. asi 1797)"
+    },
+    {
+     "box": [
+      745,
+      1168,
+      962,
+      1290
+     ],
+     "lat": "Laut Todtenbeschauzettel vom 22. Octbr 1857 N. E. 182, an der Ruhr im Verlaufe der chronischen Lungen…",
+     "cs": "podle ohledacího listu z 22. 10. 1857 (č. 182): úplavice v průběhu chronické plicní nemoci",
+     "nejiste": true
+    }
+   ],
+   "plyne": "Věk 60 let přesně odpovídá Josefovi, synovi Václava Wintera a Rosiny Klimšové, pokřtěnému 11. 4. 1797 v Ledhujích č. 26 (130-17 snímek 30). Dům č. 45 je rodinný dům Winterů (1819 Václav, 1826 Josef s dcerou Marií, 1855 výměnkář Václav). Jde o velmi pravděpodobnou shodu, ale zápis neuvádí rodiče, takže úmrtí do stromu nezapisuji. Zajímavost: Josef byl krejčí (Schneider), ne tkadlec jako otec a bratr František."
   }
  ]
 }
