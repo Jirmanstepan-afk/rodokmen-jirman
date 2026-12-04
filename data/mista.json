@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-04",
   "timezone": "Europe/Helsinki",
   "note": "Souřadnice obcí a částí obcí, ne čísla domů. Zdroj u každého místa. Nic se nedomýšlí: nezamčená nebo nejistě čtená místa jsou v unplaced_rules a na mapě jen v seznamu bez bodu.",
   "places": [
@@ -901,13 +901,18 @@
     },
     {
       "id": "merescev",
-      "name": "Mereščev (Meryszczów)",
+      "name": "Mereščiv (Meryszczów)",
       "aliases": [
         "Mereščev (Meryszczów)",
         "Mereščev",
         "Meryszczów",
         "Мерещів",
-        "Meteščev"
+        "Meteščev",
+        "Mereščiv",
+        "Mereščov",
+        "Mereščově",
+        "Mereshiv",
+        "Mereshchiv"
       ],
       "type": "ves",
       "admin": "Lvovská oblast (1931: pow. Przemyślany, woj. tarnopolskie)",
@@ -982,7 +987,9 @@
         "Kimirz",
         "Kimir",
         "Кимир",
-        "Kymyr"
+        "Kymyr",
+        "Kemer",
+        "Kemr"
       ],
       "type": "ves",
       "admin": "Lvovská oblast (do 1939: pow. Przemyślany)",
@@ -995,6 +1002,156 @@
         "wikidata": "Q4220678"
       },
       "note": "Německá kolonie (kolonisté Spadt, Leicht, Treffler, Semmer, Grün aj.), ř.-kat. farnost Świrz; asi 7 km od Meryszczówa."
+    },
+    {
+      "id": "brjuchovici",
+      "name": "Brjuchovyči (Брюховичі)",
+      "aliases": [
+        "Brjuchovyči",
+        "Брюховичі",
+        "Brzuchowice",
+        "Bruchoviči",
+        "Bzuchovice",
+        "Brúchovice",
+        "Briukhovichi"
+      ],
+      "type": "ves",
+      "admin": "Lvovská oblast, dříve okres Peremyšljany (ne lvovské předměstí téhož jména)",
+      "country": "UA",
+      "lat": 49.585555555556,
+      "lon": 24.577777777778,
+      "source": {
+        "label": "Wikidata Q4097486 (souřadnice P625)",
+        "url": "https://www.wikidata.org/wiki/Q4097486",
+        "wikidata": "Q4097486"
+      },
+      "note": "Ves u Přemyšlan, sousedí s Mereščivem. V rodinných dokladech je psána různě (Bruchoviči, Brzuchowice /Polsko/, Bzuchovice, Brúchovice). Není to předměstí Lvova Q867900."
+    },
+    {
+      "id": "jizbice",
+      "name": "Jizbice u Náchoda",
+      "aliases": [
+        "Jizbice",
+        "Jizbice u Náchoda",
+        "Jizbici"
+      ],
+      "type": "část města Náchod",
+      "admin": "okres Náchod",
+      "country": "CZ",
+      "lat": 50.3914,
+      "lon": 16.1936,
+      "source": {
+        "label": "Wikidata Q12024978 (souřadnice P625)",
+        "url": "https://www.wikidata.org/wiki/Q12024978",
+        "wikidata": "Q12024978"
+      },
+      "note": "Část Náchoda, ne stejnojmenná obec v okrese Nymburk (Q1378609)."
+    },
+    {
+      "id": "bozanov",
+      "name": "Božanov",
+      "aliases": [
+        "Božanov"
+      ],
+      "type": "obec",
+      "admin": "okres Náchod",
+      "country": "CZ",
+      "lat": 50.526809817328,
+      "lon": 16.365377192107,
+      "source": {
+        "label": "Wikidata Q896365 (souřadnice P625)",
+        "url": "https://www.wikidata.org/wiki/Q896365",
+        "wikidata": "Q896365"
+      },
+      "note": "Historické číslo domu zesnulého Františka Chaloupky se v kartě osoby uvádí, u žijících nikoli."
+    },
+    {
+      "id": "horni-jeleni",
+      "name": "Horní Jelení",
+      "aliases": [
+        "Horní Jelení"
+      ],
+      "type": "město",
+      "admin": "okres Pardubice",
+      "country": "CZ",
+      "lat": 50.049047127984,
+      "lon": 16.084028586754,
+      "source": {
+        "label": "Wikidata Q1017282 (souřadnice P625)",
+        "url": "https://www.wikidata.org/wiki/Q1017282",
+        "wikidata": "Q1017282"
+      }
+    },
+    {
+      "id": "kostelec-nad-orlici",
+      "name": "Kostelec nad Orlicí",
+      "aliases": [
+        "Kostelec nad Orlicí",
+        "Kostelec n. Orlicí"
+      ],
+      "type": "město",
+      "admin": "okres Rychnov nad Kněžnou",
+      "country": "CZ",
+      "lat": 50.122700875844,
+      "lon": 16.213254179601,
+      "source": {
+        "label": "Wikidata Q1645575 (souřadnice P625)",
+        "url": "https://www.wikidata.org/wiki/Q1645575",
+        "wikidata": "Q1645575"
+      },
+      "note": "Není to Červený Kostelec."
+    },
+    {
+      "id": "radosina",
+      "name": "Radošina",
+      "aliases": [
+        "Radošina"
+      ],
+      "type": "obec",
+      "admin": "okres Topoľčany (na oddacím listu 1954 uvedeno okres Nitra)",
+      "country": "SK",
+      "lat": 48.54555556,
+      "lon": 17.93805556,
+      "source": {
+        "label": "Wikidata Q238552 (souřadnice P625)",
+        "url": "https://www.wikidata.org/wiki/Q238552",
+        "wikidata": "Q238552"
+      }
+    },
+    {
+      "id": "velke-rypnany",
+      "name": "Veľké Ripňany",
+      "aliases": [
+        "Veľké Ripňany",
+        "Velké Rypňany"
+      ],
+      "type": "obec",
+      "admin": "okres Topoľčany",
+      "country": "SK",
+      "lat": 48.50305556,
+      "lon": 17.98361111,
+      "source": {
+        "label": "Wikidata Q493185 (souřadnice P625)",
+        "url": "https://www.wikidata.org/wiki/Q493185",
+        "wikidata": "Q493185"
+      }
+    },
+    {
+      "id": "nadlice",
+      "name": "Nadlice",
+      "aliases": [
+        "Nadlice"
+      ],
+      "type": "obec",
+      "admin": "okres Partizánske (na oddacím listu 1954 uvedeno okres Topolčany)",
+      "country": "SK",
+      "lat": 48.622222,
+      "lon": 18.25,
+      "source": {
+        "label": "Wikidata Q548540 (souřadnice P625)",
+        "url": "https://www.wikidata.org/wiki/Q548540",
+        "wikidata": "Q548540"
+      }
     }
   ],
   "unplaced_rules": [

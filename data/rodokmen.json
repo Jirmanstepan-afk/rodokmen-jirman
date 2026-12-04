@@ -2,7 +2,7 @@
   "meta": {
     "title": "Rodokmen rodiny Jirman",
     "subtitle": "Štěpán Jirman a jeho předkové — podle veřejných matrik a rodinných podkladů",
-    "updated": "2026-11-27",
+    "updated": "2026-12-04",
     "timezone": "Europe/Helsinki",
     "sources_files": [
       "ROD-1.md",
@@ -209,11 +209,11 @@
       "name": "Tadej Špadt",
       "maiden": null,
       "birth": {
-        "display": "9. 6. 1931, Meryszczów (Mereščev) č. 42",
+        "display": "9. 6. 1931, Mereščiv (na vysvědčení 1952 a oddacím listě 1954: 9. 5. 1931)",
         "date": "1931-06-09",
-        "precision": "exact",
-        "place": "Mereščev (Meryszczów)",
-        "note": "Matriční zápis (CDIAL 618/2/3830, snímek 10) – shoduje se se sdělením rodiny."
+        "precision": "conflict",
+        "place": "Mereščiv (Meryszczów, Мерещів)",
+        "note": "9. 6. 1931 uvádí český opis rodného listu (Brno 1996), ukrajinský rodný list (Lvov 1967, zápis 14. 6. 1931) a ř.-kat. křest CDIAL 618/2/3830 (nar. 9. 6., křest 14. 6. 1931). 9. 5. 1931 uvádí vysvědčení z Karviné 27. 6. 1952, oddací list s Margitou Balážovou 12. 6. 1954 a ručně psaný rodinný lístek. Viz q-tadej-datum-narozeni."
       },
       "baptism": {
         "display": "14. 6. 1931, ř.-kat. farnost Przemyślany (jména Thaddeus Franciscus)",
@@ -229,10 +229,12 @@
         "place": "Broumov",
         "note": "Sdělení Štěpána 27. 11. 2026; matriční zápis Broumov 2014 zatím nevyžádán."
       },
-      "occupation": null,
+      "occupation": "Horník rubeč (závěrečná zkouška Karviná-Stalingrad, 6. 1952); horník (oddací list 12. 6. 1954).",
       "places": [
         "Mereščev (Meryszczów)",
-        "Broumov"
+        "Broumov",
+        "Mereščiv (Meryszczów)",
+        "Karviná"
       ],
       "branch": "spadt",
       "certainty": "potvrzeno",
@@ -265,25 +267,57 @@
           "label": "Broumovské noviny 2 (2015), s. 17 – Společenská kronika, „Rozloučili jsme se s: Tadejem Špadtem“",
           "detail": "Veřejný záznam města Broumov potvrzuje úmrtí. Datum 23. 12. 2014 v seznamu není; to zůstává ze sdělení rodiny.",
           "url": "https://eldok.svkhk.cz/out/Broumovske_noviny/Broumovske_noviny_2015/Broumovske_noviny_2015_02.pdf"
+        },
+        {
+          "label": "Rodinný dokument – rodný list Tadeje Špadta (opis, Magistrát města Brna, 17. 5. 1996)",
+          "detail": "Opis z knihy narození Brno XII/120, str. 30, č. 90. Narozen 9. 6. 1931, Mereščiv, Ukrajina; r. č. 31.06.09/099. Otec Petro Špadt *4. 4. 1904 Kemer, zemědělec; jeho rodiče Martin Špadt a Elizabeth (rodné jméno neuvedeno). Matka Maria Špadtová roz. Miškivová *3. 4. 1905 Bruchoviči, zemědělka; její rodiče Bartoloměj Miškiv a Katarina roz. Pidlužná. Fotografie dokladu se na veřejné mapě nezveřejňuje."
+        },
+        {
+          "label": "Rodinný dokument – ukrajinský rodný list Tadeje (Lvov, série 1-УР č. 008751, 12. 6. 1967)",
+          "detail": "Špadt Tadej-Franko Petrovič, nar. 9. 6. 1931 (slovy: devátého června) v obci Mereščiv, okres Peremyšljany, Lvovská oblast. Zápis v matrice občanského stavu 1931, den zápisu 14. 6. Otec Špadt Petro Martinovič, matka Špadt Marija Bartolomijivna."
+        },
+        {
+          "label": "Rodinný dokument – listina o udělení čs. státního občanství Tadeji Špadtovi (MV č. NV-53/15461/67-III/3-490, Praha 27. 12. 1967)",
+          "detail": "Tadej Špadt, nar. 9. 6. 1931 v Mereščiv, SSSR. Státoobčanský slib 17. 1. 1968 na ONV Náchod. Položka manželka a děti nevyplněna."
+        },
+        {
+          "label": "Rodinný dokument – vysvědčení Školy závodního výcviku č. 12, Karviná-Stalingrad, č. 72-Záp/VI-52, 27. 6. 1952",
+          "detail": "Szpadt Tadeusz, nar. 9. 5. 1931 v Mereščově, okres Lvov. Výcvik 1. 1.–27. 6. 1952, závěrečná zkouška 12., 13. a 17. 6. 1952 z oboru hornictví, chvalitebný prospěch; zařazen do 6. pracovní třídy SKP jako horník rubeč."
+        },
+        {
+          "label": "Rodinný dokument – oddací list Tadeus Szpadt × Margita Balážová (druhopis 16. 3. 1966; MěstNV Broumov, kniha I/1954, str. 205, č. 35)",
+          "detail": "Sňatek 12. 6. 1954 v Broumově. Ženich Tadeus Szpadt, *9. 5. 1931 Mereščov, okres Ukrajina SSSR, svobodný, horník; rodiče + Petr Szpadt, *4. 4. 1904 Kemer-SSSR, zemědělec, a Marie Chaloupková rozená Mišková, *3. 4. 1905 Brzuchovice-SSSR, v domácnosti. Nevěsta Margita Balážová, *30. 1. 1922 Radošina, okres Nitra, svobodná, přadlena; rodiče + Pavel Baláž, *25. 1. 1866 Velké Rypňany, okres Topolčany, dělník, a Apolonie Balážová roz. Rezetová, *25. 6. 1889 Nadlice, okres Topolčany, v domácnosti. Svědci František Chaloupka, rolník, Božanov čp. 48, a Bohuslav Jandík, úředník. Dohoda o společném příjmení Szpadt. Číslo domu ženicha a nevěsty z tohoto listu se na veřejné mapě neuvádí (mohlo by se týkat žijící osoby)."
+        },
+        {
+          "label": "Rodinný dokument – ručně psaný lístek s daty rodiny Miškiv/Špadt",
+          "detail": "„Marie Chaloupková rozená Miškiv. Matka: 3. 4. 1905 Brúchovice. Otec: Petr 4. 3. 1904 Kemr. [jméno před úmrtím čteno nejistě] zemřel 1. 11. 1934. Sestra: 24. 9. 1927 Mereščov. Bratr: Ludvík 3. 2. 1935 Mereščov. Tadeusz Szpadt 9. 5. 1931 Mereščov.“"
         }
       ],
       "notes": [
-        "Otec Romany Jirmanové roz. Špadtové – ověřený článek linie. Data narození a úmrtí podle sdělení Štěpána 27. 11. 2026; narození shodné s křtem 1931. Ověřeno pokynem Štěpána 27. 11. 2026 (sdělení Štěpána + shoda dat s křtem 1931); matriční zápis Broumov 1972/2014 zatím nevyžádán.",
-        "Rodiště Mereščev = ves Meryszczów (ukr. Мерещів), 6 km jižně od Přemyšlan (Przemyślany), v roce 1931 Polsko, vojvodství Tarnopol; dnes Lvovská oblast, Ukrajina.",
-        "Sourozenci podle rodinné paměti: Ludvík (*1936) a Kateřina Vincencová roz. Špadtová.",
-        "Křestní zápis 1931: „Thaddeus Franciscus“, syn Petra Spadta, ševce (sutor), syna Martina a Elisabeth Leicht, a Marie Miśków, dcery Bartoloměje a Kateřiny (příjmení nejisté, Podkurna?). Datum, jméno, otec, matka i ves souhlasí s rodinnou pamětí – ztotožnění ověřené (pokyn Štěpána 27. 11. 2026, shoda dat).",
-        "V červnu 2011 (80 let) byl mezi jubilanty na oslavě v CSS Naděje v Broumově; v Broumovských novinách 7/2011, s. 13, zapsán jako „p. Tadej Szpadt“.",
-        "Úmrtí potvrzuje společenská kronika Broumovských novin 2/2015, s. 17 („Rozloučili jsme se s: Tadejem Špadtem“). Datum 23. 12. 2014 v tom seznamu není."
+        "Otec Romany Jirmanové roz. Špadtové – ověřený článek linie. Křest 1931 a rodinné doklady z 4. 12. 2026 se ve jménu, rodičích i obci shodují; rozpor je v dni narození (9. 6. vs 9. 5. 1931), viz q-tadej-datum-narozeni.",
+        "Rodný list (Brno 1996) a ukrajinský rodný list (1967) uvádějí Tadej / Tadej-Franko Petrovič, nar. 9. 6. 1931 v Mereščivu. Ř.-kat. křest 1931: Thaddeus Franciscus. Vysvědčení 1952 a oddací list 1954: Tadeusz / Tadeus Szpadt, nar. 9. 5. 1931.",
+        "Čs. státní občanství uděleno výnosem MV z 27. 12. 1967, slib 17. 1. 1968 na ONV Náchod; položka manželka a děti na listině nevyplněna (doloženo listinou, bez domněnky, proč).",
+        "První sňatek 12. 6. 1954 v Broumově s Margitou Balážovou (oddací list). Druhý sňatek s Libuší roz. Fleglovou v červenci 1972 v Broumově je zatím jen z rodinné paměti (sdělení 27. 11. 2026); matriční zápis Broumov 1972 zatím nevyžádán.",
+        "Úmrtí 23. 12. 2014 v broumovské nemocnici je ze sdělení rodiny; Broumovské noviny 2/2015 potvrzují úmrtí bez data.",
+        "Sourozenci: bratr Ludvík *3. 2. 1935 (křest i rodinné doklady). Sestra narozená 24. 9. 1927 v Mereščovu je na ručně psaném lístku bez křestního jména; ztotožnění s Kateřinou Vincencovou je z rodinné paměti a z party babičky Kateřiny (Rodina Vincencova), viz q-katerina-sestra-1927."
       ],
       "interesting": [
         "Narodil se v roce 1931 v Polsku, v haličské vsi Meryszczów, kde žili převážně řeckokatoličtí Ukrajinci (1921: 515 řeckokatolíků, 81 římských katolíků, 18 Židů); zemřel v roce 2014 v Broumově – mezi rodištěm a místem úmrtí je asi 700 km a tři státní hranice.",
         "Na okraji jeho křestního zápisu je azbukou poznámka „копія а/г 26.V.67р“ – 26. 5. 1967 z něj tedy sovětský matriční úřad vydal opis. V té době už Tadej žil v Československu; opis si nejspíš vyžádal on sám, třeba kvůli úředním dokladům (domněnka).",
         "V jeho prvním zápisu je otec Petr zapsán jako švec (sutor), v zápisu bratra Ludvíka o čtyři roky později jako rolník (agricola).",
         "V Broumovských novinách 7/2011 je příjmení zapsáno polským pravopisem Szpadt, což odpovídá narození v tehdejším Polsku (Meryszczów).",
-        "V červnu 2011 oslavil osmdesátiny na společné oslavě jubilantů v Centru sociálních služeb Naděje v Broumově."
+        "V červnu 2011 oslavil osmdesátiny na společné oslavě jubilantů v Centru sociálních služeb Naděje v Broumově.",
+        "Na vysvědčení z roku 1952 a na vlastním oddacím listě z roku 1954 má datum narození 9. 5. 1931, zatímco rodné listy a křest uvádějí 9. 6. 1931.",
+        "V červnu 1952 složil v Karviné-Stalingradu závěrečnou zkoušku z hornictví s chvalitebným prospěchem a byl zařazen jako horník rubeč."
       ],
       "aliases": [
-        "Tadeusz Szpadt (možný úřední/polský tvar, neověřeno)"
+        "Tadeusz Szpadt (možný úřední/polský tvar, neověřeno)",
+        "Tadej Špadt",
+        "Tadej-Franko Petrovič Špadt",
+        "Tadeus Szpadt",
+        "Tadeusz Szpadt",
+        "Thaddeus Franciscus Spadt",
+        "Špadt Tadej-Franko Petrovič"
       ]
     },
     {
@@ -9640,11 +9674,11 @@
     {
       "maiden": null,
       "birth": {
-        "display": "14. 4. 1904, Kimirz (Кимир) č. 119",
-        "date": "1904-04-14",
-        "precision": "exact",
-        "place": "Kimirz (farnost Świrz)",
-        "note": "Matriční zápis CDIAL 618/2/3103, snímek 115: „Petrus“, manželský, otec Martinus Spadt, ligni faber, matka Elisabetha Leicht."
+        "display": "4. 4. 1904, Kemer / Kimirz (matrika: 14. 4. 1904; lístek: 4. 3. 1904)",
+        "date": "1904-04-04",
+        "precision": "conflict",
+        "place": "Kemer (Kimirz, Кимир)",
+        "note": "Český opis synova rodného listu (1996) a Tadejův oddací list (1954) uvádějí narození 4. 4. 1904 v Kemer. Ř.-kat. matrika Świrz (CDIAL 618/2/3103, snímek 115) uvádí narození 14. 4. 1904 a křest 15. 4. 1904 v Kimirzi č. 119. Ručně psaný lístek má 4. 3. 1904 Kemr. Viz q-petr-spadt-data."
       },
       "baptism": {
         "display": "15. 4. 1904, ř.-kat. farnost Świrz",
@@ -9654,13 +9688,13 @@
         "note": "Kmotři Petrus Grün, rolník, a Maria Trefler, manželka rolníka Adama; porodní bába Josepha Kisil; křtil „qui supra“ (kooperátor Dominicus Chwojka)."
       },
       "death": {
-        "display": "2. 11. 1934, Meryszczów č. 42 (pohřben 4. 11.)",
-        "date": "1934-11-02",
-        "precision": "exact",
-        "place": "Mereščev (Meryszczów)",
-        "note": "CDIAL 618/2/3036 snímek 29: „Petrus Spadt maritus Mariae Miśków“, ř.-kat., 30 let, tuberkulóza (gruźlica); pohřbil Josephus Kaczorowski, administrátor (farnost Wołków)."
+        "display": "1. 11. 1934 (rodinné doklady) / 2. 11. 1934 (matrika Meryszczów), pohřben 4. 11.",
+        "date": "1934-11-01",
+        "precision": "conflict",
+        "place": "Mereščiv (Meryszczów)",
+        "note": "Ručně psaný lístek: zemřel 1. 11. 1934. Ř.-kat. úmrtní matrika Wołków (CDIAL 618/2/3036, snímek 29): 2. 11. 1934, Meryszczów č. 42, 30 let, tuberkulóza, pohřeb 4. 11. Viz q-petr-spadt-data."
       },
-      "occupation": "Švec (sutor, 1931), rolník (agricola, 1935)",
+      "occupation": "Zemědělec (rodný list syna 1996; oddací list syna 1954); v ř.-kat. zápisech švec (sutor, 1931) a rolník (agricola, 1935).",
       "places": [
         "Kimirz (farnost Świrz)",
         "Mereščev (Meryszczów)"
@@ -9696,34 +9730,70 @@
         {
           "label": "Sdělení Štěpána 27. 11. 2026",
           "detail": "Rodinná paměť (sdělení rodiny); matriční ani úřední zápis v této práci zatím není."
+        },
+        {
+          "label": "Rodinný dokument – rodný list Tadeje Špadta (opis, Magistrát města Brna, 17. 5. 1996)",
+          "detail": "Opis z knihy narození Brno XII/120, str. 30, č. 90. Narozen 9. 6. 1931, Mereščiv, Ukrajina; r. č. 31.06.09/099. Otec Petro Špadt *4. 4. 1904 Kemer, zemědělec; jeho rodiče Martin Špadt a Elizabeth (rodné jméno neuvedeno). Matka Maria Špadtová roz. Miškivová *3. 4. 1905 Bruchoviči, zemědělka; její rodiče Bartoloměj Miškiv a Katarina roz. Pidlužná. Fotografie dokladu se na veřejné mapě nezveřejňuje."
+        },
+        {
+          "label": "Rodinný dokument – oddací list Tadeus Szpadt × Margita Balážová (druhopis 16. 3. 1966; MěstNV Broumov, kniha I/1954, str. 205, č. 35)",
+          "detail": "Sňatek 12. 6. 1954 v Broumově. Ženich Tadeus Szpadt, *9. 5. 1931 Mereščov, okres Ukrajina SSSR, svobodný, horník; rodiče + Petr Szpadt, *4. 4. 1904 Kemer-SSSR, zemědělec, a Marie Chaloupková rozená Mišková, *3. 4. 1905 Brzuchovice-SSSR, v domácnosti. Nevěsta Margita Balážová, *30. 1. 1922 Radošina, okres Nitra, svobodná, přadlena; rodiče + Pavel Baláž, *25. 1. 1866 Velké Rypňany, okres Topolčany, dělník, a Apolonie Balážová roz. Rezetová, *25. 6. 1889 Nadlice, okres Topolčany, v domácnosti. Svědci František Chaloupka, rolník, Božanov čp. 48, a Bohuslav Jandík, úředník. Dohoda o společném příjmení Szpadt. Číslo domu ženicha a nevěsty z tohoto listu se na veřejné mapě neuvádí (mohlo by se týkat žijící osoby)."
+        },
+        {
+          "label": "Rodinný dokument – ručně psaný lístek s daty rodiny Miškiv/Špadt",
+          "detail": "„Marie Chaloupková rozená Miškiv. Matka: 3. 4. 1905 Brúchovice. Otec: Petr 4. 3. 1904 Kemr. [jméno před úmrtím čteno nejistě] zemřel 1. 11. 1934. Sestra: 24. 9. 1927 Mereščov. Bratr: Ludvík 3. 2. 1935 Mereščov. Tadeusz Szpadt 9. 5. 1931 Mereščov.“"
         }
       ],
       "notes": [
-        "Otec Tadeje (křest 1931) a Ludvíka (křest 1935); úmrtí 2. 11. 1934 v Meryszczówě č. 42 – tentýž dům jako při narození obou synů.",
-        "Rodiče podle zápisů 1931 a 1935: Martin Spadt a Elisabeth Leicht (z německé kolonie Kimirz, farnost Świrz).",
-        "Rodinná paměť uváděla úmrtí „asi 1936“ – zápis dává 2. 11. 1934.",
-        "Sourozenci podle zápisů (Kolo BM): Jan (sňatek Kimirz 19. 5. 1919, 29 let), Adam (*23. 4. 1898, sňatek 13. 9. 1921), Ferdinand (*28. 11. 1900 podle Geneteky; v Meryszczówě děti 1930 a 1931) a Martin ml. (sňatek 20. 11. 1934, 24 let). „3 bratři“ z rodinné paměti tedy odpovídají nejméně čtyřem doloženým bratrům.",
-        "Petr se narodil v domě Kimirz č. 119 – v témž domě, kde se jeho rodiče 1. 7. 1890 oddávali (ženich Martin z č. 119)."
+        "Otec Tadeje a Ludvíka (a podle rodinné paměti Kateřiny). Rodinné doklady i matriky se shodují v otci Martinovi; rodné příjmení matky Elizabeth je v rodinných dokladech neuvedeno, v matrice Leicht.",
+        "Rozpor v datu narození (4. 4. / 14. 4. / 4. 3. 1904) a úmrtí (1. 11. / 2. 11. 1934) je zapsán v q-petr-spadt-data; údaje se neslučují.",
+        "Povolání: rodinné doklady uvádějí zemědělce, křest Tadeje 1931 ševce (sutor) a křest Ludvíka 1935 rolníka (agricola).",
+        "Ludvík se narodil 3. 2. 1935, tedy asi tři měsíce po Petrově smrti (1. nebo 2. 11. 1934). V Ludvíkově křtu má otec před jménem křížek.",
+        "Sourozenci podle zápisů z Kimirze: Jan, Adam, Ferdinand, Rudolf a Martin ml."
       ],
       "interesting": [
         "Zemřel ve 30 letech na tuberkulózu, tři měsíce před narozením syna Ludvíka; Ludvík je v křestním zápisu 1935 veden s křížkem u otcova jména (pohrobek).",
         "Rodinná paměť o „německém zajetí v 1. světové válce“ na Petra (*1904) nesedí – v roce 1918 mu bylo 14 let. Mohla se týkat jeho otce Martina Spadta nebo některého ze strýců (domněnka, viz q-spadt-puvod).",
-        "Narodil se 14. 4. 1904 v německé kolonii Kimirz (dnes Кимир), asi 7 km od Meryszczówa; jeho otec Martin byl v roce 1890 švec (sutor) a v roce 1904 tesař (ligni faber) – Petr byl v roce 1931 také švec."
+        "Narodil se 14. 4. 1904 v německé kolonii Kimirz (dnes Кимир), asi 7 km od Meryszczówa; jeho otec Martin byl v roce 1890 švec (sutor) a v roce 1904 tesař (ligni faber) – Petr byl v roce 1931 také švec.",
+        "Syn Ludvík se narodil 3. 2. 1935, přibližně tři měsíce po Petrově smrti."
       ],
       "id": "petr-spadt",
       "name": "Petr Špadt",
       "aliases": [
         "Petrus Spadt (křest 1904, úmrtí 1934)",
-        "Piotr Schpadt/Szpadt (index Geneteka)"
+        "Piotr Schpadt/Szpadt (index Geneteka)",
+        "Petro Špadt",
+        "Petro Martinovič Špadt",
+        "Petr Szpadt",
+        "Petrus Spadt",
+        "Piotr Spadt"
       ]
     },
     {
-      "maiden": "Miśków",
-      "birth": null,
+      "maiden": "Miškivová",
+      "birth": {
+        "display": "3. 4. 1905, Brjuchovyči (Брюховичі; v dokladech též Bruchoviči, Brzuchovice, Bzuchovice, Brúchovice)",
+        "date": "1905-04-03",
+        "precision": "exact",
+        "place": "Brjuchovyči (Брюховичі, pol. Brzuchowice), okres Peremyšljany",
+        "note": "Ukrajinský rodný list (Lvov 1967) a český opis synova rodného listu (1996) uvádějí 3. 4. 1905. Místo je v dokladech psáno různě (Bruchoviči, Brjuchovyči, Brzuchovice /Polsko/, Bzuchovice SSSR, Brúchovice); jde o ves Brzuchowice / Брюховичі u Přemyšlan, sousedící s Mereščivem, ne o lvovské předměstí téhož jména."
+      },
       "baptism": null,
-      "death": null,
-      "occupation": null,
-      "places": [],
+      "death": {
+        "display": "21. 7. 1977, Martínkovice (pohřeb Horní Jelení 26. 7. 1977)",
+        "date": "1977-07-21",
+        "precision": "exact",
+        "place": "Martínkovice čp. 287",
+        "note": "Úmrtní list MěstNV Broumov, vydán 8. 8. 1977: důchodkyně, vdova, nar. 3. 4. 1905 v Bzuchovice, SSSR; pohřeb Horní Jelení 26. 7. 1977. Parte: zesnula náhle ve věku 72 let. Číslo domu je poslední bydliště zesnulé."
+      },
+      "occupation": "Zemědělka (rodný list syna); v zemědělství (oddací list 1948); v domácnosti (oddací list syna 1954); důchodkyně (1977).",
+      "places": [
+        "Brjuchovyči (Брюховичі, Brzuchowice)",
+        "Mereščiv (Meryszczów)",
+        "Božanov",
+        "Martínkovice",
+        "Horní Jelení"
+      ],
       "branch": "spadt",
       "certainty": "potvrzeno",
       "living": false,
@@ -9749,21 +9819,64 @@
         {
           "label": "Sdělení Štěpána 27. 11. 2026",
           "detail": "Rodinná paměť (sdělení rodiny); matriční ani úřední zápis v této práci zatím není."
+        },
+        {
+          "label": "Rodinný dokument – rodný list Tadeje Špadta (opis, Magistrát města Brna, 17. 5. 1996)",
+          "detail": "Opis z knihy narození Brno XII/120, str. 30, č. 90. Narozen 9. 6. 1931, Mereščiv, Ukrajina; r. č. 31.06.09/099. Otec Petro Špadt *4. 4. 1904 Kemer, zemědělec; jeho rodiče Martin Špadt a Elizabeth (rodné jméno neuvedeno). Matka Maria Špadtová roz. Miškivová *3. 4. 1905 Bruchoviči, zemědělka; její rodiče Bartoloměj Miškiv a Katarina roz. Pidlužná. Fotografie dokladu se na veřejné mapě nezveřejňuje."
+        },
+        {
+          "label": "Rodinný dokument – ukrajinský rodný list Marie Miškivové (Lvov, č. 008753, 12. 6. 1967)",
+          "detail": "Miskiv Marija Bartolomijivna, nar. 3. 4. 1905 (slovy: třetího dubna) v obci Brjuchovyči (Брюховичі), okres Peremyšljany, Lvovská oblast. Zápis ze 3. 4. 1905. Otec Miskiv Bartolomij, matka Miskiv Kateryna Hryhorivna."
+        },
+        {
+          "label": "Rodinný dokument – oddací list František Chaloupka × Marie Špádtová (ONV Broumov č. R 10-111/48, 15. 12. 1948; kniha 1948, str. 151, č. 79)",
+          "detail": "Sňatek 15. 12. 1948. Ženich František Chaloupka, *26. 3. 1894 Kostelec n. Orlicí, rolník, vdovec, římskokatolické, Božanov čp. 48; rodiče Vojtěch Chaloupka, obuvník, a Anna roz. Schejbalová. Nevěsta Marie Špádtová, *3. 4. 1905 Brzuchovice /Polsko/, v zemědělství, vdova, řecko-katolické, Božanov čp. 48; rodiče + Bartoloměj Miška a + Kateřina roz. Podlužná. Svědci Bohumil Suchánek a Jarmila Borůvková (úředníci ONV Broumov). Listiny k překážkám: úmrtní list farního úřadu ŘK Horní Jelení 8. 12. 1947 č. VI/76; prohlášení za mrtva okresního soudu v Broumově 25. 10. 1948 č. M 3/48-10 (kdo byl prohlášen za mrtvého, v dokladu nebylo přečteno); dispens ONV Broumov 23. 11. 1948 č. F-22367/48. Výnosem MV č.j. 216/1-9/3-1949-V/1 z 14. 3. 1949 bylo nevěstě sňatkem přiznáno čs. státní občanství (zák. č. 102/1947 Sb.)."
+        },
+        {
+          "label": "Rodinný dokument – úmrtní list Marie Chaloupkové roz. Miška (MěstNV Broumov, 8. 8. 1977)",
+          "detail": "Zemřela 21. 7. 1977 v Martínkovicích, okres Náchod. Důchodkyně, vdova, bydliště Martínkovice čp. 287 (zesnulá). Nar. 3. 4. 1905 v Bzuchovice, SSSR. Pohřeb Horní Jelení 26. 7. 1977. Zápis Martínkovice 1977, str. 52, č. 2. Příčina smrti uvedena kódem D 156."
+        },
+        {
+          "label": "Rodinný dokument – parte Marie Chaloupkové (Broumov, 22. 7. 1977)",
+          "detail": "Zesnula náhle ve čtvrtek 21. 7. 1977 ve věku 72 let. Pohřeb v úterý 26. 7. 1977 ve 14:30 v kostele Horní Jelení (v partu je formulace „u Holic“). Za pozůstalé: Rodina Špádtova, Rodina Vincencova, Rodina Chaloupkova."
+        },
+        {
+          "label": "Rodinný dokument – oddací list Tadeus Szpadt × Margita Balážová (druhopis 16. 3. 1966; MěstNV Broumov, kniha I/1954, str. 205, č. 35)",
+          "detail": "Sňatek 12. 6. 1954 v Broumově. Ženich Tadeus Szpadt, *9. 5. 1931 Mereščov, okres Ukrajina SSSR, svobodný, horník; rodiče + Petr Szpadt, *4. 4. 1904 Kemer-SSSR, zemědělec, a Marie Chaloupková rozená Mišková, *3. 4. 1905 Brzuchovice-SSSR, v domácnosti. Nevěsta Margita Balážová, *30. 1. 1922 Radošina, okres Nitra, svobodná, přadlena; rodiče + Pavel Baláž, *25. 1. 1866 Velké Rypňany, okres Topolčany, dělník, a Apolonie Balážová roz. Rezetová, *25. 6. 1889 Nadlice, okres Topolčany, v domácnosti. Svědci František Chaloupka, rolník, Božanov čp. 48, a Bohuslav Jandík, úředník. Dohoda o společném příjmení Szpadt. Číslo domu ženicha a nevěsty z tohoto listu se na veřejné mapě neuvádí (mohlo by se týkat žijící osoby)."
+        },
+        {
+          "label": "Rodinný dokument – ručně psaný lístek s daty rodiny Miškiv/Špadt",
+          "detail": "„Marie Chaloupková rozená Miškiv. Matka: 3. 4. 1905 Brúchovice. Otec: Petr 4. 3. 1904 Kemr. [jméno před úmrtím čteno nejistě] zemřel 1. 11. 1934. Sestra: 24. 9. 1927 Mereščov. Bratr: Ludvík 3. 2. 1935 Mereščov. Tadeusz Szpadt 9. 5. 1931 Mereščov.“"
+        },
+        {
+          "label": "Rodinný dokument – parte Miskiv Jekateriny Podlužné (Horní Jelení, oznámení 2. 1. 1970)",
+          "detail": "Zemřela ve středu 31. 12. 1969 ve večerních hodinách ve věku 88 let; pohřeb v pondělí 5. 1. 1970 ve 14 hod. v Horním Jelení z kostela Nejsvětější Trojice na místní hřbitov, do rodinného hrobu. V oznámení je uvedeno Horní Jelení č. 169 (zesnulá). Oznamují maminka, babička, prababička, sestra, švagrová, tchyně a teta; jménem příbuzenstva Rodina Vincencova, Marie Chalouková (Chaloupková), dcera a vnuci s rodinami."
         }
       ],
       "notes": [
-        "Matka Tadeje a Ludvíka podle křestních zápisů 1931 a 1935: „Maria Miśków, filia Bartholomaei et Catharinae …“ (příjmení matky čteno nejistě: Podkurna?/Prokopczyn?). Rodina uváděla „Miskevic“.",
-        "Po smrti Petra Špadta (2. 11. 1934) se znovu vdala – poslední příjmení Chaloupková; jméno druhého manžela neznám, do stromu ho nedávám."
+        "Matka Tadeje, Ludvíka a (podle rodinné paměti a party její matky) Kateřiny. První manžel Petr Špadt zemřel v roce 1934; 15. 12. 1948 se v Broumově jako vdova, řeckokatolického vyznání, provdala za Františka Chaloupku. Sňatkem jí bylo 14. 3. 1949 přiznáno čs. státní občanství.",
+        "Rodiče Bartoloměj Miškiv / Miška a Kateřina / Katarina roz. Pidlužná / Podlužná jsou na synově rodném listu, na jejím ukrajinském rodném listu (matka s patronymem Hryhorivna) a na jejím oddacím listu z roku 1948 (oba už označeni jako zemřelí).",
+        "Řeckokatolické vyznání je zapsáno na oddacím listu 1948; to se shoduje s dřívější úvahou, že Miškivovi byli řeckokatolíci.",
+        "Kmotra Františka Szlachetka 1. 9. 1929 („Maria Spadt ux. Petri“) dokládá, že s Petrem byla vdaná už před tímto datem. Oddací zápis Petr × Marie v ř.-kat. matrikách dosud chybí."
       ],
       "interesting": [
-        "Ovdověla v listopadu 1934 ve věku kolem 25–30 let s tříletým Tadejem a v únoru 1935 porodila Ludvíka."
+        "Byla řeckokatolického vyznání, zatímco její druhý manžel František Chaloupka byl římskokatolík.",
+        "Místo narození je v rodinných dokladech psáno pěti různými podobami, všechny ale míří k téže vsi Brjuchovyči u Přemyšlan."
       ],
       "id": "marie-chaloupkova",
       "name": "Marie Chaloupková",
       "aliases": [
         "Marie Špadtová",
         "Maria Miśków (zápisy 1931, 1934, 1935)",
-        "„Miskevic“ (rodinná paměť)"
+        "„Miskevic“ (rodinná paměť)",
+        "Maria Miśków",
+        "Maria Špadtová",
+        "Marie Špádtová",
+        "Marija Bartolomijivna Miskiv",
+        "Marie Chaloupková roz. Miška",
+        "Marie Chaloupková rozená Mišková",
+        "Miskiv Marija Bartolomijivna",
+        "Maria Spadt ux. Petri"
       ]
     },
     {
@@ -9783,10 +9896,11 @@
         "note": "Křtil Josephus Kaczorowski, adm.; porodní bába Maria Gwoździk; kmotři Michael Szlachetka, rolník, a Catharina Tadyk, svobodná."
       },
       "death": {
-        "display": "asi 2000, Frýdek-Místek",
-        "precision": "circa",
+        "display": "20. 7. 2000, Frýdek-Místek (ve věku 65 let)",
+        "date": "2000-07-20",
+        "precision": "exact",
         "place": "Frýdek-Místek",
-        "note": "Sdělení Štěpána 27. 11. 2026."
+        "note": "Parte: zemřel 20. 7. 2000 po dlouhé těžké nemoci ve věku 65 let, což odpovídá narození 3. 2. 1935. Zpopelněn na vlastní přání bez obřadu. Adresa se na veřejné mapě neuvádí."
       },
       "occupation": null,
       "places": [
@@ -9806,14 +9920,24 @@
         {
           "label": "Sdělení Štěpána 27. 11. 2026",
           "detail": "Rodinná paměť (sdělení rodiny); matriční ani úřední zápis v této práci zatím není."
+        },
+        {
+          "label": "Rodinný dokument – parte Ludvíka Špadta (2000)",
+          "detail": "Zemřel 20. 7. 2000 po dlouhé těžké nemoci ve věku 65 let; manžel, tatínek, dědeček, bratr, švagr a strýc. Zpopelněn na vlastní přání bez obřadu. Pozůstalé jmenuje parte: manželka Růžena, syn Ludvík s rodinou, dcera Renáta s rodinou. Bydliště rodiny Frýdek-Místek (adresa se na veřejné mapě neuvádí)."
+        },
+        {
+          "label": "Rodinný dokument – ručně psaný lístek s daty rodiny Miškiv/Špadt",
+          "detail": "„Marie Chaloupková rozená Miškiv. Matka: 3. 4. 1905 Brúchovice. Otec: Petr 4. 3. 1904 Kemr. [jméno před úmrtím čteno nejistě] zemřel 1. 11. 1934. Sestra: 24. 9. 1927 Mereščov. Bratr: Ludvík 3. 2. 1935 Mereščov. Tadeusz Szpadt 9. 5. 1931 Mereščov.“"
         }
       ],
       "notes": [
-        "Bratr Tadeje Špadta. Křestní zápis 1935: „Ludovicus“, syn „† Petrus Spadt agr.“ (syn Martina a Elisabeth Leicht) a Marie Miśków; dům 42.",
-        "Rodinné datum 2. 2. 1936 se liší o rok a den – platí zápis. V roce 1936 v Meryszczówě (Wołków 1936, snímek 44) jen dva křty, žádný Spadt."
+        "Bratr Tadeje. Narození 3. 2. 1935 v Meryszczówě č. 42 je v ř.-kat. křtu (CDIAL 618/2/3036) i na ručně psaném rodinném lístku; dřívější rodinná paměť uváděla 1936.",
+        "Narodil se asi tři měsíce po smrti otce Petra (1. nebo 2. 11. 1934). V křestním zápisu má otec před jménem křížek.",
+        "Parte jmenuje manželku Růženu, syna Ludvíka a dceru Renátu. Syn a dcera jsou žijící osoby – na veřejné mapě jen jména, bez dat a adres; jako uzly do stromu se zatím nezařazují (chybí data narození)."
       ],
       "interesting": [
-        "Narodil se tři měsíce po otcově smrti – v zápisu má otec před jménem křížek."
+        "Narodil se tři měsíce po otcově smrti – v zápisu má otec před jménem křížek.",
+        "Narodil se asi tři měsíce po smrti otce."
       ],
       "id": "ludvik-spadt",
       "name": "Ludvík Špadt"
@@ -9836,11 +9960,16 @@
         {
           "label": "Sdělení Štěpána 27. 11. 2026",
           "detail": "Rodinná paměť (sdělení rodiny); matriční ani úřední zápis v této práci zatím není."
+        },
+        {
+          "label": "Rodinný dokument – parte Ludvíka Špadta (2000)",
+          "detail": "Zemřel 20. 7. 2000 po dlouhé těžké nemoci ve věku 65 let; manžel, tatínek, dědeček, bratr, švagr a strýc. Zpopelněn na vlastní přání bez obřadu. Pozůstalé jmenuje parte: manželka Růžena, syn Ludvík s rodinou, dcera Renáta s rodinou. Bydliště rodiny Frýdek-Místek (adresa se na veřejné mapě neuvádí)."
         }
       ],
       "notes": [
         "Manželka Ludvíka Špadta podle sdělení Štěpána 27. 11. 2026. Rodné příjmení neznámé.",
-        "K 27. 11. 2026 žije – bez adresy a přesného data."
+        "K 27. 11. 2026 žije – bez adresy a přesného data.",
+        "Jmenována jako manželka na partu Ludvíka Špadta (2000). Žijící osoba: na veřejné mapě jen jméno, bez adresy."
       ],
       "interesting": [],
       "id": "ruzena-spadtova",
@@ -9848,7 +9977,13 @@
     },
     {
       "maiden": "Špadtová",
-      "birth": null,
+      "birth": {
+        "display": "24. 9. 1927, Mereščov (na lístku jako „sestra“, bez křestního jména)",
+        "date": "1927-09-24",
+        "precision": "uncertain",
+        "place": "Mereščiv (Meryszczów)",
+        "note": "Ručně psaný lístek uvádí „Sestra: 24. 9. 1927 Mereščov“ bez křestního jména. Ztotožnění s Kateřinou Vincencovou roz. Špadtovou je z rodinné paměti a z toho, že parte její babičky Kateřiny Pidlužné (1970) jmenuje Rodinu Vincencovu. Křest v ř.-kat. matrikách Meryszczówa 1921–1936 nebyl. Viz q-katerina-sestra-1927."
+      },
       "baptism": null,
       "death": {
         "display": "před rokem 2012, snad Horní Jelení",
@@ -9865,12 +10000,20 @@
         {
           "label": "Sdělení Štěpána 27. 11. 2026",
           "detail": "Rodinná paměť (sdělení rodiny); matriční ani úřední zápis v této práci zatím není."
+        },
+        {
+          "label": "Rodinný dokument – ručně psaný lístek s daty rodiny Miškiv/Špadt",
+          "detail": "„Marie Chaloupková rozená Miškiv. Matka: 3. 4. 1905 Brúchovice. Otec: Petr 4. 3. 1904 Kemr. [jméno před úmrtím čteno nejistě] zemřel 1. 11. 1934. Sestra: 24. 9. 1927 Mereščov. Bratr: Ludvík 3. 2. 1935 Mereščov. Tadeusz Szpadt 9. 5. 1931 Mereščov.“"
+        },
+        {
+          "label": "Rodinný dokument – parte Miskiv Jekateriny Podlužné (Horní Jelení, oznámení 2. 1. 1970)",
+          "detail": "Zemřela ve středu 31. 12. 1969 ve večerních hodinách ve věku 88 let; pohřeb v pondělí 5. 1. 1970 ve 14 hod. v Horním Jelení z kostela Nejsvětější Trojice na místní hřbitov, do rodinného hrobu. V oznámení je uvedeno Horní Jelení č. 169 (zesnulá). Oznamují maminka, babička, prababička, sestra, švagrová, tchyně a teta; jménem příbuzenstva Rodina Vincencova, Marie Chalouková (Chaloupková), dcera a vnuci s rodinami."
         }
       ],
       "notes": [
-        "Sestra Tadeje Špadta podle sdělení Štěpána 27. 11. 2026.",
-        "Místo úmrtí Horní Jelení je jen pravděpodobné, proto ho v mapě nezaměřuji.",
-        "Kolo BL: v ř.-kat. křtech Meryszczówa 1930–1936 (Przemyślany 1930–1932, Wołków 1933–1936) není; 1932 „hoc anno nihil“. Narodila se tedy jinde, dříve, nebo byla pokřtěna v řeckokatolické farnosti."
+        "Dcera Petra a Marie podle rodinné paměti (sdělení 27. 11. 2026). Datum 24. 9. 1927 je na rodinném lístku u „sestry“, bez jména – jistota jména u tohoto data proto není stejná jako u Tadeje a Ludvíka.",
+        "Parte babičky Kateřiny Pidlužné z ledna 1970 jmenuje Rodinu Vincencovu a dceru Marii Chaloupkovou.",
+        "Úmrtí před rokem 2012, snad v Horním Jelení, zůstává ze sdělení rodiny (není na těchto dokladech)."
       ],
       "interesting": [],
       "id": "katerina-vincencova",
@@ -9905,11 +10048,16 @@
         {
           "label": "Sdělení Štěpána 27. 11. 2026",
           "detail": "Rodinná paměť (sdělení rodiny); matriční ani úřední zápis v této práci zatím není."
+        },
+        {
+          "label": "Rodinný dokument – úmrtní list Marie Fleglové roz. Zelené (MěstNV Broumov, 22. 1. 1985; svazek XI, 1985, str. 248, č. 10)",
+          "detail": "Marie Fleglová roz. Zelená, zemřela 12. 1. 1985 v Broumově (nemocnice), okres Náchod. Dělnice v důchodu, vdaná. Nar. 10. 3. 1922 v Jizbici, okres Náchod. Pozůstalý manžel Antonín Flegl. Rodiče Josef Zelený a Marie roz. Šlehoferová. Příčina smrti: CMP s levostrannou hemiplegií (D 434). Pohřeb Pardubice 29. 1. 1985, žeh. R. č. 22 53 10/150. Poznámka o dalším zápisu: Náchod, svazek XXVII, 1997, str. 114, č. 358. Poslední bydliště na listu (Velká Ves) se u žijících neuvádí; u zesnulé je možné je uvést v poznámce, na veřejné kartě žijících osob nikoli."
         }
       ],
       "notes": [
         "Otec Libuše Špadtové roz. Fleglové podle sdělení Štěpána 27. 11. 2026.",
-        "Od roku 1945 žil v Benešově u Broumova (číslo domu na webu neuvádím)."
+        "Od roku 1945 žil v Benešově u Broumova (číslo domu na webu neuvádím).",
+        "Na úmrtním listu manželky Marie (12. 1. 1985) je zapsán jako pozůstalý manžel Antonín Flegl. Jeho vlastní data narození a úmrtí zůstávají ze sdělení rodiny, kromě tohoto potvrzení manželství k roku 1985."
       ],
       "interesting": [
         "Narodil se v červnu 1919 na Podkarpatské Rusi – v roce, kdy se toto území podle saint-germainské smlouvy (10. 9. 1919) stalo součástí Československa. V roce 1945 se usadil v Benešově u Broumova, do vsi vysídlených Němců (německy Strassenau), kam v únoru 1947 přišli i volyňští Češi."
@@ -9920,21 +10068,26 @@
     {
       "maiden": "Zelená",
       "birth": {
-        "display": "21. 3. 1921, pravděpodobně Náchod",
-        "date": "1921-03-21",
+        "display": "10. 3. 1922, Jizbice (okres Náchod)",
+        "date": "1922-03-10",
         "precision": "exact",
-        "place": "Náchod",
-        "note": "Sdělení Štěpána 27. 11. 2026; místo pravděpodobné."
+        "place": "Jizbice u Náchoda",
+        "note": "Úmrtní list (MěstNV Broumov, 22. 1. 1985): nar. 10. 3. 1922 v Jizbici, okres Náchod. Dřívější údaj z rodinné paměti (*21. 3. 1921, pravděpodobně Náchod) se tímto listem nahrazuje; do stromu platí doklad."
       },
       "baptism": null,
       "death": {
-        "display": "datum úmrtí neznámé",
-        "precision": "unknown"
+        "display": "12. 1. 1985, Broumov (nemocnice); pohřeb 29. 1. 1985 Pardubice, žeh",
+        "date": "1985-01-12",
+        "precision": "exact",
+        "place": "Broumov (nemocnice)",
+        "note": "Úmrtní list: dělnice v důchodu, vdaná, pozůstalý manžel Antonín Flegl. Příčina smrti CMP s levostrannou hemiplegií. Poslední bydliště na listu (Broumov, Velká Ves) se u této zesnulé osoby uvádí jen v soukromém přepisu, na veřejné kartě stačí Broumov."
       },
-      "occupation": null,
+      "occupation": "Dělnice v důchodu (úmrtní list 1985).",
       "places": [
+        "Jizbice u Náchoda",
         "Náchod",
-        "Benešov u Broumova"
+        "Benešov u Broumova",
+        "Broumov"
       ],
       "branch": "spadt",
       "certainty": "potvrzeno",
@@ -9943,11 +10096,16 @@
         {
           "label": "Sdělení Štěpána 27. 11. 2026",
           "detail": "Rodinná paměť (sdělení rodiny); matriční ani úřední zápis v této práci zatím není."
+        },
+        {
+          "label": "Rodinný dokument – úmrtní list Marie Fleglové roz. Zelené (MěstNV Broumov, 22. 1. 1985; svazek XI, 1985, str. 248, č. 10)",
+          "detail": "Marie Fleglová roz. Zelená, zemřela 12. 1. 1985 v Broumově (nemocnice), okres Náchod. Dělnice v důchodu, vdaná. Nar. 10. 3. 1922 v Jizbici, okres Náchod. Pozůstalý manžel Antonín Flegl. Rodiče Josef Zelený a Marie roz. Šlehoferová. Příčina smrti: CMP s levostrannou hemiplegií (D 434). Pohřeb Pardubice 29. 1. 1985, žeh. R. č. 22 53 10/150. Poznámka o dalším zápisu: Náchod, svazek XXVII, 1997, str. 114, č. 358. Poslední bydliště na listu (Velká Ves) se u žijících neuvádí; u zesnulé je možné je uvést v poznámce, na veřejné kartě žijících osob nikoli."
         }
       ],
       "notes": [
-        "Matka Libuše Špadtové podle sdělení Štěpána 27. 11. 2026.",
-        "Náchodské římskokatolické matriky narozených jsou v ARON jen do 3/1915 (106-7290); svazek s rokem 1921 je zřejmě stále na matričním úřadě Náchod."
+        "Manželka Antonína Flegla, matka Libuše, Dagmar a Jaroslavy. Rodiče podle úmrtního listu: Josef Zelený a Marie roz. Šlehoferová. Tato vazba je doložená úředním listem, ne jen pamětí.",
+        "Dřívější pracovní hypotézy, že by mohla patřit k náchodským rodinám Josef Zelený × Rosálie Dostálová nebo Josef Zelený × Františka Janovská a že by se narodila 21. 3. 1921, se s tímto listem neshodují a do stromu se nespojují.",
+        "Sňatek s Antonínem (asi 1939–1940, Náchod) zůstává ze sdělení rodiny; v náchodské civilní matrice oddaných 9/1938–9/1942 nalezen nebyl."
       ],
       "interesting": [],
       "id": "marie-fleglova",
@@ -10189,11 +10347,26 @@
     },
     {
       "maiden": null,
-      "birth": null,
+      "birth": {
+        "display": "1871, obec čtená nejistě jako Hnidiv/Hordiv, okres Peremyšljany",
+        "date": "1871",
+        "precision": "year",
+        "place": "obec čtená nejistě jako Hnidiv/Hordiv, okres Peremyšljany, Lvovská oblast",
+        "note": "Ukrajinský oddací list (druhopis 1955): nar. 1871, místo čteno nejistě (Hnidiv/Hordiv). Otčestvo na listu nečitelné. Viz q-bartolomej-misto-narozeni."
+      },
       "baptism": null,
-      "death": null,
-      "occupation": null,
-      "places": [],
+      "death": {
+        "display": "před 15. 12. 1948",
+        "date": null,
+        "precision": "range",
+        "place": null,
+        "note": "Na oddacím listu dcery Marie 15. 12. 1948 je označen křížkem jako zemřelý. Přesné datum úmrtí na těchto dokladech není."
+      },
+      "occupation": "Nádeník (mercenarius) podle kmotrského zápisu 15. 2. 1911 v Meryszczówě (CDIAL 618/2/2696).",
+      "places": [
+        "Mereščiv (Meryszczów)",
+        "obec čtená nejistě jako Hnidiv/Hordiv, okres Peremyšljany"
+      ],
       "branch": "spadt",
       "certainty": "potvrzeno",
       "living": false,
@@ -10209,26 +10382,61 @@
           "signatura": "CDIAL-618-2-3036",
           "detail": "f. 618 op. 2 spr. 3036, snímek 33, č. 1, dům 42",
           "apu": "https://archium.tsdial.archives.gov.ua/file-viewer/230351#file-850752"
+        },
+        {
+          "label": "Rodinný dokument – ukrajinský oddací list Miskiv × Pidluzhna (druhopis, 31. 12. 1955)",
+          "detail": "Miskiv (Мисків) Bartolomij (otčestvo nečitelné), nar. 1871 v obci čtené nejistě jako Hnidiv/Hordiv, okres Peremyšljany, Lvovská oblast. Pidluzhna Ekaterina Hryhorivna, nar. 1881 v Mereščiv. Sňatek 14. 5. 1901 (slovy: čtrnáctého května), zápis č. 2, matrika obce Mereščiv. Po sňatku oba příjmení Miskiv."
+        },
+        {
+          "label": "Rodinný dokument – rodný list Tadeje Špadta (opis, Magistrát města Brna, 17. 5. 1996)",
+          "detail": "Opis z knihy narození Brno XII/120, str. 30, č. 90. Narozen 9. 6. 1931, Mereščiv, Ukrajina; r. č. 31.06.09/099. Otec Petro Špadt *4. 4. 1904 Kemer, zemědělec; jeho rodiče Martin Špadt a Elizabeth (rodné jméno neuvedeno). Matka Maria Špadtová roz. Miškivová *3. 4. 1905 Bruchoviči, zemědělka; její rodiče Bartoloměj Miškiv a Katarina roz. Pidlužná. Fotografie dokladu se na veřejné mapě nezveřejňuje."
+        },
+        {
+          "label": "Rodinný dokument – ukrajinský rodný list Marie Miškivové (Lvov, č. 008753, 12. 6. 1967)",
+          "detail": "Miskiv Marija Bartolomijivna, nar. 3. 4. 1905 (slovy: třetího dubna) v obci Brjuchovyči (Брюховичі), okres Peremyšljany, Lvovská oblast. Zápis ze 3. 4. 1905. Otec Miskiv Bartolomij, matka Miskiv Kateryna Hryhorivna."
+        },
+        {
+          "label": "Rodinný dokument – oddací list František Chaloupka × Marie Špádtová (ONV Broumov č. R 10-111/48, 15. 12. 1948; kniha 1948, str. 151, č. 79)",
+          "detail": "Sňatek 15. 12. 1948. Ženich František Chaloupka, *26. 3. 1894 Kostelec n. Orlicí, rolník, vdovec, římskokatolické, Božanov čp. 48; rodiče Vojtěch Chaloupka, obuvník, a Anna roz. Schejbalová. Nevěsta Marie Špádtová, *3. 4. 1905 Brzuchovice /Polsko/, v zemědělství, vdova, řecko-katolické, Božanov čp. 48; rodiče + Bartoloměj Miška a + Kateřina roz. Podlužná. Svědci Bohumil Suchánek a Jarmila Borůvková (úředníci ONV Broumov). Listiny k překážkám: úmrtní list farního úřadu ŘK Horní Jelení 8. 12. 1947 č. VI/76; prohlášení za mrtva okresního soudu v Broumově 25. 10. 1948 č. M 3/48-10 (kdo byl prohlášen za mrtvého, v dokladu nebylo přečteno); dispens ONV Broumov 23. 11. 1948 č. F-22367/48. Výnosem MV č.j. 216/1-9/3-1949-V/1 z 14. 3. 1949 bylo nevěstě sňatkem přiznáno čs. státní občanství (zák. č. 102/1947 Sb.)."
         }
       ],
       "notes": [
-        "Otec Marie Miśków podle křtů vnuků 1931 a 1935 („fil. Bartholomaei et Catharinae“).",
-        "Pravděpodobně tatáž osoba (shoda jmen manželů i obce): 15. 2. 1911 je v Meryszczówě kmotrou Stanislava Szlachetka „Catharina Miśków uxor Bartholomaei mercenarii“ (CDIAL 618/2/2696, snímek 22). Bartoloměj by tedy byl nádeník (mercenarius). Viz q-spadt-puvod."
+        "Otec Marie Miškivové. Sňatek s Kateřinou Pidlužnou (Ekaterina Hryhorivna) 14. 5. 1901 v Mereščivu, zápis č. 2 (ukrajinský oddací list, druhopis 1955). Po sňatku oba příjmení Miskiv.",
+        "Místo narození je na oddacím listu čteno nejistě; do mapy se souřadnice tohoto místa nepřiřazují."
       ],
       "interesting": [],
       "id": "bartholomaeus-miskow",
-      "name": "Bartoloměj Miśków",
+      "name": "Bartoloměj Miškiv",
       "aliases": [
-        "Bartholomaeus Miśków"
+        "Bartholomaeus Miśków",
+        "Bartoloměj Miśków",
+        "Bartolomij Miskiv",
+        "Bartoloměj Miška",
+        "Miskiv Bartolomij"
       ]
     },
     {
-      "maiden": "nejisté čtení (Podkurna? / Prokopczyn?)",
-      "birth": null,
+      "maiden": "Pidlužná",
+      "birth": {
+        "display": "20. 10. 1881, Mereščiv",
+        "date": "1881-10-20",
+        "precision": "exact",
+        "place": "Mereščiv (Meryszczów)",
+        "note": "Ukrajinský rodný list (druhopis 31. 12. 1955): Pidluzhna Ekaterina Hryhorivna, nar. 20. 10. 1881, zápis č. 14. Věk 88 let k 31. 12. 1969 tomu odpovídá."
+      },
       "baptism": null,
-      "death": null,
+      "death": {
+        "display": "31. 12. 1969, Horní Jelení č. 169 (pohřeb 5. 1. 1970)",
+        "date": "1969-12-31",
+        "precision": "exact",
+        "place": "Horní Jelení č. 169",
+        "note": "Parte: zemřela ve středu 31. 12. 1969 ve večerních hodinách ve věku 88 let; pohřeb v pondělí 5. 1. 1970 ve 14 hod. z kostela Nejsvětější Trojice na místní hřbitov, do rodinného hrobu. Číslo domu je u zesnulé."
+      },
       "occupation": null,
-      "places": [],
+      "places": [
+        "Mereščiv (Meryszczów)",
+        "Horní Jelení"
+      ],
       "branch": "spadt",
       "certainty": "potvrzeno",
       "living": false,
@@ -10244,15 +10452,52 @@
           "signatura": "CDIAL-618-2-3036",
           "detail": "f. 618 op. 2 spr. 3036, snímek 33, č. 1, dům 42",
           "apu": "https://archium.tsdial.archives.gov.ua/file-viewer/230351#file-850752"
+        },
+        {
+          "label": "Rodinný dokument – ukrajinský rodný list Kateřiny Pidlužné (druhopis, 31. 12. 1955)",
+          "detail": "Pidluzhna (Підлужна) Ekaterina (Kateryna) Hryhorivna, nar. 20. 10. 1881 (slovy: dvacátého října) v obci Mereščiv, okres Peremyšljany, Lvovská oblast. Zápis z 20. 10. 1881, č. 14. Otec Pidluzhnyi Hryhoriy, matka Pidluzhna Maria Onyskivna (patronymikum čteno nejistě)."
+        },
+        {
+          "label": "Rodinný dokument – ukrajinský oddací list Miskiv × Pidluzhna (druhopis, 31. 12. 1955)",
+          "detail": "Miskiv (Мисків) Bartolomij (otčestvo nečitelné), nar. 1871 v obci čtené nejistě jako Hnidiv/Hordiv, okres Peremyšljany, Lvovská oblast. Pidluzhna Ekaterina Hryhorivna, nar. 1881 v Mereščiv. Sňatek 14. 5. 1901 (slovy: čtrnáctého května), zápis č. 2, matrika obce Mereščiv. Po sňatku oba příjmení Miskiv."
+        },
+        {
+          "label": "Rodinný dokument – parte Miskiv Jekateriny Podlužné (Horní Jelení, oznámení 2. 1. 1970)",
+          "detail": "Zemřela ve středu 31. 12. 1969 ve večerních hodinách ve věku 88 let; pohřeb v pondělí 5. 1. 1970 ve 14 hod. v Horním Jelení z kostela Nejsvětější Trojice na místní hřbitov, do rodinného hrobu. V oznámení je uvedeno Horní Jelení č. 169 (zesnulá). Oznamují maminka, babička, prababička, sestra, švagrová, tchyně a teta; jménem příbuzenstva Rodina Vincencova, Marie Chalouková (Chaloupková), dcera a vnuci s rodinami."
+        },
+        {
+          "label": "Rodinný dokument – rodný list Tadeje Špadta (opis, Magistrát města Brna, 17. 5. 1996)",
+          "detail": "Opis z knihy narození Brno XII/120, str. 30, č. 90. Narozen 9. 6. 1931, Mereščiv, Ukrajina; r. č. 31.06.09/099. Otec Petro Špadt *4. 4. 1904 Kemer, zemědělec; jeho rodiče Martin Špadt a Elizabeth (rodné jméno neuvedeno). Matka Maria Špadtová roz. Miškivová *3. 4. 1905 Bruchoviči, zemědělka; její rodiče Bartoloměj Miškiv a Katarina roz. Pidlužná. Fotografie dokladu se na veřejné mapě nezveřejňuje."
+        },
+        {
+          "label": "Rodinný dokument – ukrajinský rodný list Marie Miškivové (Lvov, č. 008753, 12. 6. 1967)",
+          "detail": "Miskiv Marija Bartolomijivna, nar. 3. 4. 1905 (slovy: třetího dubna) v obci Brjuchovyči (Брюховичі), okres Peremyšljany, Lvovská oblast. Zápis ze 3. 4. 1905. Otec Miskiv Bartolomij, matka Miskiv Kateryna Hryhorivna."
+        },
+        {
+          "label": "Rodinný dokument – oddací list František Chaloupka × Marie Špádtová (ONV Broumov č. R 10-111/48, 15. 12. 1948; kniha 1948, str. 151, č. 79)",
+          "detail": "Sňatek 15. 12. 1948. Ženich František Chaloupka, *26. 3. 1894 Kostelec n. Orlicí, rolník, vdovec, římskokatolické, Božanov čp. 48; rodiče Vojtěch Chaloupka, obuvník, a Anna roz. Schejbalová. Nevěsta Marie Špádtová, *3. 4. 1905 Brzuchovice /Polsko/, v zemědělství, vdova, řecko-katolické, Božanov čp. 48; rodiče + Bartoloměj Miška a + Kateřina roz. Podlužná. Svědci Bohumil Suchánek a Jarmila Borůvková (úředníci ONV Broumov). Listiny k překážkám: úmrtní list farního úřadu ŘK Horní Jelení 8. 12. 1947 č. VI/76; prohlášení za mrtva okresního soudu v Broumově 25. 10. 1948 č. M 3/48-10 (kdo byl prohlášen za mrtvého, v dokladu nebylo přečteno); dispens ONV Broumov 23. 11. 1948 č. F-22367/48. Výnosem MV č.j. 216/1-9/3-1949-V/1 z 14. 3. 1949 bylo nevěstě sňatkem přiznáno čs. státní občanství (zák. č. 102/1947 Sb.)."
         }
       ],
       "notes": [
-        "Matka Marie Miśków podle křtů vnuků 1931 a 1935; rodné příjmení v obou zápisech čteno nejistě.",
-        "Pravděpodobně tatáž osoba (shoda jmen manželů i obce): 15. 2. 1911 je v Meryszczówě kmotrou Stanislava Szlachetka „Catharina Miśków uxor Bartholomaei mercenarii“ (CDIAL 618/2/2696, snímek 22). Bartoloměj by tedy byl nádeník (mercenarius). Viz q-spadt-puvod."
+        "Matka Marie Miškivové. Rodné příjmení Pidlužná / Podlužná / Pidluzhna je na rodném listu, na oddacím listu z roku 1901 i na oddacím listu dcery z roku 1948; dřívější nejisté čtení z křtů vnuků (Podkurna? / Prokopczyn?) se těmito doklady opravuje.",
+        "Otec Hryhoriy Pidluzhnyi, matka Maria Onyskivna (patronymikum na rodném listu čteno nejistě). Patronymikum Kateřiny je Hryhorivna (ukrajinský rodný list Marie i její vlastní).",
+        "Sňatek s Bartolomějem Miškivem 14. 5. 1901 v Mereščivu. Na oddacím listu dcery 15. 12. 1948 je už označena jako zemřelá, což je v rozporu s tím, že zemřela 31. 12. 1969 – na listu z roku 1948 je křížek u obou rodičů nevěsty; u matky to s parte z roku 1970 nesedí a nechává se jako otevřená poznámka, bez výkladu."
       ],
-      "interesting": [],
+      "interesting": [
+        "Na oddacím listu dcery Marie z 15. 12. 1948 jsou oba její rodiče označeni křížkem jako zemřelí, ačkoli parte klade Kateřininu smrt až na 31. 12. 1969."
+      ],
       "id": "catharina-miskowa",
-      "name": "Kateřina Miśków"
+      "name": "Kateřina Miškivová",
+      "aliases": [
+        "Kateřina Miśków",
+        "Katarina roz. Pidlužná",
+        "Kateřina roz. Podlužná",
+        "Ekaterina Hryhorivna Pidluzhna",
+        "Kateryna Hryhorivna",
+        "Miskiv Jekaterina Podlužná",
+        "Pidluzhna Ekaterina",
+        "Catharina Miśków uxor Bartholomaei"
+      ]
     },
     {
       "id": "mathias-spadt",
@@ -11462,6 +11707,301 @@
         "Rozpor: v indexu i zápisu sňatku 11. 6. 1793 (130-17 snímek 5; index 130-46 snímek 40) si Václav Winter, tkadlec z č. 26, bere „Rosinu Klimschovou“. Zda je Rosina a Marie Anna táž žena (písařská chyba ve jméně), nebo šlo o dvě ženy, není rozhodnuto – viz q-hruby-ventr-predci."
       ],
       "interesting": []
+    },
+    {
+      "maiden": null,
+      "birth": {
+        "display": "26. 3. 1894, Kostelec nad Orlicí",
+        "date": "1894-03-26",
+        "precision": "exact",
+        "place": "Kostelec nad Orlicí",
+        "note": "Oddací list 15. 12. 1948, ONV Broumov."
+      },
+      "baptism": null,
+      "death": null,
+      "occupation": "Rolník (oddací list 1948 a svědek na sňatku Tadeje 12. 6. 1954).",
+      "places": [
+        "Kostelec nad Orlicí",
+        "Božanov čp. 48"
+      ],
+      "branch": "spadt",
+      "certainty": "potvrzeno",
+      "living": false,
+      "sources": [
+        {
+          "label": "Rodinný dokument – oddací list František Chaloupka × Marie Špádtová (ONV Broumov č. R 10-111/48, 15. 12. 1948; kniha 1948, str. 151, č. 79)",
+          "detail": "Sňatek 15. 12. 1948. Ženich František Chaloupka, *26. 3. 1894 Kostelec n. Orlicí, rolník, vdovec, římskokatolické, Božanov čp. 48; rodiče Vojtěch Chaloupka, obuvník, a Anna roz. Schejbalová. Nevěsta Marie Špádtová, *3. 4. 1905 Brzuchovice /Polsko/, v zemědělství, vdova, řecko-katolické, Božanov čp. 48; rodiče + Bartoloměj Miška a + Kateřina roz. Podlužná. Svědci Bohumil Suchánek a Jarmila Borůvková (úředníci ONV Broumov). Listiny k překážkám: úmrtní list farního úřadu ŘK Horní Jelení 8. 12. 1947 č. VI/76; prohlášení za mrtva okresního soudu v Broumově 25. 10. 1948 č. M 3/48-10 (kdo byl prohlášen za mrtvého, v dokladu nebylo přečteno); dispens ONV Broumov 23. 11. 1948 č. F-22367/48. Výnosem MV č.j. 216/1-9/3-1949-V/1 z 14. 3. 1949 bylo nevěstě sňatkem přiznáno čs. státní občanství (zák. č. 102/1947 Sb.)."
+        },
+        {
+          "label": "Rodinný dokument – oddací list Tadeus Szpadt × Margita Balážová (druhopis 16. 3. 1966; MěstNV Broumov, kniha I/1954, str. 205, č. 35)",
+          "detail": "Sňatek 12. 6. 1954 v Broumově. Ženich Tadeus Szpadt, *9. 5. 1931 Mereščov, okres Ukrajina SSSR, svobodný, horník; rodiče + Petr Szpadt, *4. 4. 1904 Kemer-SSSR, zemědělec, a Marie Chaloupková rozená Mišková, *3. 4. 1905 Brzuchovice-SSSR, v domácnosti. Nevěsta Margita Balážová, *30. 1. 1922 Radošina, okres Nitra, svobodná, přadlena; rodiče + Pavel Baláž, *25. 1. 1866 Velké Rypňany, okres Topolčany, dělník, a Apolonie Balážová roz. Rezetová, *25. 6. 1889 Nadlice, okres Topolčany, v domácnosti. Svědci František Chaloupka, rolník, Božanov čp. 48, a Bohuslav Jandík, úředník. Dohoda o společném příjmení Szpadt. Číslo domu ženicha a nevěsty z tohoto listu se na veřejné mapě neuvádí (mohlo by se týkat žijící osoby)."
+        }
+      ],
+      "notes": [
+        "Druhý manžel Marie roz. Miškivové. Při sňatku 15. 12. 1948 byl vdovec, římskokatolického vyznání, rolník, bydliště Božanov čp. 48 (historická adresa zesnulého, narozen 1894).",
+        "Rodiče podle oddacího listu: Vojtěch Chaloupka, obuvník, a Anna roz. Schejbalová. První manželka na těchto dokladech jmenována není.",
+        "Svědek na sňatku Tadeje Szpadta s Margitou Balážovou 12. 6. 1954."
+      ],
+      "interesting": [],
+      "id": "frantisek-chaloupka-1894",
+      "name": "František Chaloupka"
+    },
+    {
+      "maiden": null,
+      "birth": null,
+      "baptism": null,
+      "death": null,
+      "occupation": "Obuvník (oddací list syna 15. 12. 1948).",
+      "places": [
+        "Kostelec nad Orlicí"
+      ],
+      "branch": "spadt",
+      "certainty": "potvrzeno",
+      "living": false,
+      "sources": [
+        {
+          "label": "Rodinný dokument – oddací list František Chaloupka × Marie Špádtová (ONV Broumov č. R 10-111/48, 15. 12. 1948; kniha 1948, str. 151, č. 79)",
+          "detail": "Sňatek 15. 12. 1948. Ženich František Chaloupka, *26. 3. 1894 Kostelec n. Orlicí, rolník, vdovec, římskokatolické, Božanov čp. 48; rodiče Vojtěch Chaloupka, obuvník, a Anna roz. Schejbalová. Nevěsta Marie Špádtová, *3. 4. 1905 Brzuchovice /Polsko/, v zemědělství, vdova, řecko-katolické, Božanov čp. 48; rodiče + Bartoloměj Miška a + Kateřina roz. Podlužná. Svědci Bohumil Suchánek a Jarmila Borůvková (úředníci ONV Broumov). Listiny k překážkám: úmrtní list farního úřadu ŘK Horní Jelení 8. 12. 1947 č. VI/76; prohlášení za mrtva okresního soudu v Broumově 25. 10. 1948 č. M 3/48-10 (kdo byl prohlášen za mrtvého, v dokladu nebylo přečteno); dispens ONV Broumov 23. 11. 1948 č. F-22367/48. Výnosem MV č.j. 216/1-9/3-1949-V/1 z 14. 3. 1949 bylo nevěstě sňatkem přiznáno čs. státní občanství (zák. č. 102/1947 Sb.)."
+        }
+      ],
+      "notes": [
+        "Otec Františka Chaloupky podle oddacího listu syna z 15. 12. 1948. Vlastní data narození a úmrtí na těchto dokladech nejsou."
+      ],
+      "interesting": [],
+      "id": "vojtech-chaloupka",
+      "name": "Vojtěch Chaloupka"
+    },
+    {
+      "maiden": "Schejbalová",
+      "birth": null,
+      "baptism": null,
+      "death": null,
+      "occupation": null,
+      "places": [],
+      "branch": "spadt",
+      "certainty": "potvrzeno",
+      "living": false,
+      "sources": [
+        {
+          "label": "Rodinný dokument – oddací list František Chaloupka × Marie Špádtová (ONV Broumov č. R 10-111/48, 15. 12. 1948; kniha 1948, str. 151, č. 79)",
+          "detail": "Sňatek 15. 12. 1948. Ženich František Chaloupka, *26. 3. 1894 Kostelec n. Orlicí, rolník, vdovec, římskokatolické, Božanov čp. 48; rodiče Vojtěch Chaloupka, obuvník, a Anna roz. Schejbalová. Nevěsta Marie Špádtová, *3. 4. 1905 Brzuchovice /Polsko/, v zemědělství, vdova, řecko-katolické, Božanov čp. 48; rodiče + Bartoloměj Miška a + Kateřina roz. Podlužná. Svědci Bohumil Suchánek a Jarmila Borůvková (úředníci ONV Broumov). Listiny k překážkám: úmrtní list farního úřadu ŘK Horní Jelení 8. 12. 1947 č. VI/76; prohlášení za mrtva okresního soudu v Broumově 25. 10. 1948 č. M 3/48-10 (kdo byl prohlášen za mrtvého, v dokladu nebylo přečteno); dispens ONV Broumov 23. 11. 1948 č. F-22367/48. Výnosem MV č.j. 216/1-9/3-1949-V/1 z 14. 3. 1949 bylo nevěstě sňatkem přiznáno čs. státní občanství (zák. č. 102/1947 Sb.)."
+        }
+      ],
+      "notes": [
+        "Matka Františka Chaloupky podle oddacího listu syna z 15. 12. 1948. Vlastní data na těchto dokladech nejsou."
+      ],
+      "interesting": [],
+      "id": "anna-schejbalova",
+      "name": "Anna Chaloupková"
+    },
+    {
+      "maiden": "Balážová",
+      "birth": {
+        "display": "30. 1. 1922, Radošina",
+        "date": "1922-01-30",
+        "precision": "exact",
+        "place": "Radošina",
+        "note": "Oddací list 12. 6. 1954 (druhopis 1966). Okres na listu: Nitra. Žijící, pokud není doklad o úmrtí: na veřejné mapě jen jméno a rok, bez adresy."
+      },
+      "baptism": null,
+      "death": null,
+      "occupation": "Přadlena (oddací list 1954).",
+      "places": [
+        "Radošina",
+        "Broumov"
+      ],
+      "branch": "spadt",
+      "certainty": "potvrzeno",
+      "living": true,
+      "sources": [
+        {
+          "label": "Rodinný dokument – oddací list Tadeus Szpadt × Margita Balážová (druhopis 16. 3. 1966; MěstNV Broumov, kniha I/1954, str. 205, č. 35)",
+          "detail": "Sňatek 12. 6. 1954 v Broumově. Ženich Tadeus Szpadt, *9. 5. 1931 Mereščov, okres Ukrajina SSSR, svobodný, horník; rodiče + Petr Szpadt, *4. 4. 1904 Kemer-SSSR, zemědělec, a Marie Chaloupková rozená Mišková, *3. 4. 1905 Brzuchovice-SSSR, v domácnosti. Nevěsta Margita Balážová, *30. 1. 1922 Radošina, okres Nitra, svobodná, přadlena; rodiče + Pavel Baláž, *25. 1. 1866 Velké Rypňany, okres Topolčany, dělník, a Apolonie Balážová roz. Rezetová, *25. 6. 1889 Nadlice, okres Topolčany, v domácnosti. Svědci František Chaloupka, rolník, Božanov čp. 48, a Bohuslav Jandík, úředník. Dohoda o společném příjmení Szpadt. Číslo domu ženicha a nevěsty z tohoto listu se na veřejné mapě neuvádí (mohlo by se týkat žijící osoby)."
+        }
+      ],
+      "notes": [
+        "První manželka Tadeje Špadta (sňatek 12. 6. 1954 v Broumově, společné příjmení Szpadt). Úmrtí ani rozvod na těchto dokladech nejsou; na listině o občanství Tadeje z let 1967/68 je položka manželka a děti prázdná. Na veřejné mapě bez adresy a bez čísla domu.",
+        "Rodiče podle oddacího listu: Pavel Baláž *25. 1. 1866 Velké Rypňany (okres Topolčany), dělník, v roce 1954 již zemřelý; Apolonie roz. Rezetová *25. 6. 1889 Nadlice (okres Topolčany), v domácnosti."
+      ],
+      "interesting": [],
+      "id": "margita-balazova-1922",
+      "name": "Margita Szpadtová"
+    },
+    {
+      "maiden": null,
+      "birth": {
+        "display": "25. 1. 1866, Velké Rypňany (okres Topolčany)",
+        "date": "1866-01-25",
+        "precision": "exact",
+        "place": "Veľké Ripňany",
+        "note": "Oddací list dcery Margity, 12. 6. 1954."
+      },
+      "baptism": null,
+      "death": {
+        "display": "před 12. 6. 1954",
+        "date": null,
+        "precision": "range",
+        "place": null,
+        "note": "Na oddacím listu dcery označen jako zemřelý."
+      },
+      "occupation": "Dělník (oddací list dcery 1954).",
+      "places": [
+        "Veľké Ripňany"
+      ],
+      "branch": "spadt",
+      "certainty": "potvrzeno",
+      "living": false,
+      "sources": [
+        {
+          "label": "Rodinný dokument – oddací list Tadeus Szpadt × Margita Balážová (druhopis 16. 3. 1966; MěstNV Broumov, kniha I/1954, str. 205, č. 35)",
+          "detail": "Sňatek 12. 6. 1954 v Broumově. Ženich Tadeus Szpadt, *9. 5. 1931 Mereščov, okres Ukrajina SSSR, svobodný, horník; rodiče + Petr Szpadt, *4. 4. 1904 Kemer-SSSR, zemědělec, a Marie Chaloupková rozená Mišková, *3. 4. 1905 Brzuchovice-SSSR, v domácnosti. Nevěsta Margita Balážová, *30. 1. 1922 Radošina, okres Nitra, svobodná, přadlena; rodiče + Pavel Baláž, *25. 1. 1866 Velké Rypňany, okres Topolčany, dělník, a Apolonie Balážová roz. Rezetová, *25. 6. 1889 Nadlice, okres Topolčany, v domácnosti. Svědci František Chaloupka, rolník, Božanov čp. 48, a Bohuslav Jandík, úředník. Dohoda o společném příjmení Szpadt. Číslo domu ženicha a nevěsty z tohoto listu se na veřejné mapě neuvádí (mohlo by se týkat žijící osoby)."
+        }
+      ],
+      "notes": [
+        "Otec Margity Balážové podle jejího oddacího listu z 12. 6. 1954."
+      ],
+      "interesting": [],
+      "id": "pavel-balaz-1866",
+      "name": "Pavel Baláž"
+    },
+    {
+      "maiden": "Rezetová",
+      "birth": {
+        "display": "25. 6. 1889, Nadlice (okres Topolčany)",
+        "date": "1889-06-25",
+        "precision": "exact",
+        "place": "Nadlice",
+        "note": "Oddací list dcery Margity, 12. 6. 1954."
+      },
+      "baptism": null,
+      "death": null,
+      "occupation": "V domácnosti (oddací list dcery 1954).",
+      "places": [
+        "Nadlice"
+      ],
+      "branch": "spadt",
+      "certainty": "potvrzeno",
+      "living": false,
+      "sources": [
+        {
+          "label": "Rodinný dokument – oddací list Tadeus Szpadt × Margita Balážová (druhopis 16. 3. 1966; MěstNV Broumov, kniha I/1954, str. 205, č. 35)",
+          "detail": "Sňatek 12. 6. 1954 v Broumově. Ženich Tadeus Szpadt, *9. 5. 1931 Mereščov, okres Ukrajina SSSR, svobodný, horník; rodiče + Petr Szpadt, *4. 4. 1904 Kemer-SSSR, zemědělec, a Marie Chaloupková rozená Mišková, *3. 4. 1905 Brzuchovice-SSSR, v domácnosti. Nevěsta Margita Balážová, *30. 1. 1922 Radošina, okres Nitra, svobodná, přadlena; rodiče + Pavel Baláž, *25. 1. 1866 Velké Rypňany, okres Topolčany, dělník, a Apolonie Balážová roz. Rezetová, *25. 6. 1889 Nadlice, okres Topolčany, v domácnosti. Svědci František Chaloupka, rolník, Božanov čp. 48, a Bohuslav Jandík, úředník. Dohoda o společném příjmení Szpadt. Číslo domu ženicha a nevěsty z tohoto listu se na veřejné mapě neuvádí (mohlo by se týkat žijící osoby)."
+        }
+      ],
+      "notes": [
+        "Matka Margity Balážové podle jejího oddacího listu z 12. 6. 1954. Úmrtí na listu není označeno."
+      ],
+      "interesting": [],
+      "id": "apolonie-rezetova-1889",
+      "name": "Apolonie Balážová"
+    },
+    {
+      "maiden": null,
+      "birth": null,
+      "baptism": null,
+      "death": null,
+      "occupation": null,
+      "places": [
+        "Jizbice u Náchoda"
+      ],
+      "branch": "spadt",
+      "certainty": "potvrzeno",
+      "living": false,
+      "sources": [
+        {
+          "label": "Rodinný dokument – úmrtní list Marie Fleglové roz. Zelené (MěstNV Broumov, 22. 1. 1985; svazek XI, 1985, str. 248, č. 10)",
+          "detail": "Marie Fleglová roz. Zelená, zemřela 12. 1. 1985 v Broumově (nemocnice), okres Náchod. Dělnice v důchodu, vdaná. Nar. 10. 3. 1922 v Jizbici, okres Náchod. Pozůstalý manžel Antonín Flegl. Rodiče Josef Zelený a Marie roz. Šlehoferová. Příčina smrti: CMP s levostrannou hemiplegií (D 434). Pohřeb Pardubice 29. 1. 1985, žeh. R. č. 22 53 10/150. Poznámka o dalším zápisu: Náchod, svazek XXVII, 1997, str. 114, č. 358. Poslední bydliště na listu (Velká Ves) se u žijících neuvádí; u zesnulé je možné je uvést v poznámce, na veřejné kartě žijících osob nikoli."
+        }
+      ],
+      "notes": [
+        "Otec Marie Fleglové roz. Zelené podle jejího úmrtního listu (nar. dcery 10. 3. 1922 v Jizbici, okres Náchod). Vlastní data narození, úmrtí a sňatku na těchto dokladech nejsou.",
+        "Neslučovat s jinými Josefy Zelenými z náchodských matrik (Josef Zelený × Rosálie Dostálová; Josef Zelený × Františka Janovská) – úmrtní list dceru k těmto párům nepřiřazuje."
+      ],
+      "interesting": [],
+      "id": "josef-zeleny-jizbice",
+      "name": "Josef Zelený"
+    },
+    {
+      "maiden": "Šlehoferová",
+      "birth": null,
+      "baptism": null,
+      "death": null,
+      "occupation": null,
+      "places": [
+        "Jizbice u Náchoda"
+      ],
+      "branch": "spadt",
+      "certainty": "potvrzeno",
+      "living": false,
+      "sources": [
+        {
+          "label": "Rodinný dokument – úmrtní list Marie Fleglové roz. Zelené (MěstNV Broumov, 22. 1. 1985; svazek XI, 1985, str. 248, č. 10)",
+          "detail": "Marie Fleglová roz. Zelená, zemřela 12. 1. 1985 v Broumově (nemocnice), okres Náchod. Dělnice v důchodu, vdaná. Nar. 10. 3. 1922 v Jizbici, okres Náchod. Pozůstalý manžel Antonín Flegl. Rodiče Josef Zelený a Marie roz. Šlehoferová. Příčina smrti: CMP s levostrannou hemiplegií (D 434). Pohřeb Pardubice 29. 1. 1985, žeh. R. č. 22 53 10/150. Poznámka o dalším zápisu: Náchod, svazek XXVII, 1997, str. 114, č. 358. Poslední bydliště na listu (Velká Ves) se u žijících neuvádí; u zesnulé je možné je uvést v poznámce, na veřejné kartě žijících osob nikoli."
+        }
+      ],
+      "notes": [
+        "Matka Marie Fleglové roz. Zelené podle úmrtního listu dcery z 22. 1. 1985. Vlastní data na těchto dokladech nejsou."
+      ],
+      "interesting": [],
+      "id": "marie-slehoferova",
+      "name": "Marie Zelená"
+    },
+    {
+      "maiden": null,
+      "birth": null,
+      "baptism": null,
+      "death": null,
+      "occupation": null,
+      "places": [
+        "Mereščiv (Meryszczów)"
+      ],
+      "branch": "spadt",
+      "certainty": "potvrzeno",
+      "living": false,
+      "sources": [
+        {
+          "label": "Rodinný dokument – ukrajinský rodný list Kateřiny Pidlužné (druhopis, 31. 12. 1955)",
+          "detail": "Pidluzhna (Підлужна) Ekaterina (Kateryna) Hryhorivna, nar. 20. 10. 1881 (slovy: dvacátého října) v obci Mereščiv, okres Peremyšljany, Lvovská oblast. Zápis z 20. 10. 1881, č. 14. Otec Pidluzhnyi Hryhoriy, matka Pidluzhna Maria Onyskivna (patronymikum čteno nejistě)."
+        }
+      ],
+      "notes": [
+        "Otec Kateřiny Pidlužné podle jejího ukrajinského rodného listu (druhopis 31. 12. 1955). Vlastní data narození, úmrtí a sňatku na těchto dokladech nejsou."
+      ],
+      "interesting": [],
+      "id": "hryhoriy-pidluzhnyi",
+      "name": "Hryhoriy Pidluzhnyi",
+      "aliases": [
+        "Hryhoriy Pidlužný",
+        "Pidluzhnyi Hryhoriy"
+      ]
+    },
+    {
+      "maiden": "Onyskivna (?)",
+      "birth": null,
+      "baptism": null,
+      "death": null,
+      "occupation": null,
+      "places": [
+        "Mereščiv (Meryszczów)"
+      ],
+      "branch": "spadt",
+      "certainty": "potvrzeno",
+      "living": false,
+      "sources": [
+        {
+          "label": "Rodinný dokument – ukrajinský rodný list Kateřiny Pidlužné (druhopis, 31. 12. 1955)",
+          "detail": "Pidluzhna (Підлужна) Ekaterina (Kateryna) Hryhorivna, nar. 20. 10. 1881 (slovy: dvacátého října) v obci Mereščiv, okres Peremyšljany, Lvovská oblast. Zápis z 20. 10. 1881, č. 14. Otec Pidluzhnyi Hryhoriy, matka Pidluzhna Maria Onyskivna (patronymikum čteno nejistě)."
+        }
+      ],
+      "notes": [
+        "Matka Kateřiny Pidlužné podle jejího ukrajinského rodného listu (druhopis 31. 12. 1955). Patronymikum Onyskivna je v přepisu dokladu označeno jako nejisté čtení."
+      ],
+      "interesting": [],
+      "id": "maria-onyskivna",
+      "name": "Maria Pidluzhna",
+      "aliases": [
+        "Pidluzhna Maria Onyskivna"
+      ]
     }
   ],
   "unions": [
@@ -14783,11 +15323,20 @@
         },
         {
           "label": "Sdělení Štěpána 27. 11. 2026"
+        },
+        {
+          "label": "Rodinný dokument – rodný list Tadeje Špadta (opis, Magistrát města Brna, 17. 5. 1996)",
+          "detail": "Opis z knihy narození Brno XII/120, str. 30, č. 90. Narozen 9. 6. 1931, Mereščiv, Ukrajina; r. č. 31.06.09/099. Otec Petro Špadt *4. 4. 1904 Kemer, zemědělec; jeho rodiče Martin Špadt a Elizabeth (rodné jméno neuvedeno). Matka Maria Špadtová roz. Miškivová *3. 4. 1905 Bruchoviči, zemědělka; její rodiče Bartoloměj Miškiv a Katarina roz. Pidlužná. Fotografie dokladu se na veřejné mapě nezveřejňuje."
+        },
+        {
+          "label": "Rodinný dokument – ručně psaný lístek s daty rodiny Miškiv/Špadt",
+          "detail": "„Marie Chaloupková rozená Miškiv. Matka: 3. 4. 1905 Brúchovice. Otec: Petr 4. 3. 1904 Kemr. [jméno před úmrtím čteno nejistě] zemřel 1. 11. 1934. Sestra: 24. 9. 1927 Mereščov. Bratr: Ludvík 3. 2. 1935 Mereščov. Tadeusz Szpadt 9. 5. 1931 Mereščov.“"
         }
       ],
       "notes": [
         "Manželství doloženo zápisy 1929 (Maria jako kmotra „Maria Spadt ux. Petri“, 1. 9. 1929), 1931 (křest Tadeje), 1934 (úmrtí Petra, „maritus Mariae Miśków“) a 1935 (křest Ludvíka). Oddací zápis nenalezen: není v ř.-kat. sňatcích Meryszczówa (Przemyślany) 1926–1930 ani v Kimirzi 1926–1932. Svatba tedy proběhla před 1. 9. 1929.",
-        "Kateřina je dcerou podle rodinné paměti. Její křest není v ř.-kat. křtech Meryszczówa 1921–1929 (Przemyślany, CDIAL 618/2/2697)."
+        "Kateřina je dcerou podle rodinné paměti. Její křest není v ř.-kat. křtech Meryszczówa 1921–1929 (Przemyślany, CDIAL 618/2/2697).",
+        "Narození dětí: Tadej 9. 6. 1931 (s rozporem 9. 5., viz q-tadej-datum-narozeni), sestra 24. 9. 1927 (lístek bez křestního jména) a Ludvík 3. 2. 1935, asi tři měsíce po smrti otce."
       ]
     },
     {
@@ -14947,7 +15496,21 @@
           "signatura": "CDIAL-618-2-3036",
           "detail": "f. 618 op. 2 spr. 3036, snímek 33, č. 1, dům 42",
           "apu": "https://archium.tsdial.archives.gov.ua/file-viewer/230351#file-850752"
+        },
+        {
+          "label": "Rodinný dokument – ukrajinský oddací list Miskiv × Pidluzhna (druhopis, 31. 12. 1955)",
+          "detail": "Miskiv (Мисків) Bartolomij (otčestvo nečitelné), nar. 1871 v obci čtené nejistě jako Hnidiv/Hordiv, okres Peremyšljany, Lvovská oblast. Pidluzhna Ekaterina Hryhorivna, nar. 1881 v Mereščiv. Sňatek 14. 5. 1901 (slovy: čtrnáctého května), zápis č. 2, matrika obce Mereščiv. Po sňatku oba příjmení Miskiv."
         }
+      ],
+      "married": {
+        "display": "14. 5. 1901, Mereščiv",
+        "date": "1901-05-14",
+        "precision": "exact",
+        "place": "Mereščiv (Meryszczów)",
+        "note": "Ukrajinský oddací list, druhopis 31. 12. 1955, zápis č. 2, matrika obce Mereščiv. Po sňatku oba příjmení Miskiv."
+      },
+      "notes": [
+        "Sňatek doložen ukrajinským oddacím listem (druhopis 1955). Řeckokatolická matrika sňatků Mereščiva 1878–1941 (CDIAL 201/4a/9257) zatím není digitalizovaná."
       ]
     },
     {
@@ -15232,6 +15795,141 @@
       ],
       "notes": [
         "Matka Veroniky v zápisu sňatku 1821 jmenována není."
+      ]
+    },
+    {
+      "id": "u-frantisek-marie-chaloupka",
+      "partners": [
+        "frantisek-chaloupka-1894",
+        "marie-chaloupkova"
+      ],
+      "married": {
+        "display": "15. 12. 1948, Broumov",
+        "date": "1948-12-15",
+        "precision": "exact",
+        "place": "Broumov",
+        "note": "Oddací list ONV Broumov č. R 10-111/48, kniha 1948, str. 151, č. 79. Nevěstě bylo sňatkem 14. 3. 1949 přiznáno čs. státní občanství."
+      },
+      "children": [],
+      "certainty": "potvrzeno",
+      "sources": [
+        {
+          "label": "Rodinný dokument – oddací list František Chaloupka × Marie Špádtová (ONV Broumov č. R 10-111/48, 15. 12. 1948; kniha 1948, str. 151, č. 79)",
+          "detail": "Sňatek 15. 12. 1948. Ženich František Chaloupka, *26. 3. 1894 Kostelec n. Orlicí, rolník, vdovec, římskokatolické, Božanov čp. 48; rodiče Vojtěch Chaloupka, obuvník, a Anna roz. Schejbalová. Nevěsta Marie Špádtová, *3. 4. 1905 Brzuchovice /Polsko/, v zemědělství, vdova, řecko-katolické, Božanov čp. 48; rodiče + Bartoloměj Miška a + Kateřina roz. Podlužná. Svědci Bohumil Suchánek a Jarmila Borůvková (úředníci ONV Broumov). Listiny k překážkám: úmrtní list farního úřadu ŘK Horní Jelení 8. 12. 1947 č. VI/76; prohlášení za mrtva okresního soudu v Broumově 25. 10. 1948 č. M 3/48-10 (kdo byl prohlášen za mrtvého, v dokladu nebylo přečteno); dispens ONV Broumov 23. 11. 1948 č. F-22367/48. Výnosem MV č.j. 216/1-9/3-1949-V/1 z 14. 3. 1949 bylo nevěstě sňatkem přiznáno čs. státní občanství (zák. č. 102/1947 Sb.)."
+        }
+      ],
+      "notes": [
+        "Druhé manželství Marie (vdova po Petrovi Špadtovi) s Františkem Chaloupkou (vdovec). Děti z tohoto manželství tyto doklady neuvádějí.",
+        "Kdo byl prohlášen za mrtva okresním soudem v Broumově 25. 10. 1948 č. M 3/48-10, v dokladu nebylo přečteno; viz q-prohlaseni-za-mrtva-1948."
+      ]
+    },
+    {
+      "id": "u-vojtech-anna-chaloupka",
+      "partners": [
+        "vojtech-chaloupka",
+        "anna-schejbalova"
+      ],
+      "married": null,
+      "children": [
+        "frantisek-chaloupka-1894"
+      ],
+      "certainty": "potvrzeno",
+      "sources": [
+        {
+          "label": "Rodinný dokument – oddací list František Chaloupka × Marie Špádtová (ONV Broumov č. R 10-111/48, 15. 12. 1948; kniha 1948, str. 151, č. 79)",
+          "detail": "Sňatek 15. 12. 1948. Ženich František Chaloupka, *26. 3. 1894 Kostelec n. Orlicí, rolník, vdovec, římskokatolické, Božanov čp. 48; rodiče Vojtěch Chaloupka, obuvník, a Anna roz. Schejbalová. Nevěsta Marie Špádtová, *3. 4. 1905 Brzuchovice /Polsko/, v zemědělství, vdova, řecko-katolické, Božanov čp. 48; rodiče + Bartoloměj Miška a + Kateřina roz. Podlužná. Svědci Bohumil Suchánek a Jarmila Borůvková (úředníci ONV Broumov). Listiny k překážkám: úmrtní list farního úřadu ŘK Horní Jelení 8. 12. 1947 č. VI/76; prohlášení za mrtva okresního soudu v Broumově 25. 10. 1948 č. M 3/48-10 (kdo byl prohlášen za mrtvého, v dokladu nebylo přečteno); dispens ONV Broumov 23. 11. 1948 č. F-22367/48. Výnosem MV č.j. 216/1-9/3-1949-V/1 z 14. 3. 1949 bylo nevěstě sňatkem přiznáno čs. státní občanství (zák. č. 102/1947 Sb.)."
+        }
+      ],
+      "notes": [
+        "Rodiče Františka Chaloupky podle jeho oddacího listu z 15. 12. 1948. Datum jejich sňatku na dokladu není."
+      ]
+    },
+    {
+      "id": "u-tadej-margita",
+      "partners": [
+        "tadej-spadt",
+        "margita-balazova-1922"
+      ],
+      "married": {
+        "display": "12. 6. 1954, Broumov",
+        "date": "1954-06-12",
+        "precision": "exact",
+        "place": "Broumov",
+        "note": "Oddací list, druhopis 16. 3. 1966, MěstNV Broumov, kniha I/1954, str. 205, č. 35. Společné příjmení Szpadt."
+      },
+      "children": [],
+      "certainty": "potvrzeno",
+      "sources": [
+        {
+          "label": "Rodinný dokument – oddací list Tadeus Szpadt × Margita Balážová (druhopis 16. 3. 1966; MěstNV Broumov, kniha I/1954, str. 205, č. 35)",
+          "detail": "Sňatek 12. 6. 1954 v Broumově. Ženich Tadeus Szpadt, *9. 5. 1931 Mereščov, okres Ukrajina SSSR, svobodný, horník; rodiče + Petr Szpadt, *4. 4. 1904 Kemer-SSSR, zemědělec, a Marie Chaloupková rozená Mišková, *3. 4. 1905 Brzuchovice-SSSR, v domácnosti. Nevěsta Margita Balážová, *30. 1. 1922 Radošina, okres Nitra, svobodná, přadlena; rodiče + Pavel Baláž, *25. 1. 1866 Velké Rypňany, okres Topolčany, dělník, a Apolonie Balážová roz. Rezetová, *25. 6. 1889 Nadlice, okres Topolčany, v domácnosti. Svědci František Chaloupka, rolník, Božanov čp. 48, a Bohuslav Jandík, úředník. Dohoda o společném příjmení Szpadt. Číslo domu ženicha a nevěsty z tohoto listu se na veřejné mapě neuvádí (mohlo by se týkat žijící osoby)."
+        }
+      ],
+      "notes": [
+        "První manželství Tadeje. Děti tyto doklady neuvádějí. Číslo domu z listu se na veřejné mapě neuvádí."
+      ]
+    },
+    {
+      "id": "u-pavel-apolonie-balaz",
+      "partners": [
+        "pavel-balaz-1866",
+        "apolonie-rezetova-1889"
+      ],
+      "married": null,
+      "children": [
+        "margita-balazova-1922"
+      ],
+      "certainty": "potvrzeno",
+      "sources": [
+        {
+          "label": "Rodinný dokument – oddací list Tadeus Szpadt × Margita Balážová (druhopis 16. 3. 1966; MěstNV Broumov, kniha I/1954, str. 205, č. 35)",
+          "detail": "Sňatek 12. 6. 1954 v Broumově. Ženich Tadeus Szpadt, *9. 5. 1931 Mereščov, okres Ukrajina SSSR, svobodný, horník; rodiče + Petr Szpadt, *4. 4. 1904 Kemer-SSSR, zemědělec, a Marie Chaloupková rozená Mišková, *3. 4. 1905 Brzuchovice-SSSR, v domácnosti. Nevěsta Margita Balážová, *30. 1. 1922 Radošina, okres Nitra, svobodná, přadlena; rodiče + Pavel Baláž, *25. 1. 1866 Velké Rypňany, okres Topolčany, dělník, a Apolonie Balážová roz. Rezetová, *25. 6. 1889 Nadlice, okres Topolčany, v domácnosti. Svědci František Chaloupka, rolník, Božanov čp. 48, a Bohuslav Jandík, úředník. Dohoda o společném příjmení Szpadt. Číslo domu ženicha a nevěsty z tohoto listu se na veřejné mapě neuvádí (mohlo by se týkat žijící osoby)."
+        }
+      ],
+      "notes": [
+        "Rodiče Margity Balážové podle jejího oddacího listu z 12. 6. 1954. Datum jejich sňatku na dokladu není."
+      ]
+    },
+    {
+      "id": "u-josef-marie-zeleny",
+      "partners": [
+        "josef-zeleny-jizbice",
+        "marie-slehoferova"
+      ],
+      "married": null,
+      "children": [
+        "marie-fleglova"
+      ],
+      "certainty": "potvrzeno",
+      "sources": [
+        {
+          "label": "Rodinný dokument – úmrtní list Marie Fleglové roz. Zelené (MěstNV Broumov, 22. 1. 1985; svazek XI, 1985, str. 248, č. 10)",
+          "detail": "Marie Fleglová roz. Zelená, zemřela 12. 1. 1985 v Broumově (nemocnice), okres Náchod. Dělnice v důchodu, vdaná. Nar. 10. 3. 1922 v Jizbici, okres Náchod. Pozůstalý manžel Antonín Flegl. Rodiče Josef Zelený a Marie roz. Šlehoferová. Příčina smrti: CMP s levostrannou hemiplegií (D 434). Pohřeb Pardubice 29. 1. 1985, žeh. R. č. 22 53 10/150. Poznámka o dalším zápisu: Náchod, svazek XXVII, 1997, str. 114, č. 358. Poslední bydliště na listu (Velká Ves) se u žijících neuvádí; u zesnulé je možné je uvést v poznámce, na veřejné kartě žijících osob nikoli."
+        }
+      ],
+      "notes": [
+        "Rodiče Marie Fleglové roz. Zelené podle jejího úmrtního listu. Datum sňatku na dokladu není. Neslučovat s jinými náchodskými páry Zelených."
+      ]
+    },
+    {
+      "id": "u-hryhoriy-maria-pidluzhnyi",
+      "partners": [
+        "hryhoriy-pidluzhnyi",
+        "maria-onyskivna"
+      ],
+      "married": null,
+      "children": [
+        "catharina-miskowa"
+      ],
+      "certainty": "potvrzeno",
+      "sources": [
+        {
+          "label": "Rodinný dokument – ukrajinský rodný list Kateřiny Pidlužné (druhopis, 31. 12. 1955)",
+          "detail": "Pidluzhna (Підлужна) Ekaterina (Kateryna) Hryhorivna, nar. 20. 10. 1881 (slovy: dvacátého října) v obci Mereščiv, okres Peremyšljany, Lvovská oblast. Zápis z 20. 10. 1881, č. 14. Otec Pidluzhnyi Hryhoriy, matka Pidluzhna Maria Onyskivna (patronymikum čteno nejistě)."
+        }
+      ],
+      "notes": [
+        "Rodiče Kateřiny Pidlužné podle jejího ukrajinského rodného listu. Datum sňatku na dokladu není. Patronymikum matky je čteno nejistě."
       ]
     }
   ],
@@ -17543,24 +18241,27 @@
     },
     {
       "id": "q-spadt-puvod",
-      "title": "Špadtovi z Meryszczówa: sňatek Petra a Marie, Kateřina, původ v Kimirzu a cesta do Československa",
-      "summary": "VYŘEŠENO kolo BL: Tadej pokřtěn 14. 6. 1931 (nar. 9. 6.), Meryszczów č. 42, ř.-kat. farnost Przemyślany; otec Petr Spadt, švec, syn Martina a Elisabeth Leicht; matka Maria Miśków. Petr † 2. 11. 1934 (30 let, TBC); Ludvík * 3. 2. 1935 (ne 1936). Otevřené: sňatek Petr × Maria, Kateřina, ověření Petrova křtu 1904 (Kimirz), cesta do ČSR.",
-      "details": "Kolo BK (27. 11. 2026). Geneteka (Ukrajina, příjmení Spadt/Szpadt): narození Kimirz/Świrz – Ferdynand 28. 11. 1900, Piotr 14. 4. 1904 (rodiče Marcin Spadt × Elżbieta Leicht); sňatky Jan 1919 (akt 8, × Agnieszka Treffler), Adam 1921 (akt 5, × Maria Treffler), Marcin 1934 (akt 7, × Anna Spadt). Rodinná paměť: Petr měl 3 bratry – sedí na Piotra 1904 (Ferdynand, Jan, Adam, Marcin = 4 jména, ale ne všichni museli žít). Rozpor: Piotr *1904 nemohl být v 1. světové válce v zajetí; zajetí se může týkat otce Marcina nebo jde o válku polsko-sovětskou 1920. Miśkiewicz: v Geneteka v okolních farnostech bez nálezu. Prameny: ЦДІАЛ Lvov fond 618 op. 2 (ř.-kat.): sprava 3103 (Świrz 1901–1913), 3104 (Świrz 1925–1937), 3154 (sňatky Kimirz/Niedzieliska 1895–1939), 3203 (sňatky Świrz 1928–1940); Niedzieliska (Неділиська) přímo sousedí s Meryszczówem. Řeckokatolické matriky Meryszczów: viz oprava v kole BL (uaroots.com.ua/misce/lvivska/mereshchiv-27327; archium.tsdial.archives.gov.ua). Polské lhůty: narození 100 let, sňatky a úmrtí 80 let. Otevřené: (a) ř.-kat. farnost Meryszczówa 1931 (Przemyślany?/Świrz?) a křest Tadeje 9. 6. 1931; (b) kdy a jak rodina přišla do ČSR – reemigrace 1946–47? Galicijští Němci byli 1940 přesídleni do Warthegau (Umsiedlung), Spadtovi jako Němci by mohli jít touto cestou – domněnka; druhý sňatek Marie s Chaloupkou (české příjmení) ukazuje spíš na reemigraci s Čechy – domněnka; (c) ověřit u MÚ Broumov úmrtní list Tadeje 2014 (uvádí rodiště a rodiče). | Kolo BL (27. 11. 2026): OPRAVA kola BK – fond 201 op. 4a spr. 6886/7633 (narození 1866–1932) patří obci Мервичі, ne Meryszczówu. Řeckokatolické narození Meryszczów + Ostałowice 1873–1941 = 201/4a/8800 (NEdigitalizováno); digitalizované jsou jen kopie 1785–1877 (3809–3815, 568). Meryszczów byl gr.-kat. filiálkou Ostałowic. Římskokatolicky patřil do 1932 k farnosti Przemyślany (618/2/2697 1921–1930; 618/2/3830 1931–1942, kopie), od 1933 k nové farnosti Wołków/Вовків (618/2/3036, kopie 1933–1936). Nálezy: 3830 snímek 10 (pag. 17) křest Thaddeus Franciscus 9./14. 6. 1931, dům 42; 3036 snímek 29 úmrtí Petrus Spadt 2./4. 11. 1934, dům 42, 30 let, gruźlica; 3036 snímek 33 křest Ludovicus 3./20. 2. 1935, dům 42, otec †. Ferdinand Spadt (bratr Petra) v Meryszczówě: Romanus 1930 (2697 snímek 389), Ladislaus 2. 10. 1931 (3830 snímek 10). Meryszczów křty: 1932 „hoc anno nihil“ (3830 snímek 35), 1933 a 1934 bez Spadtů, 1936 jen 2 křty bez Spadtů (3036 snímek 44); úmrtí 1936 jen Stanisław Jurowiecki. Sňatky Meryszczów 1929 (2697 snímky 360–361) a 1930 (snímek 414) bez Spadta. Další kroky: (a) sňatek ~1928–1930 – Przemyślany 2697 dřívější roky, Świrz 618/2/3104 (1925–1937, digitalizováno, Geneteka indexovala jen část) nebo gr.-kat. Ostałowice (nedigitalizováno); (b) Petrův křest 14. 4. 1904 – Świrz 618/2/3103 (digitalizováno, https://archium.tsdial.archives.gov.ua/files/230418/); (c) Kateřina – křty před 1929 nebo gr.-kat.; (d) Wołków po 1936 a Przemyślany 1939–1942 (3830) pro sňatek vdovy Marie s Chaloupkou; (e) proč opis Tadejova křtu 26. 5. 1967. Kolo BM (27. 11. 2026): Petrův křest ověřen – Kimirz č. 119, nar. 14. 4., křest 15. 4. 1904 (618/2/3103 snímek 115, pag. 18, č. 9); otec Martinus Spadt, ligni faber, syn Mathiase a Anny Trefler; matka Elisabetha Leicht, dcera Adama a Cathariny Semmer. Sňatek rodičů 1. 7. 1890 v sekci „Pagus Kimirz et Ostałowice“ kopie Świrz 1890 (618/2/2567 snímek 7): Martinus Spadt, 24, sutor, č. 119 × Elisabetha Leicht, 24, vdova po Georgu Spadtovi; dispens ze švagrovství 1. stupně pobočné linie (Lvov, č. 2198, datum čteno 24. 6. 1889?). V Kimirském oddacím rejstříku 618/2/3154 (1895–1902) ani v 618/2/2676 (Świrz bez Kimirze) sňatek není. Sourozenci doloženi oddacími zápisy: Jan 19. 5. 1919 × Agnes Treffler, vd. (2705 snímek 238), Adam *23. 4. 1898 × Maria Treffler roz. Spadt 13. 9. 1921 (2705 snímek 301), Martin ml. 24 let × Anna Spadt 20. 11. 1934 (3104 snímek 428). Ve všech třech je otec Martin označen „p. d.“ (zesnulý) → zemřel zřejmě před 19. 5. 1919; úmrtní zápis nenalezen (kandidát: Świrz úmrtí 618/2/2678, 1883–1920, digitalizováno). Sňatek Petr × Maria Miśków: negativně – Kimirz 3154 roky 1926–1932 (snímky 63–77) a Przemyślany 2697 sekce Meryszczów 1926 (snímek 232), 1927 (262), 1928 (302), 1929 a 1930 (dříve). Zbývá: ř.-k. Przemyślany 1931 (3830, sňatky 1931 – Tadej se narodil 9. 6. 1931) a gr.-kat. Ostałowice (nedigitalizováno). Kateřina: v ř.-k. křtech Meryszczów 1930–1936 není; roky 1921–1929 (2697) jsem v tomto kole neprošel celé. Druhý sňatek Marie s Chaloupkou: Meryszczów patřil od 1933 k Wołkówu, jehož knihy po 1936 nejsou online; 3830 (Przemyślany 1939–1942) Meryszczów neobsahuje. Verlustlisten (ANNO, plný text): pro „Spadt“ jediný záznam (Michael, IR 76, Uhry – jiný člověk); pro „Kimirz“ asi 30 vojáků (IR 55, k. k. LstIR 19, IR 24), nikdo jménem Spadt – OCR ale může jméno komolit. Kolo BN (27. 11. 2026): Šest synů Martina × Elisabeth doloženo křty, všichni z domu Kimirz č. 119: Jan 9./10. 2. 1891 (2567 sn. 29), Adam 1898, Ferdinand 28./29. 11. 1900 (2567 sn. 197), Petr 1904, Rudolf 7./8. 9. 1907 (3709 sn. 5; na okraji sňatek ve Lvově, kostel sv. Máří Magdalény, 7. 3. 1932, nevěsta snad Maria Smyk) a Martin ml. 25./27. 4. 1910 (3709 sn. 10). Jména babiček se v zápisech liší: Catharina × Agatha Semmer, Anna × Elisabetha Trefler. Martin st. je v dubnu 1910 ještě zapsán jako otec; zemřel 1910–1919. Úmrtní matrika Świrz 1883–1920 (2678) Kimirz nezahrnuje. Úmrtní matrika Kimirze ř.-kat. online není (v archiu je jen 618/2/3709, narození 1906–1944). Řeckokatolická 201/4a/10167 (Kimir, úmrtí 1876–1944) neprohlédnuta. Sňatek Petr × Maria: 1. 9. 1929 je „Maria Spadt ux. Petri“ kmotrou v Meryszczówě (2697 sn. 331), svatba tedy proběhla před tímto datem; v ř.-kat. sňatcích Przemyślan 1929 Meryszczów není. Kateřina není v ř.-kat. křtech Meryszczówa 1921–1929 (2697). Maria Miśków: není v ř.-kat. křtech Meryszczówa 1906, 1908, 1909, 1910 (2695), 1911, 1912 (2696); rok 1907 v 2695 chybí; 1901–1905 a 1913–1920 neprohlédnuty. Rodina Miśków ale v Meryszczówě byla: 15. 2. 1911 je „Catharina Miśków uxor Bartholomaei mercenarii“ kmotrou Stanislava Szlachetka (2696 sn. 22, křtil řeckokatolický farář). Rodina Szlachetko se tak objevuje v letech 1911 i 1929. Pravděpodobně jde o řeckokatolickou rodinu; Mariin křest hledat v gr.-kat. matrikách Meryszczówa (f. 201 op. 4a). V Pletenicích 1910 matka „Anna Miśków fil. Joannis et Annae Januszewska“ (2695 sn. 343), vztah neznámý. Kolo BO (27. 11. 2026): Řeckokatolické matriky Meryszczów/Ostałowice po 1877 nejsou digitalizované: narození 1873–1941 = CDIAL 201/4a/8800 (https://archium.tsdial.archives.gov.ua/files/146073/, jen „Замовити“), sňatky a úmrtí 1878–1941 = 201/4a/9257 (/files/146530/); Kimir gr.-kat. narození 1877–1894, sňatky a úmrtí 1876–1944 = 201/4a/10167 (/files/147440/), úmrtí 1865–1938 = 8416 (/files/145689/) a 8717 (/files/145990/) – vše nedigitalizováno. Digitalizované gr.-kat. knihy Meryszczówa jen do 1877 (568, 3812, 3813, 3815, 4240–4242, 6668); FamilySearch (podle recordatlas) má Mereshchiv gr.-kat. jen 1785–1865. Křest Marie Miśków, Kateřiny a úmrtí Martina st. (Kimir gr.-kat.) proto online nejsou – jen objednávkou (koncept v ROD-1.md, kolo BO, neodesláno). Sňatky Przemyślany 1921–1925 (2697), oddíl Meryszczów: 1921 jen Elias Jaremków × Maria Dyczkowska (sn. 31), 1922 bez sňatku (sn. 84), 1923 oddíl chybí (sn. 103–112), 1924 „hoc anno vacat“ (sn. 145), 1925 jen Machnowski × Czerkawska (sn. 164); spolu s BM (1926–1930) je ř.-kat. Przemyślany 1921–1930 negativní. Domněnka (jen v knize): sňatek v gr.-kat. farnosti nevěsty.",
+      "title": "Špadtovi a Miškivovi: zbývající halické zápisy a cesta do ČSR",
+      "summary": "Kolo CQ (4. 12. 2026): rodinné doklady potvrdily Tadeje, Petra, Marii Miškivovou (později Chaloupkovou), Bartoloměje Miškiva a Kateřinu Pidlužnou i jejich rodiče. Stále otevřené: sňatek Petr × Marie (před 1. 9. 1929, zřejmě řeckokatolický), digitalizace ř.-kat. i řeckokatolických knih po roce 1877, místo narození Bartoloměje a cesta rodiny do ČSR. Rozpory dat viz q-tadej-datum-narozeni a q-petr-spadt-data.",
+      "details": "Kolo CQ (4. 12. 2026, rodinné doklady, zdrojový typ rodinný dokument; fotografie se nezveřejňují). Nově doloženo úředními listy: Marie *3. 4. 1905 Brjuchovyči, †21. 7. 1977 Martínkovice; sňatek s Františkem Chaloupkou 15. 12. 1948; Kateřina Pidlužná *20. 10. 1881 Mereščiv, †31. 12. 1969 Horní Jelení, sňatek s Bartolomějem 14. 5. 1901; Bartoloměj *1871, místo čteno nejistě; rodiče Kateřiny Hryhoriy Pidluzhnyi a Maria Onyskivna (patronymikum nejisté). Řeckokatolické narození a sňatky Mereščiva 1873/1878–1941 (CDIAL 201/4a/8800 a 201/4a/9257) nejsou digitalizované; digitalizované jsou starší kopie včetně 201/4a/568 (sňatky a úmrtí 1835, 1866–1877, obce mimo jiné Brjuchovyči a Mereščiv) a 201/4a/564 (Brjuchovyči do 1858). Původní zjištění kol BK–BM o křtu Tadeje, úmrtí Petra, křtu Ludvíka a rodu z Kimirze zůstávají v platnosti. Kolo BK (27. 11. 2026). Geneteka (Ukrajina, příjmení Spadt/Szpadt): narození Kimirz/Świrz – Ferdynand 28. 11. 1900, Piotr 14. 4. 1904 (rodiče Marcin Spadt × Elżbieta Leicht); sňatky Jan 1919 (akt 8, × Agnieszka Treffler), Adam 1921 (akt 5, × Maria Treffler), Marcin 1934 (akt 7, × Anna Spadt). Rodinná paměť: Petr měl 3 bratry – sedí na Piotra 1904 (Ferdynand, Jan, Adam, Marcin = 4 jména, ale ne všichni museli žít). Rozpor: Piotr *1904 nemohl být v 1. světové válce v zajetí; zajetí se může týkat otce Marcina nebo jde o válku polsko-sovětskou 1920. Miśkiewicz: v Geneteka v okolních farnostech bez nálezu. Prameny: ЦДІАЛ Lvov fond 618 op. 2 (ř.-kat.): sprava 3103 (Świrz 1901–1913), 3104 (Świrz 1925–1937), 3154 (sňatky Kimirz/Niedzieliska 1895–1939), 3203 (sňatky Świrz 1928–1940); Niedzieliska (Неділиська) přímo sousedí s Meryszczówem. Řeckokatolické matriky Meryszczów: viz oprava v kole BL (uaroots.com.ua/misce/lvivska/mereshchiv-27327; archium.tsdial.archives.gov.ua). Polské lhůty: narození 100 let, sňatky a úmrtí 80 let. Otevřené: (a) ř.-kat. farnost Meryszczówa 1931 (Przemyślany?/Świrz?) a křest Tadeje 9. 6. 1931; (b) kdy a jak rodina přišla do ČSR – reemigrace 1946–47? Galicijští Němci byli 1940 přesídleni do Warthegau (Umsiedlung), Spadtovi jako Němci by mohli jít touto cestou – domněnka; druhý sňatek Marie s Chaloupkou (české příjmení) ukazuje spíš na reemigraci s Čechy – domněnka; (c) ověřit u MÚ Broumov úmrtní list Tadeje 2014 (uvádí rodiště a rodiče). | Kolo BL (27. 11. 2026): OPRAVA kola BK – fond 201 op. 4a spr. 6886/7633 (narození 1866–1932) patří obci Мервичі, ne Meryszczówu. Řeckokatolické narození Meryszczów + Ostałowice 1873–1941 = 201/4a/8800 (NEdigitalizováno); digitalizované jsou jen kopie 1785–1877 (3809–3815, 568). Meryszczów byl gr.-kat. filiálkou Ostałowic. Římskokatolicky patřil do 1932 k farnosti Przemyślany (618/2/2697 1921–1930; 618/2/3830 1931–1942, kopie), od 1933 k nové farnosti Wołków/Вовків (618/2/3036, kopie 1933–1936). Nálezy: 3830 snímek 10 (pag. 17) křest Thaddeus Franciscus 9./14. 6. 1931, dům 42; 3036 snímek 29 úmrtí Petrus Spadt 2./4. 11. 1934, dům 42, 30 let, gruźlica; 3036 snímek 33 křest Ludovicus 3./20. 2. 1935, dům 42, otec †. Ferdinand Spadt (bratr Petra) v Meryszczówě: Romanus 1930 (2697 snímek 389), Ladislaus 2. 10. 1931 (3830 snímek 10). Meryszczów křty: 1932 „hoc anno nihil“ (3830 snímek 35), 1933 a 1934 bez Spadtů, 1936 jen 2 křty bez Spadtů (3036 snímek 44); úmrtí 1936 jen Stanisław Jurowiecki. Sňatky Meryszczów 1929 (2697 snímky 360–361) a 1930 (snímek 414) bez Spadta. Další kroky: (a) sňatek ~1928–1930 – Przemyślany 2697 dřívější roky, Świrz 618/2/3104 (1925–1937, digitalizováno, Geneteka indexovala jen část) nebo gr.-kat. Ostałowice (nedigitalizováno); (b) Petrův křest 14. 4. 1904 – Świrz 618/2/3103 (digitalizováno, https://archium.tsdial.archives.gov.ua/files/230418/); (c) Kateřina – křty před 1929 nebo gr.-kat.; (d) Wołków po 1936 a Przemyślany 1939–1942 (3830) pro sňatek vdovy Marie s Chaloupkou; (e) proč opis Tadejova křtu 26. 5. 1967. Kolo BM (27. 11. 2026): Petrův křest ověřen – Kimirz č. 119, nar. 14. 4., křest 15. 4. 1904 (618/2/3103 snímek 115, pag. 18, č. 9); otec Martinus Spadt, ligni faber, syn Mathiase a Anny Trefler; matka Elisabetha Leicht, dcera Adama a Cathariny Semmer. Sňatek rodičů 1. 7. 1890 v sekci „Pagus Kimirz et Ostałowice“ kopie Świrz 1890 (618/2/2567 snímek 7): Martinus Spadt, 24, sutor, č. 119 × Elisabetha Leicht, 24, vdova po Georgu Spadtovi; dispens ze švagrovství 1. stupně pobočné linie (Lvov, č. 2198, datum čteno 24. 6. 1889?). V Kimirském oddacím rejstříku 618/2/3154 (1895–1902) ani v 618/2/2676 (Świrz bez Kimirze) sňatek není. Sourozenci doloženi oddacími zápisy: Jan 19. 5. 1919 × Agnes Treffler, vd. (2705 snímek 238), Adam *23. 4. 1898 × Maria Treffler roz. Spadt 13. 9. 1921 (2705 snímek 301), Martin ml. 24 let × Anna Spadt 20. 11. 1934 (3104 snímek 428). Ve všech třech je otec Martin označen „p. d.“ (zesnulý) → zemřel zřejmě před 19. 5. 1919; úmrtní zápis nenalezen (kandidát: Świrz úmrtí 618/2/2678, 1883–1920, digitalizováno). Sňatek Petr × Maria Miśków: negativně – Kimirz 3154 roky 1926–1932 (snímky 63–77) a Przemyślany 2697 sekce Meryszczów 1926 (snímek 232), 1927 (262), 1928 (302), 1929 a 1930 (dříve). Zbývá: ř.-k. Przemyślany 1931 (3830, sňatky 1931 – Tadej se narodil 9. 6. 1931) a gr.-kat. Ostałowice (nedigitalizováno). Kateřina: v ř.-k. křtech Meryszczów 1930–1936 není; roky 1921–1929 (2697) jsem v tomto kole neprošel celé. Druhý sňatek Marie s Chaloupkou: Meryszczów patřil od 1933 k Wołkówu, jehož knihy po 1936 nejsou online; 3830 (Przemyślany 1939–1942) Meryszczów neobsahuje. Verlustlisten (ANNO, plný text): pro „Spadt“ jediný záznam (Michael, IR 76, Uhry – jiný člověk); pro „Kimirz“ asi 30 vojáků (IR 55, k. k. LstIR 19, IR 24), nikdo jménem Spadt – OCR ale může jméno komolit. Kolo BN (27. 11. 2026): Šest synů Martina × Elisabeth doloženo křty, všichni z domu Kimirz č. 119: Jan 9./10. 2. 1891 (2567 sn. 29), Adam 1898, Ferdinand 28./29. 11. 1900 (2567 sn. 197), Petr 1904, Rudolf 7./8. 9. 1907 (3709 sn. 5; na okraji sňatek ve Lvově, kostel sv. Máří Magdalény, 7. 3. 1932, nevěsta snad Maria Smyk) a Martin ml. 25./27. 4. 1910 (3709 sn. 10). Jména babiček se v zápisech liší: Catharina × Agatha Semmer, Anna × Elisabetha Trefler. Martin st. je v dubnu 1910 ještě zapsán jako otec; zemřel 1910–1919. Úmrtní matrika Świrz 1883–1920 (2678) Kimirz nezahrnuje. Úmrtní matrika Kimirze ř.-kat. online není (v archiu je jen 618/2/3709, narození 1906–1944). Řeckokatolická 201/4a/10167 (Kimir, úmrtí 1876–1944) neprohlédnuta. Sňatek Petr × Maria: 1. 9. 1929 je „Maria Spadt ux. Petri“ kmotrou v Meryszczówě (2697 sn. 331), svatba tedy proběhla před tímto datem; v ř.-kat. sňatcích Przemyślan 1929 Meryszczów není. Kateřina není v ř.-kat. křtech Meryszczówa 1921–1929 (2697). Maria Miśków: není v ř.-kat. křtech Meryszczówa 1906, 1908, 1909, 1910 (2695), 1911, 1912 (2696); rok 1907 v 2695 chybí; 1901–1905 a 1913–1920 neprohlédnuty. Rodina Miśków ale v Meryszczówě byla: 15. 2. 1911 je „Catharina Miśków uxor Bartholomaei mercenarii“ kmotrou Stanislava Szlachetka (2696 sn. 22, křtil řeckokatolický farář). Rodina Szlachetko se tak objevuje v letech 1911 i 1929. Pravděpodobně jde o řeckokatolickou rodinu; Mariin křest hledat v gr.-kat. matrikách Meryszczówa (f. 201 op. 4a). V Pletenicích 1910 matka „Anna Miśków fil. Joannis et Annae Januszewska“ (2695 sn. 343), vztah neznámý. Kolo BO (27. 11. 2026): Řeckokatolické matriky Meryszczów/Ostałowice po 1877 nejsou digitalizované: narození 1873–1941 = CDIAL 201/4a/8800 (https://archium.tsdial.archives.gov.ua/files/146073/, jen „Замовити“), sňatky a úmrtí 1878–1941 = 201/4a/9257 (/files/146530/); Kimir gr.-kat. narození 1877–1894, sňatky a úmrtí 1876–1944 = 201/4a/10167 (/files/147440/), úmrtí 1865–1938 = 8416 (/files/145689/) a 8717 (/files/145990/) – vše nedigitalizováno. Digitalizované gr.-kat. knihy Meryszczówa jen do 1877 (568, 3812, 3813, 3815, 4240–4242, 6668); FamilySearch (podle recordatlas) má Mereshchiv gr.-kat. jen 1785–1865. Křest Marie Miśków, Kateřiny a úmrtí Martina st. (Kimir gr.-kat.) proto online nejsou – jen objednávkou (koncept v ROD-1.md, kolo BO, neodesláno). Sňatky Przemyślany 1921–1925 (2697), oddíl Meryszczów: 1921 jen Elias Jaremków × Maria Dyczkowska (sn. 31), 1922 bez sňatku (sn. 84), 1923 oddíl chybí (sn. 103–112), 1924 „hoc anno vacat“ (sn. 145), 1925 jen Machnowski × Czerkawska (sn. 164); spolu s BM (1926–1930) je ř.-kat. Przemyślany 1921–1930 negativní. Domněnka (jen v knize): sňatek v gr.-kat. farnosti nevěsty.",
       "related_ids": [
-        "bartholomaeus-miskow",
-        "catharina-miskowa",
-        "elisabeth-leicht",
-        "katerina-vincencova",
-        "ludvik-spadt",
         "marie-chaloupkova",
-        "martin-spadt",
-        "petr-spadt",
         "tadej-spadt",
         "martin-spadt-1910",
+        "frantisek-chaloupka-1894",
+        "maria-onyskivna",
+        "ludvik-spadt",
+        "catharina-miskowa",
         "adam-spadt-1898",
+        "petr-spadt",
         "jan-spadt-1890",
+        "elisabeth-leicht",
+        "adam-leicht",
         "mathias-spadt",
-        "adam-leicht"
+        "hryhoriy-pidluzhnyi",
+        "bartholomaeus-miskow",
+        "martin-spadt",
+        "katerina-vincencova"
       ],
       "sources": [
         {
@@ -17599,13 +18300,15 @@
     },
     {
       "id": "q-flegl-puvod",
-      "title": "Antonín Flegl (*1919 Podkarpatská Rus) a Marie Zelená (*1921 Náchod): doklady",
-      "summary": "Vazba Libuše → Antonín Flegl + Marie Zelená: jen rodinná paměť (sdělení 27. 11. 2026). Marie → rodiče: nedoloženo. Kandidáti (domněnka): synové Josefa Zeleného × Rosálie Dostálové (Josef F. *1899, František A. *1901, oba bez vyznání od 1920) nebo rodina Josef Zelený × Františka Janovská. Matriky 1921 a sňatek 1939–45 jen na MěÚ Náchod.",
-      "details": "Kolo BK (27. 11. 2026): ARON (SOA Zámrsk, Sbírka matrik Východočeského kraje) – Náchod a předměstí: NAR 106-7287 až 106-7290 (4/1899–3/1915), ODD 106-7295, 106-7296, 106-8171 (2/1897–11/1936), ZEM 106-8173 (1864–1936). Svazek narozených od 4/1915 a oddaných od 12/1936 v ARON není. Lhůty: narození 100 let, oddaní 75 let, ale kniha se předává až po uplynutí lhůty u posledního zápisu. Otevřené: obec narození Antonína na Podkarpatské Rusi (Čech tam v roce 1919 – rodina úředníka, četníka, železničáře, nebo kolonisté?), jeho rodiče; Mariini rodiče Zelení (jejich sňatek by mohl být v 106-8171, 1917–1920); možný odkaz v oddacím zápise 1939–40. Domněnka: příjezd do Benešova u Broumova 1945 = osídlování pohraničí po odsunu Němců. Návrh žádosti (koncept) v ROD-1.md, kolo BK. Kolo BN (27. 11. 2026): ARON 106-8171 (oddaní Náchod 1917–11/1936) je online (343 snímků, bez rejstříku; APU e691c87d-a243-4bcf-9a2a-a6471b4034fd). 1917 končí kolem snímku 23, duben 1919 je na snímku 68. Prohledat snímky cca 58–160 (1919–1920) na ženicha Zelený; zatím neprohlédnuto. Tip: Michal Flegl, „Stopami rodu Fleglů a Pluhařů“ (Rodopisná revue, 2010) – publikovaná rodová studie Fleglů, vztah k Antonínovi neověřen. Web search „Antonín Flegl“ Náchod/Broumov bez nálezu. Kolo BO (27. 11. 2026): ARON 106-8171 snímky 24–160 (oddaní Náchod 10/1917–6/1923) prošlé po sloupci ženicha – ženich Zelený není. Zajímavost/kandidát bez vazby: sn. 95, 29. 12. 1919 Náchod – Alois Školník × Rosálie ovdovělá Zelená roz. Dostálová, vdova po Josefu Zeleném z Náchoda († 23. 3. 191?, rok čtu nejistě), nar. Borovnice č. 51. Vztah k Marii Zelené (*1921) neznámý. Michal Flegl: „Stopami rodu Fleglů a Pluhařů“ (vlastním nákladem/Rodopisná revue, řada Pramínek 21, 2010, ISBN 978-80-260-2951-9) – online není, jen knihovny (NK ČR, ReČeK); autor je pražský historik, vazba na Antonína *8. 6. 1919 neověřena. Web „Antonín Flegl“ 1919 bez nálezu. Kolo BP (27. 11. 2026): Zelení v Náchodě – fakta k rodině, vazba na Marii (*1921) NEPROKÁZÁNA. (a) Sňatek 14. 11. 1898 Náchod (ARON 106-7295 sn. 52, č. 143): Josef Zelený, tkadlec, Běloves č. 84, nar. Kostelec n. O., *15. 6. 1874, syn Josefa Zeleného, tkadlce v Náchodě, a Rosálie roz. Pandíkové(?) z Kostelce n. O. × Rosálie Dostálová, tovární dělnice, Náchod č. 178, nar. Borovnice č. 51, *7. 1. 1874, dcera † Josefa Dostála, dělníka v Borovnici, a Barbory roz. Burešové; svědci Jan Zelený, tovární dělník, Běloves č. 93, a Josef Malý, Choceň; oddal kaplan Josef Vojtěch. (b) Úmrtí 23. 3. 1913, pohřeb 25. 3., Náchod č. 568 (ARON 106-7300 sn. 369, č. 76): Josef Zelený, preclíkář, manžel Rosálie roz. Dostálové, 38 let 9 měs. 8 dní, příčina „oběšení“. (c) Vdova Rosálie se 29. 12. 1919 vdala za Aloise Školníka (106-8171 sn. 95). Marie *21. 3. 1921 tedy nemůže být dcerou Josefa († 1913) ani (jako Zelená) dcerou Rosálie po 12/1919; možné je jen vnučka (přes syna nebo nemanželsky přes dceru) – domněnka. Děti 1899–1913: matriky N Náchod 106-7287 až 106-7290 (4/1899–3/1915) jsou online, ale bez rejstříku (~1600 dvoustran, 4 zápisy na dvoustranu) – neprohlédnuto; Běloves má vlastní knihu. Antonín Flegl: VÚA databáze (https://www.vuapraha.cz/databaze-vha/) z boxu nedostupná (timeout) – zkontrolovat v prohlížeči; Kramerius (ČDK) bez nálezu Antonína; Pamětní knihy Náchoda (SOkA Náchod, inv. 1014–1018) nedigitalizovány; hroby Broumov/Náchod bez online evidence. Kolo BQ (27. 11. 2026; pravidlo Štěpána 18:07: nejdřív doklad příbuzenství, pak další předci): STAV VAZEB – (1) Libuše Fleglová (*18. 4. 1945 Náchod) → Antonín Flegl + Marie Zelená: JEN RODINNÁ PAMĚŤ (sdělení 27. 11. 2026), matriční doklad online není. (2) Marie Zelená (*21. 3. 1921) → její rodiče: NEDOLOŽENO. Nálezy (fakta, ne vazba): děti Josefa Zeleného (*1874) × Rosálie Dostálové (*1874) v ř.-kat. N Náchod: Josef František *22. 6. 1899 Náchod č. 187 (106-7287 sn. 38, č. 210; marginálie: 1920 vystoupil z církve – bez vyznání, výměr okr. hejtmanství Náchod č. 21795 z 9. 9. 1920), František Antonín *25. 8. 1901 Náchod č. 409 (106-7287 sn. 294; marginálie 1920 bez vyznání, křestní list 1923), Anna *21. 8. 1903 Náchod č. 325, † 13. 6. 1904 (106-7288 sn. 133). Svazky 106-7287 a 106-7288 (4/1899–11/1905) prošlé celé po sloupci otce; Běloves 11/1898–4/1905 bez nálezu. Svazky 106-7289/7290 (1905–1915) záměrně neprohlédnuty: dítě narozené po 1905 by v 3/1921 nemohlo být rodičem Marie. Žádná marginálie o sňatku/úmrtí synů není. Druhá rodina Zelených (civilní oddaní 9740, sn. 174 a 200): Josef Zelený (pokrývač/tovární dělník, Náchod č. 341/348) × Františka roz. Janovská, děti Růžena *29. 3. 1907 (sňatek 22. 7. 1939, Suková) a Josef *1. 9. 1911 (sňatek 25. 2. 1939), oba bez vyznání. Civilní oddaní Náchod (9740) 9/1938–9/1942 prošlé – Flegl × Zelená NENÍ. Domněnka: Marie *1921 mohla být dcerou Josefa Františka (*1899) nebo Františka Antonína (*1901), oba bez vyznání od 1920 → zápis jen v civilní matrice narozených Náchod 1921 (v ARON zatím není); stejně dobře může patřit k rodině Josef × Františka Janovská. Do stromu nic nepřidáno. Broumovsko (pokyn 18:33): ONLINE – indexy oddaných německého Standesamtu Benešov+Broumov+Heřmánkovice+Otovice… 1939–1944 (sign. 8653, 8654, 8655, 9449, 9450, 9451) prošlé pod F a Z: Flegl ani nevěsta Zelená nejsou (jen Zelený Anton 1940, jiná osoba); ř.-kat. Broumov oddaní do 6/1939 (13-8643), zemřelí do 1941; Heřmánkovice/Benešov ř.-kat. jen do ~1906 (index do 1905). JEN NA ŽÁDOST / NEDIGITALIZOVÁNO: matriky po 1945 (narození Libuše 1945 – 100letá lhůta, MěÚ Náchod; Broumov/Heřmánkovice po 1945 – MěÚ Broumov), SOkA Náchod: ONV Broumov II (1945–1960, bez strukturovaného popisu – osídlování, dekrety národních správců, přídělové spisy), MNV Heřmánkovice (bez popisu), Okresní nemocenská pojišťovna Broumov 1945–1949 (kartotéky pojištěnců A–Ž, inv. bez dao), Národní pozemkový fond / Fond národní obnovy (SOA Zámrsk / Hradec Králové) – přídělové spisy; obecní kronika Benešova/Heřmánkovic po 1945 v ARON není (část kronik je na obecních úřadech). Zajímavost: dipl. práce J. Žák (Univ. Pardubice 2013, Velká Ves) jmenuje mezi osídlenci 2. vlny „Antonín Jirman“ z okolí – jiná větev, jen zmínka. Koncepty žádostí v ROD-1.md, kolo BQ. Nic neodesláno.",
+      "title": "Fleglovi a Zelení: Jizbice 1922 a další doklady",
+      "summary": "Kolo CQ: úmrtní list Marie Fleglové roz. Zelené klade narození na 10. 3. 1922 do Jizbice (okres Náchod) a rodiče na Josefa Zeleného a Marii roz. Šlehoferovou; zemřela 12. 1. 1985 v broumovské nemocnici, manžel Antonín Flegl. Tím se znovu otevírá dříve odložená linie Flegl/Zelená. Dřívější kandidáti (Dostálová, Janovská, datum 21. 3. 1921) se s listem neshodují a neslučují se. Sňatek Antonína s Marií a Antonínovo narození *8. 6. 1919 na Podkarpatské Rusi zůstávají ze sdělení rodiny.",
+      "details": "Kolo CQ (4. 12. 2026). Úmrtní list MěstNV Broumov, 22. 1. 1985 (svazek XI, 1985, str. 248, č. 10): Marie Fleglová roz. Zelená, *10. 3. 1922 Jizbice, okres Náchod, †12. 1. 1985 Broumov (nemocnice), dělnice v důchodu, vdaná, pozůstalý manžel Antonín Flegl, rodiče Josef Zelený a Marie roz. Šlehoferová, pohřeb Pardubice 29. 1. 1985 žehem. Jizbice jsou část Náchoda (Wikidata Q12024978). V ARONu je římskokatolická matrika narozených Jizbice dojená k 1. 1883 (106-34; 106-4261, 2.1856–1.1883); svazek pro rok 1922 v online katalogu pod Jizbicemi nenalezen – narození 1922 je zřejmě na matričním úřadě v Náchodě, případně v dosud neoznačeném pozdějším svazku. Index oddaných farnosti Náchod 1835–1904 (106-7297) je digitalizovaný a je dalším krokem pro sňatek Josef Zelený × Marie Šlehoferová, pokud se konal do roku 1904. Dřívější výzkum náchodských rodin Josef Zelený × Rosálie Dostálová a Josef Zelený × Františka Janovská zůstává v knize jako negativní kontext, bez spojení na tuto Marii. Kolo BK (27. 11. 2026): ARON (SOA Zámrsk, Sbírka matrik Východočeského kraje) – Náchod a předměstí: NAR 106-7287 až 106-7290 (4/1899–3/1915), ODD 106-7295, 106-7296, 106-8171 (2/1897–11/1936), ZEM 106-8173 (1864–1936). Svazek narozených od 4/1915 a oddaných od 12/1936 v ARON není. Lhůty: narození 100 let, oddaní 75 let, ale kniha se předává až po uplynutí lhůty u posledního zápisu. Otevřené: obec narození Antonína na Podkarpatské Rusi (Čech tam v roce 1919 – rodina úředníka, četníka, železničáře, nebo kolonisté?), jeho rodiče; Mariini rodiče Zelení (jejich sňatek by mohl být v 106-8171, 1917–1920); možný odkaz v oddacím zápise 1939–40. Domněnka: příjezd do Benešova u Broumova 1945 = osídlování pohraničí po odsunu Němců. Návrh žádosti (koncept) v ROD-1.md, kolo BK. Kolo BN (27. 11. 2026): ARON 106-8171 (oddaní Náchod 1917–11/1936) je online (343 snímků, bez rejstříku; APU e691c87d-a243-4bcf-9a2a-a6471b4034fd). 1917 končí kolem snímku 23, duben 1919 je na snímku 68. Prohledat snímky cca 58–160 (1919–1920) na ženicha Zelený; zatím neprohlédnuto. Tip: Michal Flegl, „Stopami rodu Fleglů a Pluhařů“ (Rodopisná revue, 2010) – publikovaná rodová studie Fleglů, vztah k Antonínovi neověřen. Web search „Antonín Flegl“ Náchod/Broumov bez nálezu. Kolo BO (27. 11. 2026): ARON 106-8171 snímky 24–160 (oddaní Náchod 10/1917–6/1923) prošlé po sloupci ženicha – ženich Zelený není. Zajímavost/kandidát bez vazby: sn. 95, 29. 12. 1919 Náchod – Alois Školník × Rosálie ovdovělá Zelená roz. Dostálová, vdova po Josefu Zeleném z Náchoda († 23. 3. 191?, rok čtu nejistě), nar. Borovnice č. 51. Vztah k Marii Zelené (*1921) neznámý. Michal Flegl: „Stopami rodu Fleglů a Pluhařů“ (vlastním nákladem/Rodopisná revue, řada Pramínek 21, 2010, ISBN 978-80-260-2951-9) – online není, jen knihovny (NK ČR, ReČeK); autor je pražský historik, vazba na Antonína *8. 6. 1919 neověřena. Web „Antonín Flegl“ 1919 bez nálezu. Kolo BP (27. 11. 2026): Zelení v Náchodě – fakta k rodině, vazba na Marii (*1921) NEPROKÁZÁNA. (a) Sňatek 14. 11. 1898 Náchod (ARON 106-7295 sn. 52, č. 143): Josef Zelený, tkadlec, Běloves č. 84, nar. Kostelec n. O., *15. 6. 1874, syn Josefa Zeleného, tkadlce v Náchodě, a Rosálie roz. Pandíkové(?) z Kostelce n. O. × Rosálie Dostálová, tovární dělnice, Náchod č. 178, nar. Borovnice č. 51, *7. 1. 1874, dcera † Josefa Dostála, dělníka v Borovnici, a Barbory roz. Burešové; svědci Jan Zelený, tovární dělník, Běloves č. 93, a Josef Malý, Choceň; oddal kaplan Josef Vojtěch. (b) Úmrtí 23. 3. 1913, pohřeb 25. 3., Náchod č. 568 (ARON 106-7300 sn. 369, č. 76): Josef Zelený, preclíkář, manžel Rosálie roz. Dostálové, 38 let 9 měs. 8 dní, příčina „oběšení“. (c) Vdova Rosálie se 29. 12. 1919 vdala za Aloise Školníka (106-8171 sn. 95). Marie *21. 3. 1921 tedy nemůže být dcerou Josefa († 1913) ani (jako Zelená) dcerou Rosálie po 12/1919; možné je jen vnučka (přes syna nebo nemanželsky přes dceru) – domněnka. Děti 1899–1913: matriky N Náchod 106-7287 až 106-7290 (4/1899–3/1915) jsou online, ale bez rejstříku (~1600 dvoustran, 4 zápisy na dvoustranu) – neprohlédnuto; Běloves má vlastní knihu. Antonín Flegl: VÚA databáze (https://www.vuapraha.cz/databaze-vha/) z boxu nedostupná (timeout) – zkontrolovat v prohlížeči; Kramerius (ČDK) bez nálezu Antonína; Pamětní knihy Náchoda (SOkA Náchod, inv. 1014–1018) nedigitalizovány; hroby Broumov/Náchod bez online evidence. Kolo BQ (27. 11. 2026; pravidlo Štěpána 18:07: nejdřív doklad příbuzenství, pak další předci): STAV VAZEB – (1) Libuše Fleglová (*18. 4. 1945 Náchod) → Antonín Flegl + Marie Zelená: JEN RODINNÁ PAMĚŤ (sdělení 27. 11. 2026), matriční doklad online není. (2) Marie Zelená (*21. 3. 1921) → její rodiče: NEDOLOŽENO. Nálezy (fakta, ne vazba): děti Josefa Zeleného (*1874) × Rosálie Dostálové (*1874) v ř.-kat. N Náchod: Josef František *22. 6. 1899 Náchod č. 187 (106-7287 sn. 38, č. 210; marginálie: 1920 vystoupil z církve – bez vyznání, výměr okr. hejtmanství Náchod č. 21795 z 9. 9. 1920), František Antonín *25. 8. 1901 Náchod č. 409 (106-7287 sn. 294; marginálie 1920 bez vyznání, křestní list 1923), Anna *21. 8. 1903 Náchod č. 325, † 13. 6. 1904 (106-7288 sn. 133). Svazky 106-7287 a 106-7288 (4/1899–11/1905) prošlé celé po sloupci otce; Běloves 11/1898–4/1905 bez nálezu. Svazky 106-7289/7290 (1905–1915) záměrně neprohlédnuty: dítě narozené po 1905 by v 3/1921 nemohlo být rodičem Marie. Žádná marginálie o sňatku/úmrtí synů není. Druhá rodina Zelených (civilní oddaní 9740, sn. 174 a 200): Josef Zelený (pokrývač/tovární dělník, Náchod č. 341/348) × Františka roz. Janovská, děti Růžena *29. 3. 1907 (sňatek 22. 7. 1939, Suková) a Josef *1. 9. 1911 (sňatek 25. 2. 1939), oba bez vyznání. Civilní oddaní Náchod (9740) 9/1938–9/1942 prošlé – Flegl × Zelená NENÍ. Domněnka: Marie *1921 mohla být dcerou Josefa Františka (*1899) nebo Františka Antonína (*1901), oba bez vyznání od 1920 → zápis jen v civilní matrice narozených Náchod 1921 (v ARON zatím není); stejně dobře může patřit k rodině Josef × Františka Janovská. Do stromu nic nepřidáno. Broumovsko (pokyn 18:33): ONLINE – indexy oddaných německého Standesamtu Benešov+Broumov+Heřmánkovice+Otovice… 1939–1944 (sign. 8653, 8654, 8655, 9449, 9450, 9451) prošlé pod F a Z: Flegl ani nevěsta Zelená nejsou (jen Zelený Anton 1940, jiná osoba); ř.-kat. Broumov oddaní do 6/1939 (13-8643), zemřelí do 1941; Heřmánkovice/Benešov ř.-kat. jen do ~1906 (index do 1905). JEN NA ŽÁDOST / NEDIGITALIZOVÁNO: matriky po 1945 (narození Libuše 1945 – 100letá lhůta, MěÚ Náchod; Broumov/Heřmánkovice po 1945 – MěÚ Broumov), SOkA Náchod: ONV Broumov II (1945–1960, bez strukturovaného popisu – osídlování, dekrety národních správců, přídělové spisy), MNV Heřmánkovice (bez popisu), Okresní nemocenská pojišťovna Broumov 1945–1949 (kartotéky pojištěnců A–Ž, inv. bez dao), Národní pozemkový fond / Fond národní obnovy (SOA Zámrsk / Hradec Králové) – přídělové spisy; obecní kronika Benešova/Heřmánkovic po 1945 v ARON není (část kronik je na obecních úřadech). Zajímavost: dipl. práce J. Žák (Univ. Pardubice 2013, Velká Ves) jmenuje mezi osídlenci 2. vlny „Antonín Jirman“ z okolí – jiná větev, jen zmínka. Koncepty žádostí v ROD-1.md, kolo BQ. Nic neodesláno.",
       "related_ids": [
         "antonin-flegl",
         "marie-fleglova",
-        "libuse-spadtova"
+        "josef-zeleny-jizbice",
+        "libuse-spadtova",
+        "marie-slehoferova"
       ],
       "sources": [
         {
@@ -18139,6 +18842,126 @@
           "signatura": "53-53",
           "detail": "snímek 46, fol. 44",
           "url": "https://aron.vychodoceskearchivy.cz/apu/71f912a9-76a8-4d96-ba3d-f1de19b3b6bd/dao/71f912a9-76a8-4d96-ba3d-f1de19b3b6bd/file/c8f984ff-a94d-423c-8556-ab45e74f4256"
+        }
+      ]
+    },
+    {
+      "id": "q-tadej-datum-narozeni",
+      "title": "Tadej Špadt: 9. 6. nebo 9. 5. 1931",
+      "summary": "Rodný list (Brno 1996), ukrajinský rodný list (Lvov 1967) a ř.-kat. křest (CDIAL 618/2/3830) uvádějí narození 9. 6. 1931. Vysvědčení z Karviné 27. 6. 1952, oddací list s Margitou 12. 6. 1954 a ručně psaný lístek uvádějí 9. 5. 1931. Údaje se neslučují; v kartě je datum z rodných listů a matriky s precision=conflict.",
+      "details": "Ukrajinský rodný list výslovně píše „devátého června 1931“ a den zápisu 14. 6. 1931, což sedí na křest 14. 6. 1931. 9. 5. se opakuje na třech pozdějších rodinných dokumentech, včetně Tadejova vlastního oddacího listu. Bez nového dokladu se jedno datum druhým nepřepisuje.",
+      "related_ids": [
+        "tadej-spadt",
+        "petr-spadt",
+        "marie-chaloupkova"
+      ],
+      "sources": [
+        {
+          "label": "Rodinný dokument – rodný list Tadeje Špadta (opis, Magistrát města Brna, 17. 5. 1996)",
+          "detail": "Opis z knihy narození Brno XII/120, str. 30, č. 90. Narozen 9. 6. 1931, Mereščiv, Ukrajina; r. č. 31.06.09/099. Otec Petro Špadt *4. 4. 1904 Kemer, zemědělec; jeho rodiče Martin Špadt a Elizabeth (rodné jméno neuvedeno). Matka Maria Špadtová roz. Miškivová *3. 4. 1905 Bruchoviči, zemědělka; její rodiče Bartoloměj Miškiv a Katarina roz. Pidlužná. Fotografie dokladu se na veřejné mapě nezveřejňuje."
+        },
+        {
+          "label": "Rodinný dokument – ukrajinský rodný list Tadeje (Lvov, série 1-УР č. 008751, 12. 6. 1967)",
+          "detail": "Špadt Tadej-Franko Petrovič, nar. 9. 6. 1931 (slovy: devátého června) v obci Mereščiv, okres Peremyšljany, Lvovská oblast. Zápis v matrice občanského stavu 1931, den zápisu 14. 6. Otec Špadt Petro Martinovič, matka Špadt Marija Bartolomijivna."
+        },
+        {
+          "label": "Rodinný dokument – vysvědčení Školy závodního výcviku č. 12, Karviná-Stalingrad, č. 72-Záp/VI-52, 27. 6. 1952",
+          "detail": "Szpadt Tadeusz, nar. 9. 5. 1931 v Mereščově, okres Lvov. Výcvik 1. 1.–27. 6. 1952, závěrečná zkouška 12., 13. a 17. 6. 1952 z oboru hornictví, chvalitebný prospěch; zařazen do 6. pracovní třídy SKP jako horník rubeč."
+        },
+        {
+          "label": "Rodinný dokument – oddací list Tadeus Szpadt × Margita Balážová (druhopis 16. 3. 1966; MěstNV Broumov, kniha I/1954, str. 205, č. 35)",
+          "detail": "Sňatek 12. 6. 1954 v Broumově. Ženich Tadeus Szpadt, *9. 5. 1931 Mereščov, okres Ukrajina SSSR, svobodný, horník; rodiče + Petr Szpadt, *4. 4. 1904 Kemer-SSSR, zemědělec, a Marie Chaloupková rozená Mišková, *3. 4. 1905 Brzuchovice-SSSR, v domácnosti. Nevěsta Margita Balážová, *30. 1. 1922 Radošina, okres Nitra, svobodná, přadlena; rodiče + Pavel Baláž, *25. 1. 1866 Velké Rypňany, okres Topolčany, dělník, a Apolonie Balážová roz. Rezetová, *25. 6. 1889 Nadlice, okres Topolčany, v domácnosti. Svědci František Chaloupka, rolník, Božanov čp. 48, a Bohuslav Jandík, úředník. Dohoda o společném příjmení Szpadt. Číslo domu ženicha a nevěsty z tohoto listu se na veřejné mapě neuvádí (mohlo by se týkat žijící osoby)."
+        },
+        {
+          "label": "Rodinný dokument – ručně psaný lístek s daty rodiny Miškiv/Špadt",
+          "detail": "„Marie Chaloupková rozená Miškiv. Matka: 3. 4. 1905 Brúchovice. Otec: Petr 4. 3. 1904 Kemr. [jméno před úmrtím čteno nejistě] zemřel 1. 11. 1934. Sestra: 24. 9. 1927 Mereščov. Bratr: Ludvík 3. 2. 1935 Mereščov. Tadeusz Szpadt 9. 5. 1931 Mereščov.“"
+        }
+      ]
+    },
+    {
+      "id": "q-petr-spadt-data",
+      "title": "Petr Špadt: datum narození, úmrtí a povolání",
+      "summary": "Narození: 4. 4. 1904 Kemer (rodný list syna 1996, oddací list syna 1954) × 14. 4. 1904 Kimirz (ř.-kat. matrika Świrz, CDIAL 618/2/3103) × 4. 3. 1904 Kemr (ručně psaný lístek). Úmrtí: 1. 11. 1934 (lístek) × 2. 11. 1934, pohřeb 4. 11. (matrika Wołków, CDIAL 618/2/3036). Povolání: zemědělec (rodinné doklady) × švec 1931 a rolník 1935 (matriky). Údaje se neslučují.",
+      "details": "Kemer / Kemr v rodinných dokladech je táž ves jako Kimirz (Кимир). Ludvík *3. 2. 1935 se narodil asi tři měsíce po otcově smrti, ať platí 1. 11. nebo 2. 11. 1934; to je fakt z dokladů, ne výklad.",
+      "related_ids": [
+        "petr-spadt",
+        "tadej-spadt",
+        "ludvik-spadt",
+        "marie-chaloupkova"
+      ],
+      "sources": [
+        {
+          "label": "Rodinný dokument – rodný list Tadeje Špadta (opis, Magistrát města Brna, 17. 5. 1996)",
+          "detail": "Opis z knihy narození Brno XII/120, str. 30, č. 90. Narozen 9. 6. 1931, Mereščiv, Ukrajina; r. č. 31.06.09/099. Otec Petro Špadt *4. 4. 1904 Kemer, zemědělec; jeho rodiče Martin Špadt a Elizabeth (rodné jméno neuvedeno). Matka Maria Špadtová roz. Miškivová *3. 4. 1905 Bruchoviči, zemědělka; její rodiče Bartoloměj Miškiv a Katarina roz. Pidlužná. Fotografie dokladu se na veřejné mapě nezveřejňuje."
+        },
+        {
+          "label": "Rodinný dokument – oddací list Tadeus Szpadt × Margita Balážová (druhopis 16. 3. 1966; MěstNV Broumov, kniha I/1954, str. 205, č. 35)",
+          "detail": "Sňatek 12. 6. 1954 v Broumově. Ženich Tadeus Szpadt, *9. 5. 1931 Mereščov, okres Ukrajina SSSR, svobodný, horník; rodiče + Petr Szpadt, *4. 4. 1904 Kemer-SSSR, zemědělec, a Marie Chaloupková rozená Mišková, *3. 4. 1905 Brzuchovice-SSSR, v domácnosti. Nevěsta Margita Balážová, *30. 1. 1922 Radošina, okres Nitra, svobodná, přadlena; rodiče + Pavel Baláž, *25. 1. 1866 Velké Rypňany, okres Topolčany, dělník, a Apolonie Balážová roz. Rezetová, *25. 6. 1889 Nadlice, okres Topolčany, v domácnosti. Svědci František Chaloupka, rolník, Božanov čp. 48, a Bohuslav Jandík, úředník. Dohoda o společném příjmení Szpadt. Číslo domu ženicha a nevěsty z tohoto listu se na veřejné mapě neuvádí (mohlo by se týkat žijící osoby)."
+        },
+        {
+          "label": "Rodinný dokument – ručně psaný lístek s daty rodiny Miškiv/Špadt",
+          "detail": "„Marie Chaloupková rozená Miškiv. Matka: 3. 4. 1905 Brúchovice. Otec: Petr 4. 3. 1904 Kemr. [jméno před úmrtím čteno nejistě] zemřel 1. 11. 1934. Sestra: 24. 9. 1927 Mereščov. Bratr: Ludvík 3. 2. 1935 Mereščov. Tadeusz Szpadt 9. 5. 1931 Mereščov.“"
+        }
+      ]
+    },
+    {
+      "id": "q-prohlaseni-za-mrtva-1948",
+      "title": "Prohlášení za mrtva ke sňatku 15. 12. 1948",
+      "summary": "Oddací list Marie Špádtové a Františka Chaloupky uvádí mezi listinami, které odstranily překážky sňatku, úmrtní list farního úřadu ŘK v Horní Jelení z 8. 12. 1947 č. VI/76 a prohlášení za mrtva vydané okresním soudem v Broumově 25. 10. 1948 č. M 3/48-10. Kdo byl prohlášen za mrtvého, v dokladu nebylo přečteno.",
+      "details": "Marie byla na listu vdova, František vdovec. Petr Špadt má úmrtní zápis z roku 1934, takže prohlášení z roku 1948 se ho nemusí týkat; bez čitelného jména se nic nedomýšlí. Na stejném listu jsou oba rodiče nevěsty označeni křížkem, ačkoli Kateřina Pidlužná zemřela podle party až 31. 12. 1969 – i to zůstává bez výkladu.",
+      "related_ids": [
+        "marie-chaloupkova",
+        "frantisek-chaloupka-1894",
+        "petr-spadt",
+        "catharina-miskowa",
+        "bartholomaeus-miskow"
+      ],
+      "sources": [
+        {
+          "label": "Rodinný dokument – oddací list František Chaloupka × Marie Špádtová (ONV Broumov č. R 10-111/48, 15. 12. 1948; kniha 1948, str. 151, č. 79)",
+          "detail": "Sňatek 15. 12. 1948. Ženich František Chaloupka, *26. 3. 1894 Kostelec n. Orlicí, rolník, vdovec, římskokatolické, Božanov čp. 48; rodiče Vojtěch Chaloupka, obuvník, a Anna roz. Schejbalová. Nevěsta Marie Špádtová, *3. 4. 1905 Brzuchovice /Polsko/, v zemědělství, vdova, řecko-katolické, Božanov čp. 48; rodiče + Bartoloměj Miška a + Kateřina roz. Podlužná. Svědci Bohumil Suchánek a Jarmila Borůvková (úředníci ONV Broumov). Listiny k překážkám: úmrtní list farního úřadu ŘK Horní Jelení 8. 12. 1947 č. VI/76; prohlášení za mrtva okresního soudu v Broumově 25. 10. 1948 č. M 3/48-10 (kdo byl prohlášen za mrtvého, v dokladu nebylo přečteno); dispens ONV Broumov 23. 11. 1948 č. F-22367/48. Výnosem MV č.j. 216/1-9/3-1949-V/1 z 14. 3. 1949 bylo nevěstě sňatkem přiznáno čs. státní občanství (zák. č. 102/1947 Sb.)."
+        },
+        {
+          "label": "Rodinný dokument – parte Miskiv Jekateriny Podlužné (Horní Jelení, oznámení 2. 1. 1970)",
+          "detail": "Zemřela ve středu 31. 12. 1969 ve večerních hodinách ve věku 88 let; pohřeb v pondělí 5. 1. 1970 ve 14 hod. v Horním Jelení z kostela Nejsvětější Trojice na místní hřbitov, do rodinného hrobu. V oznámení je uvedeno Horní Jelení č. 169 (zesnulá). Oznamují maminka, babička, prababička, sestra, švagrová, tchyně a teta; jménem příbuzenstva Rodina Vincencova, Marie Chalouková (Chaloupková), dcera a vnuci s rodinami."
+        }
+      ]
+    },
+    {
+      "id": "q-bartolomej-misto-narozeni",
+      "title": "Místo narození Bartoloměje Miškiva",
+      "summary": "Ukrajinský oddací list (druhopis 1955) uvádí narození v roce 1871 v obci v okrese Peremyšljany, jejíž jméno je v přepisu čteno nejistě jako Hnidiv/Hordiv. Souřadnice se nepřiřazují, dokud čtení nebude jistější.",
+      "details": "Otčestvo Bartoloměje je na témže listu nečitelné. Sňatek 14. 5. 1901 v Mereščivu je čitelný.",
+      "related_ids": [
+        "bartholomaeus-miskow",
+        "catharina-miskowa"
+      ],
+      "sources": [
+        {
+          "label": "Rodinný dokument – ukrajinský oddací list Miskiv × Pidluzhna (druhopis, 31. 12. 1955)",
+          "detail": "Miskiv (Мисків) Bartolomij (otčestvo nečitelné), nar. 1871 v obci čtené nejistě jako Hnidiv/Hordiv, okres Peremyšljany, Lvovská oblast. Pidluzhna Ekaterina Hryhorivna, nar. 1881 v Mereščiv. Sňatek 14. 5. 1901 (slovy: čtrnáctého května), zápis č. 2, matrika obce Mereščiv. Po sňatku oba příjmení Miskiv."
+        }
+      ]
+    },
+    {
+      "id": "q-katerina-sestra-1927",
+      "title": "Sestra narozená 24. 9. 1927 a Kateřina Vincencová",
+      "summary": "Ručně psaný lístek uvádí „Sestra: 24. 9. 1927 Mereščov“ bez křestního jména. Ve stromu je u Kateřiny Vincencové roz. Špadtové s precision=uncertain. Ztotožnění jména s tímto datem je z rodinné paměti a z party babičky (Rodina Vincencova), ne z lístku samotného.",
+      "details": "Křest dívky tohoto data nebyl v ř.-kat. matrikách Meryszczówa 1921–1936. Řeckokatolická matrika narozených 1873–1941 (CDIAL 201/4a/8800) není digitalizovaná.",
+      "related_ids": [
+        "katerina-vincencova",
+        "tadej-spadt",
+        "ludvik-spadt",
+        "marie-chaloupkova"
+      ],
+      "sources": [
+        {
+          "label": "Rodinný dokument – ručně psaný lístek s daty rodiny Miškiv/Špadt",
+          "detail": "„Marie Chaloupková rozená Miškiv. Matka: 3. 4. 1905 Brúchovice. Otec: Petr 4. 3. 1904 Kemr. [jméno před úmrtím čteno nejistě] zemřel 1. 11. 1934. Sestra: 24. 9. 1927 Mereščov. Bratr: Ludvík 3. 2. 1935 Mereščov. Tadeusz Szpadt 9. 5. 1931 Mereščov.“"
+        },
+        {
+          "label": "Rodinný dokument – parte Miskiv Jekateriny Podlužné (Horní Jelení, oznámení 2. 1. 1970)",
+          "detail": "Zemřela ve středu 31. 12. 1969 ve večerních hodinách ve věku 88 let; pohřeb v pondělí 5. 1. 1970 ve 14 hod. v Horním Jelení z kostela Nejsvětější Trojice na místní hřbitov, do rodinného hrobu. V oznámení je uvedeno Horní Jelení č. 169 (zesnulá). Oznamují maminka, babička, prababička, sestra, švagrová, tchyně a teta; jménem příbuzenstva Rodina Vincencova, Marie Chalouková (Chaloupková), dcera a vnuci s rodinami."
         }
       ]
     }
