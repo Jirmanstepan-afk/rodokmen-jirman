@@ -4938,6 +4938,112 @@
     }
    ],
    "plyne": "Rozina Klimšová je v roce 1793 nevěsta (31 let → narozena asi 1762). Rodiče v zápisu nejsou. Věk ženicha 33 → *asi 1760; Wenzl †1855 (89 let → *asi 1766) i jediný ledhujský Wenceslaus Winter z rejstříku (*26. 9. 1757) se s tím rozcházejí o 3–6 let."
+  },
+  {
+   "key": "53-47|33",
+   "src": "img/zdroje/53-47_s033_velky.jpg",
+   "crop": [
+    0,
+    0,
+    2000,
+    1090
+   ],
+   "entry": [
+    20,
+    40,
+    1980,
+    1070
+   ],
+   "title": "Sňatek Antonína Matěny (Matinna) a Veroniky – Velké Poříčí, únor 1825",
+   "zdroj": "SOA Zámrsk, sign. 53-47 (oddaní Velké Poříčí 1784–1832), snímek 33, p. 60, 1825",
+   "marks": [
+    {
+     "box": [
+      30,
+      66,
+      240,
+      120
+     ],
+     "lat": "Den 1.(7.?) [Februarius 1825]",
+     "cs": "den (1. nebo 7.) února 1825 – záznam stojí těsně před 8. 2. 1825 na následující straně",
+     "nejiste": true
+    },
+    {
+     "box": [
+      228,
+      58,
+      315,
+      120
+     ],
+     "lat": "56",
+     "cs": "číslo domu ženicha v rejstříku (56; v textu „N. 5…“)",
+     "nejiste": true
+    },
+    {
+     "box": [
+      312,
+      62,
+      630,
+      520
+     ],
+     "lat": "Anton Matinna, Inmann und Weber aus Groß-Porzitsch",
+     "cs": "ženich Antonín Matěna (psáno Matinna), podruh a tkadlec z Velkého Poříčí"
+    },
+    {
+     "box": [
+      712,
+      66,
+      792,
+      120
+     ],
+     "lat": "34",
+     "cs": "věk ženicha 34 let (asi *1790/91)"
+    },
+    {
+     "box": [
+      908,
+      62,
+      1262,
+      1040
+     ],
+     "lat": "Veronica, Tochter des Joseph Lor…, Inmann aus Groß-Porzitsch; Mutter Anna geb. Karl Matina, Inmann aus Hochsichl N. 23",
+     "cs": "nevěsta Veronika, dcera Josefa L…, podruha z Poříčí, a Anny rozené Matinové z č. 23; příjmení otce čteno nejistě",
+     "nejiste": true
+    },
+    {
+     "box": [
+      1276,
+      76,
+      1352,
+      130
+     ],
+     "lat": "30",
+     "cs": "věk nevěsty 30 let"
+    },
+    {
+     "box": [
+      1455,
+      66,
+      1945,
+      510
+     ],
+     "lat": "Beystand: Prokop Matzel(?), Richter aus Hronov; Anton Schimund(?), Kirchendiener aus Hronov",
+     "cs": "svědci: Prokop M…, rychtář z Hronova, a Anton Š…, kostelník z Hronova – jména čtena nejistě",
+     "nejiste": true
+    },
+    {
+     "box": [
+      1396,
+      771,
+      1936,
+      980
+     ],
+     "lat": "Copulavit Joannes Zeidler Curatus",
+     "cs": "oddával kurát Jan Zeidler (čteno nejistě)",
+     "nejiste": true
+    }
+   ],
+   "plyne": "Zápis z oddací knihy Velkého Poříčí (od 1784 vlastní matriky, signatury 53-21 až 53-25 a 53-47 až 53-49, všechny digitalizované) jmenuje v roce 1825 Antonína Matinnu, podruha a tkadlce z Poříčí, 34 let, s Veronikou. Povolání a obec se shodují s „Antonínem Matěnou, tkadlcem a podruhem z Velkého Poříčí“ ze zápisu 1851 (otec Kateřiny Barčákové), ale manželka v roce 1851 je Marie z č. 45, ne Veronika. Totožnost je tedy jen pravděpodobná: do stromu nejde; záznam ukazuje, kde hledat (Poříčí 53-47 až 53-49, křty 53-22/53-23)."
   }
  ]
 }

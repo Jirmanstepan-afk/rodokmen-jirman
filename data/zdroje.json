@@ -1091,6 +1091,13 @@
    "nazev": "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 130-7423 (poř.č. 8783), 1842-6.1922",
    "popis": "římskokatolická matrika ZEMŘELÝCH, Velká Ledhuje, Malá Ledhuje",
    "url": "https://aron.vychodoceskearchivy.cz/apu/4c6bed76-57f7-4258-9055-888edf66c911"
+  },
+  "53-47": {
+   "apu": "0ad1c357-d9f1-411b-a0e4-a8f29087232a",
+   "dao": "0ad1c357-d9f1-411b-a0e4-a8f29087232a",
+   "nazev": "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 53-47 (poř.č. 3717), 1784-1832",
+   "popis": "římskokatolická matrika ODDANÝCH, římskokatolický index ODDANÝCH, Velké Poříčí (11.1784-1832)",
+   "url": "https://aron.vychodoceskearchivy.cz/apu/0ad1c357-d9f1-411b-a0e4-a8f29087232a"
   }
  },
  "aliasy": {
@@ -5189,6 +5196,14 @@
    "nahled": "img/zdroje/53-4184_s074.jpg",
    "velky": "img/zdroje/53-4184_s074_velky.jpg",
    "vyrez_soubor": "z53-4184-s74-index-z-lit-s-1856-08-10-spacek-dorothea-hoch-sichel-iv-23.jpg"
+  },
+  "53-47|33": {
+   "signatura": "53-47",
+   "snimek": 33,
+   "url": "https://aron.vychodoceskearchivy.cz/apu/0ad1c357-d9f1-411b-a0e4-a8f29087232a/dao/0ad1c357-d9f1-411b-a0e4-a8f29087232a/file/9717fe57-b396-4f9c-9aa0-ac0507c844cf",
+   "vyrez": "celá strana",
+   "nahled": "img/zdroje/53-47_s033.jpg",
+   "velky": "img/zdroje/53-47_s033_velky.jpg"
   },
   "53-52|12": {
    "signatura": "53-52",

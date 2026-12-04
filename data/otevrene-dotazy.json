@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "Kanonický seznam je pole open_questions v data/rodokmen.json. Tento soubor je jeho kopie.",
   "open_questions": [
     {
@@ -2809,7 +2809,7 @@
       "id": "q-barcak-matena-predci",
       "title": "Odkud pocházeli Jakub Barčák st. a jaká byla rodná příjmení Veroniky Barčákové a Marie Matěnové?",
       "summary": "Zápis narození Vincence Barčáka 14. 4. 1851 (96-15 snímek 50) jmenuje oba páry prarodičů; jména jsou jistá, ale obec Jakuba st. a rodná příjmení obou babiček jsou čtena nejistě.",
-      "details": "Doloženo: † Jakub Barčák, chalupník, × † Veronika (rodiče Jakuba, výměnkáře z NS č. 43); Antonín Matěna, tkadlec a podruh z Velkého Poříčí, × Marie z Poříčí č. 45 (rodiče Kateřiny). Domněnka: obec Jakuba st. čtena „B?ezowice / Zbečník(?)“, snad farnost Hronov; Veronika rozená „Jelínková(?)“; Marie rozená „Pašťálková / Hadělková(?)“. Zápisy 1874 (96-4230 snímek 38, 96-4232 snímek 76) čtou Antonína i jako „Mašína“. Velké Poříčí má vlastní matriky narozených až od 8/1841 (53-24); starší zápisy jsou v hronovských knihách 53-*. Další krok: sňatek Jakuba Barčáka × Kateřiny Matěnové (96-14 / 96-4228) se jmény a čísly domů, pak křest Kateřiny v hronovských matrikách.",
+      "details": "Doloženo: † Jakub Barčák, chalupník, × † Veronika (rodiče Jakuba, výměnkáře z NS č. 43); Antonín Matěna, tkadlec a podruh z Velkého Poříčí, × Marie z Poříčí č. 45 (rodiče Kateřiny). Domněnka: obec Jakuba st. čtena „B?ezowice / Zbečník(?)“, snad farnost Hronov; Veronika rozená „Jelínková(?)“; Marie rozená „Pašťálková / Hadělková(?)“. Zápisy 1874 (96-4230 snímek 38, 96-4232 snímek 76) čtou Antonína i jako „Mašína“. Další krok: sňatek Jakuba Barčáka × Kateřiny Matěnové (96-14 / 96-4228) se jmény a čísly domů, pak křest Kateřiny v hronovských matrikách. Kolo CV (5. 12. 2026): Oprava – Velké Poříčí má vlastní digitalizované matriky už od 1784: narození 53-21 (5.1784–9.1804), 53-22 (1804–1831), 53-23 (1832–7.1841, rejstřík jen 1832–1834), 53-24 (8.1841–8.1850), 53-25 (7.1850–5.1862); oddaní 53-47 (11.1784–1832, rejstřík na konci), 53-48 (1833–1842), 53-49 (1843–11.1862). Sňatek Jakuba Barčáka × Kateřiny Matěnové NENÍ v oddacích knihách Poříčí 1843 – únor 1851 (53-49, snímky 4–39, čtena jména všech ženichů), ani v Machově 1836–1851 (96-16, snímky 3–29); 53-48 (1834–1842) čten jen částečně (snímky 5–23, jména ženichů místy oříznutá). V oddacím rejstříku 53-47 je Antonín Matinna (p. 60, únor 1825, snímek 33): ženich 34 let, podruh a tkadlec z Velkého Poříčí, nevěsta Veronika (30 let), dcera Josefa L… z Poříčí č. 5 a Anny rozené Matinové z č. 23. Povolání i obec odpovídají Antonínu Matěnovi z roku 1851, manželka 1851 je ale Marie z č. 45, ne Veronika; totožnost není prokázaná (možný druhý sňatek po Veronice, ten by byl v 53-48). Poznámka: Matinna je v indexu křtů 53-22 u dětí 1825–1829 (Veronika 1825, Anna 1826/1827, Maria 1829, Josefa), Kateřina tam není (rejstřík jen křestní jména čtená nejistě). Další krok: dočíst 53-48 (1834–1842) pro Antonína Matěnu × Marii a sňatek Barčák × Matěnová; křest Kateřiny hledat v 53-22/53-23 podle věku z jejího úmrtí (Machov Z 96-4231 / Poříčí).",
       "related_ids": [
         "jakub-barcak-st",
         "veronika-barcakova-st",
@@ -2824,6 +2824,13 @@
           "signatura": "96-15",
           "detail": "snímek 50; otec Jakub Barčák, výměnkář, „vlastní syn † Jakuba Barčáka, chalupníka … a manželky jeho † Veroniky“; matka Kateřina, „vlastní dcera Antonína Matěny, tkadlce a podruha z Velkého Poříčí, a manželky jeho Marye … z Poříčí No. 45“; výřez vypisy/96-15/n96-15-s50-1851-04-14-vincenc-barcak-prarodice-jakub-veronika-antonin-matena-marie.jpg",
           "apu": "https://aron.vychodoceskearchivy.cz/apu/89e9015b-d31a-4b96-8437-085cfa61151f/dao/89e9015b-d31a-4b96-8437-085cfa61151f/file/8665d411-be06-4ab6-9d35-13b4e2daabb2"
+        },
+        {
+          "label": "ARON, sňatek Antonín Matinna × Veronika, Velké Poříčí, únor 1825 (kandidát na otce Kateřiny Barčákové)",
+          "signatura": "53-47",
+          "detail": "snímek 33, p. 60; anotace img/zdroje/53-47_s033_anotace.jpg",
+          "apu": "0ad1c357-d9f1-411b-a0e4-a8f29087232a",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/0ad1c357-d9f1-411b-a0e4-a8f29087232a"
         }
       ]
     },
