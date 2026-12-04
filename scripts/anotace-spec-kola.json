@@ -4372,6 +4372,572 @@
     }
    ],
    "plyne": "Věk 60 let přesně odpovídá Josefovi, synovi Václava Wintera a Rosiny Klimšové, pokřtěnému 11. 4. 1797 v Ledhujích č. 26 (130-17 snímek 30). Dům č. 45 je rodinný dům Winterů (1819 Václav, 1826 Josef s dcerou Marií, 1855 výměnkář Václav). Jde o velmi pravděpodobnou shodu, ale zápis neuvádí rodiče, takže úmrtí do stromu nezapisuji. Zajímavost: Josef byl krejčí (Schneider), ne tkadlec jako otec a bratr František."
+  },
+  {
+   "key": "130-5|68",
+   "src": "img/zdroje/130-5_s068_velky.jpg",
+   "crop": [
+    140,
+    20,
+    1900,
+    250
+   ],
+   "entry": [
+    160,
+    85,
+    1850,
+    240
+   ],
+   "title": "Křest Benedikta, syna Jana Klimeše a Kateřiny – Suchý Důl, 21. 3. 1760",
+   "zdroj": "SOA Hradec Králové, Sbírka matrik, sign. 130-5 (Police, N), snímek 68, levá strana (pag. 130), březen 1760",
+   "marks": [
+    {
+     "box": [
+      850,
+      25,
+      1230,
+      85
+     ],
+     "lat": "In Martio Ao 1760",
+     "cs": "v březnu roku 1760"
+    },
+    {
+     "box": [
+      165,
+      90,
+      250,
+      150
+     ],
+     "lat": "21 (na okraji K)",
+     "cs": "21. (března); písmeno K = rejstříkové písmeno příjmení Klimeš",
+     "nejiste": true
+    },
+    {
+     "box": [
+      265,
+      85,
+      520,
+      145
+     ],
+     "lat": "Ex Suchodol",
+     "cs": "ze Suchého Dolu"
+    },
+    {
+     "box": [
+      1595,
+      95,
+      1830,
+      145
+     ],
+     "lat": "infantem nomine Benedictum",
+     "cs": "dítě jménem Benedikt"
+    },
+    {
+     "box": [
+      745,
+      140,
+      1300,
+      185
+     ],
+     "lat": "Patre Joanne Klimesch",
+     "cs": "otec Jan Klimeš"
+    },
+    {
+     "box": [
+      1315,
+      140,
+      1640,
+      185
+     ],
+     "lat": "Matre Catharina",
+     "cs": "matka Kateřina"
+    },
+    {
+     "box": [
+      265,
+      185,
+      1470,
+      235
+     ],
+     "lat": "coram Patrinis Joanne Klimesch & Dorothea Hl…kin ex eodem",
+     "cs": "kmotři Jan Klimeš a Dorota (příjmení nejisté) ze stejné obce",
+     "nejiste": true
+    }
+   ],
+   "plyne": "V roce 1760 se v Suchém Dole křtí Benedikt, syn Jana Klimeše a Kateřiny; kmotr je jiný Jan Klimeš téže obce (snad ženichův otec z oddacího zápisu 1758). Čas (16 měsíců po svatbě 13. 11. 1758) i místo sedí na pár Jan Klimeš × Kateřina Šedá, ale zápis nemá dívčí jméno matky ani číslo domu, takže ztotožnění zůstává domněnkou. Rosina to není."
+  },
+  {
+   "key": "130-5|98",
+   "src": "img/zdroje/130-5_s098_velky.jpg",
+   "crop": [
+    40,
+    0,
+    1900,
+    310
+   ],
+   "entry": [
+    60,
+    90,
+    1850,
+    300
+   ],
+   "title": "Křest Kateřiny, dcery Jana Klimeše a Kateřiny – Suchý Důl, 5. 3. 1763",
+   "zdroj": "SOA Hradec Králové, Sbírka matrik, sign. 130-5 (Police, N), snímek 98, pravá strana (pag. 191), březen 1763 (den podle rejstříku 130-42: 5. 3.)",
+   "marks": [
+    {
+     "box": [
+      60,
+      110,
+      110,
+      200
+     ],
+     "lat": "5(?) (na okraji K)",
+     "cs": "5. (března 1763), čteno podle rejstříku",
+     "nejiste": true
+    },
+    {
+     "box": [
+      125,
+      100,
+      350,
+      160
+     ],
+     "lat": "Ex Suchodol",
+     "cs": "ze Suchého Dolu"
+    },
+    {
+     "box": [
+      1450,
+      100,
+      1650,
+      160
+     ],
+     "lat": "nomine Catharinam",
+     "cs": "jménem Kateřina"
+    },
+    {
+     "box": [
+      395,
+      170,
+      830,
+      225
+     ],
+     "lat": "Patre Joanne Klimesh",
+     "cs": "otec Jan Klimeš"
+    },
+    {
+     "box": [
+      870,
+      170,
+      1150,
+      225
+     ],
+     "lat": "Matt Catharina",
+     "cs": "matka Kateřina"
+    },
+    {
+     "box": [
+      1180,
+      170,
+      1830,
+      230
+     ],
+     "lat": "Patrinis Mathia Tichayek & Catharina Osobin",
+     "cs": "kmotři Matěj Tichayek (Tichý?) a Kateřina Osobová"
+    },
+    {
+     "box": [
+      125,
+      230,
+      720,
+      290
+     ],
+     "lat": "utroq(ue) ex eodem loco",
+     "cs": "oba ze stejné obce"
+    }
+   ],
+   "plyne": "Druhé doložené dítě páru Jan Klimeš × Kateřina v Suchém Dole (po Benediktovi 1760). V rejstříku 130-42 pod písmenem K není mezi březnem 1760 a březnem 1763 žádný další křest s Suchým Dolem, který by patřil tomuto páru; Rosina (*asi 1762) tu není."
+  },
+  {
+   "key": "130-5|109",
+   "src": "img/zdroje/130-5_s109_velky.jpg",
+   "crop": [
+    200,
+    95,
+    1880,
+    290
+   ],
+   "entry": [
+    225,
+    110,
+    1850,
+    280
+   ],
+   "title": "Křest Kateřiny, dcery Jana Klimeše a Kateřiny – Suchý Důl, 2. 7. 1764",
+   "zdroj": "SOA Hradec Králové, Sbírka matrik, sign. 130-5 (Police, N), snímek 109, levá strana (pag. 212), červenec 1764",
+   "marks": [
+    {
+     "box": [
+      240,
+      115,
+      320,
+      165
+     ],
+     "lat": "2 (die) – červenec",
+     "cs": "2. (července 1764; pod nadpisem In Julio)"
+    },
+    {
+     "box": [
+      330,
+      115,
+      530,
+      170
+     ],
+     "lat": "Ex Suchodol",
+     "cs": "ze Suchého Dolu"
+    },
+    {
+     "box": [
+      1445,
+      120,
+      1650,
+      170
+     ],
+     "lat": "nomine Catharinam",
+     "cs": "jménem Kateřina"
+    },
+    {
+     "box": [
+      525,
+      170,
+      950,
+      225
+     ],
+     "lat": "Patre Joanne Klimesh",
+     "cs": "otec Jan Klimeš"
+    },
+    {
+     "box": [
+      985,
+      170,
+      1140,
+      225
+     ],
+     "lat": "Matre Catharina",
+     "cs": "matka Kateřina"
+    },
+    {
+     "box": [
+      1255,
+      170,
+      1840,
+      225
+     ],
+     "lat": "Levante Dorothea Hruschkin ex Hlawniow",
+     "cs": "kmotra Dorota Hruškinová z Hlavňova",
+     "nejiste": true
+    },
+    {
+     "box": [
+      325,
+      215,
+      1110,
+      270
+     ],
+     "lat": "& Wenceslao Klimesh ex Suchodol",
+     "cs": "a Václav Klimeš ze Suchého Dolu"
+    }
+   ],
+   "plyne": "Třetí doložené dítě Jana Klimeše a Kateřiny v Suchém Dole; jméno Kateřina se opakuje po dítěti z března 1763 (to zřejmě zemřelo). Kmotr Václav Klimeš ze Suchého Dolu je příbuzný nebo soused. Ani zde, ani v rejstříku 1759–1766 není Rosina."
+  },
+  {
+   "key": "130-5|86",
+   "src": "img/zdroje/130-5_s086_velky.jpg",
+   "crop": [
+    20,
+    0,
+    1780,
+    370
+   ],
+   "entry": [
+    20,
+    200,
+    1720,
+    360
+   ],
+   "title": "Past: křest Rosiny, dcery Jana Horáka a Kateřiny – Suchý Důl, únor 1762",
+   "zdroj": "SOA Hradec Králové, Sbírka matrik, sign. 130-5 (Police, N), snímek 86, pravá strana (pag. 167), únor 1762",
+   "marks": [
+    {
+     "box": [
+      690,
+      0,
+      1250,
+      60
+     ],
+     "lat": "In Februario 1762",
+     "cs": "v únoru 1762"
+    },
+    {
+     "box": [
+      85,
+      205,
+      300,
+      265
+     ],
+     "lat": "Ex Suchodol",
+     "cs": "ze Suchého Dolu"
+    },
+    {
+     "box": [
+      1400,
+      195,
+      1600,
+      250
+     ],
+     "lat": "nomine Rosinam",
+     "cs": "jménem Rosina"
+    },
+    {
+     "box": [
+      430,
+      245,
+      820,
+      300
+     ],
+     "lat": "Patre Joanne Horak",
+     "cs": "otec Jan Horák (ne Klimeš)"
+    },
+    {
+     "box": [
+      820,
+      245,
+      1140,
+      300
+     ],
+     "lat": "Matre Catharina",
+     "cs": "matka Kateřina"
+    },
+    {
+     "box": [
+      1150,
+      250,
+      1710,
+      300
+     ],
+     "lat": "coram Patrinis Susanna Kra…",
+     "cs": "kmotři Zuzana Kra…(?) a",
+     "nejiste": true
+    },
+    {
+     "box": [
+      20,
+      305,
+      900,
+      355
+     ],
+     "lat": "… & Francisco Kralzik ex eodem",
+     "cs": "František Králík(?) z téže obce",
+     "nejiste": true
+    }
+   ],
+   "plyne": "Rosina z roku 1762 ze Suchého Dolu s matkou Kateřinou a otcem Janem je dcerou Jana HORÁKA, ne Klimeše – proto ji nelze považovat za Rozinu Klimšovou (Winterovou). Stejné jméno, obec i rok je past; do stromu nejde."
+  },
+  {
+   "key": "130-5|142",
+   "src": "img/zdroje/130-5_s142_velky.jpg",
+   "crop": [
+    20,
+    85,
+    1780,
+    380
+   ],
+   "entry": [
+    30,
+    85,
+    1760,
+    375
+   ],
+   "title": "Křest Václava, syna Jiřího Wintera a Ludmily – Chota, 30. 1. 1768",
+   "zdroj": "SOA Hradec Králové, Sbírka matrik, sign. 130-5 (Police, N), snímek 142, pravá strana, leden 1768",
+   "marks": [
+    {
+     "box": [
+      35,
+      90,
+      90,
+      145
+     ],
+     "lat": "30",
+     "cs": "30. (ledna 1768)"
+    },
+    {
+     "box": [
+      100,
+      115,
+      345,
+      175
+     ],
+     "lat": "Ex Chota",
+     "cs": "z Choty (ne z Ledhují)"
+    },
+    {
+     "box": [
+      1620,
+      100,
+      1740,
+      150
+     ],
+     "lat": "nomine Wen-",
+     "cs": "jménem Václav (rozděleno)"
+    },
+    {
+     "box": [
+      115,
+      195,
+      275,
+      250
+     ],
+     "lat": "-ceslaum",
+     "cs": "-ceslaum"
+    },
+    {
+     "box": [
+      1020,
+      170,
+      1590,
+      225
+     ],
+     "lat": "Patre Georgio Winter",
+     "cs": "otec Jiří Winter"
+    },
+    {
+     "box": [
+      1600,
+      170,
+      1760,
+      225
+     ],
+     "lat": "Matre",
+     "cs": "matka"
+    },
+    {
+     "box": [
+      125,
+      255,
+      360,
+      315
+     ],
+     "lat": "Ludmilla",
+     "cs": "Ludmila"
+    },
+    {
+     "box": [
+      385,
+      235,
+      1740,
+      315
+     ],
+     "lat": "Levante Wenceslao Kubeczek & Dorothea Ruttrowa",
+     "cs": "kmotři Václav Kubíček a Dorota Ruttrowá(?)",
+     "nejiste": true
+    }
+   ],
+   "plyne": "Jediný další Václav Winter v rejstříku 130-42 (1760–1776) – ale z Choty, rodiče Jiří a Ludmila. V 1855 by mu bylo 87 let (zápis úmrtí 89), při svatbě 1793 25 (zápis 33). Nesedí na věk ani na ledhujskou chalupu č. 26 a není propojen; jen kandidát."
+  },
+  {
+   "key": "130-17|5",
+   "src": "img/zdroje/130-17_s005_velky.jpg",
+   "crop": [
+    20,
+    545,
+    1960,
+    780
+   ],
+   "entry": [
+    35,
+    570,
+    1930,
+    770
+   ],
+   "title": "Sňatek Václava Wintera a Roziny Klimšové – Ledhuje č. 26, 11. 6. 1793",
+   "zdroj": "SOA Zámrsk, sign. 130-17, snímek 5, pravá strana, 1793",
+   "marks": [
+    {
+     "box": [
+      40,
+      590,
+      330,
+      640
+     ],
+     "lat": "11. Junii",
+     "cs": "11. června (1793)"
+    },
+    {
+     "box": [
+      405,
+      635,
+      480,
+      700
+     ],
+     "lat": "26",
+     "cs": "číslo domu 26"
+    },
+    {
+     "box": [
+      490,
+      575,
+      710,
+      765
+     ],
+     "lat": "Wenceslaus Winter textor",
+     "cs": "ženich Václav Winter, tkadlec"
+    },
+    {
+     "box": [
+      815,
+      605,
+      910,
+      660
+     ],
+     "lat": "33",
+     "cs": "věk ženicha 33 let (cca *1760)",
+     "nejiste": true
+    },
+    {
+     "box": [
+      1005,
+      545,
+      1280,
+      665
+     ],
+     "lat": "Rosina Klimschiana",
+     "cs": "nevěsta Rozina Klimšová"
+    },
+    {
+     "box": [
+      1320,
+      595,
+      1410,
+      645
+     ],
+     "lat": "31",
+     "cs": "věk nevěsty 31 let (cca *1762)",
+     "nejiste": true
+    },
+    {
+     "box": [
+      1490,
+      565,
+      1730,
+      745
+     ],
+     "lat": "Wenceslaus Rutter, Antonius Klemt",
+     "cs": "svědci Václav Rutter(?) a Antonín Klemt(?)",
+     "nejiste": true
+    }
+   ],
+   "plyne": "Rozina Klimšová je v roce 1793 nevěsta (31 let → narozena asi 1762). Rodiče v zápisu nejsou. Věk ženicha 33 → *asi 1760; Wenzl †1855 (89 let → *asi 1766) i jediný ledhujský Wenceslaus Winter z rejstříku (*26. 9. 1757) se s tím rozcházejí o 3–6 let."
   }
  ]
 }
