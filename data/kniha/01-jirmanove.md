@@ -138,7 +138,12 @@ Antonín ovdověl ve třiatřiceti nebo čtyřiatřiceti letech a po třinácti 
 
 Tady jsem v dřívějších kolech udělal chybu. Slovo „Wittwer“ jsem přečetl jako „Weber“ a ženicha z roku 1825 vyřadil jako jiného, svobodného muže. Teprve smrt Marie v lednu 1824 ukázala, že je to stejný člověk.
 
-> Domněnka: Kateřina, Annina starší sestra, se podle věku (31 let v září 1850) narodila kolem roku 1819, tedy mezi Jakubem a Annou. Její křest jsem nenašel. Zápisy z let 1850 a 1851 navíc uvádějí její rodiče bez křížku, ačkoli oba už od roku 1825 nežili. Nejspíš farář opsal jména z křestního listu, ale jistota to není [?q-barcak-matena-predci].
+
+Zkoušel jsem jít o generaci dál. Křest Antonína (kolem roku 1790) ani Marie (kolem 1792/93) jsem v hronovských ani poříčských rejstřících nenašel. Jediný Anton Matina v Hronově se narodil 1785 a jeho otec byl Norbert, ne Jakub. U sňatku jeho otce jsem ale narazil na stopu. Dne 9. února 1807 se v Hronově oženil „Jakob Matinna, domkář z Dolního Adršpachu č. 43“, šestapadesátiletý vdovec, s čtyřicetiletou vdovou Monikou z Hronova č. 85.[^53-44/18: sňatek Jakuba Matinny a Moniky B… 9. 2. 1807] Hronov č. 85 je stejný dům, ve kterém se v roce 1814 ženil Antonín jako syn Jakuba Matinny. Je to tedy velmi pravděpodobně Antonínův otec a Antonín by byl z jeho prvního manželství, možná narozený právě v Dolním Adršpachu. Zápis ale Antonína nejmenuje, proto to bereme jen jako stopu [?q-barcak-matena-predci].
+
+![53-44/18] Svatba Jakuba Matinny z Dolního Adršpachu a Moniky z Hronova č. 85 dne 9. února 1807.
+
+> Domněnka: Kateřina, Annina starší sestra, se podle věku (31 let v září 1850) narodila kolem roku 1819, tedy mezi Jakubem a Annou. Teď jsem její křest hledal řádek po řádku v Hronově i ve Velkém Poříčí od prosince 1817 do prosince 1820 a v rejstřících i pro roky 1814–1824. Žádná Matinna ani Matěnová, jejíž rodiče by byli Antonín a Marie, tam není. Zápisy z let 1850 a 1851 navíc uvádějí její rodiče bez křížku, ačkoli oba už od roku 1825 nežili. Nejspíš farář opsal jména z křestního listu, ale jistota to není. Proto už Kateřinu k Antonínovi a Marii nepřipojuji jako jistou dceru, jen jako kandidátku [?q-barcak-matena-predci].
 
 > Domněnka: Veronika Barčáková mohla být rozená Jelínková; čtení je nejisté [?q-barcak-matena-predci]. U porodu byla porodní bába Alžběta Jirmanová z Machova č. 74. Marie byla dcerou podruha [[frantisek-kubecek-machov21|Františka Kubečka]] a [[frantiska-zidova|Františky]], dcery Karla Žida z Machova č. 11.
 

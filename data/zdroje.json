@@ -1119,6 +1119,27 @@
    "nazev": "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 53-68 (poř.č. 3763), 1818-1839",
    "popis": "římskokatolická matrika ZEMŘELÝCH, římskokatolický index ZEMŘELÝCH, Velké Poříčí (7.1818-1839)\nindex 1818-1834",
    "url": "https://aron.vychodoceskearchivy.cz/apu/c0696f55-ead5-4135-b89d-03c6783974a6"
+  },
+  "53-45": {
+   "apu": "f8f0a59f-7c07-4998-9e3e-bb9d3c4ab92c",
+   "dao": "f8f0a59f-7c07-4998-9e3e-bb9d3c4ab92c",
+   "nazev": "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 53-45 (poř.č. 3711), 1833-1870",
+   "popis": "římskokatolická matrika ODDANÝCH, římskokatolický index ODDANÝCH, Hronov\nindex pouze 1833-1834",
+   "url": "https://aron.vychodoceskearchivy.cz/apu/f8f0a59f-7c07-4998-9e3e-bb9d3c4ab92c"
+  },
+  "182-5": {
+   "apu": "5bf8a17e-8d0f-4380-afcb-0dc6bdc85f8a",
+   "dao": "5bf8a17e-8d0f-4380-afcb-0dc6bdc85f8a",
+   "nazev": "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 182-5 (poř.č. 12832), 1785-1859",
+   "popis": "římskokatolická matrika NAROZENÝCH, Dolní Adršpach",
+   "url": "https://aron.vychodoceskearchivy.cz/apu/5bf8a17e-8d0f-4380-afcb-0dc6bdc85f8a"
+  },
+  "53-21": {
+   "apu": "044afdf3-8720-4153-abe8-6a25637a6929",
+   "dao": "044afdf3-8720-4153-abe8-6a25637a6929",
+   "nazev": "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 53-21 (poř.č. 3674), 1784-1804",
+   "popis": "římskokatolická matrika NAROZENÝCH, římskokatolický index NAROZENÝCH, Velké Poříčí (5.1784-9.1804)",
+   "url": "https://aron.vychodoceskearchivy.cz/apu/044afdf3-8720-4153-abe8-6a25637a6929"
   }
  },
  "aliasy": {
@@ -5249,6 +5270,14 @@
    "nahled": "img/zdroje/53-4184_s074.jpg",
    "velky": "img/zdroje/53-4184_s074_velky.jpg",
    "vyrez_soubor": "z53-4184-s74-index-z-lit-s-1856-08-10-spacek-dorothea-hoch-sichel-iv-23.jpg"
+  },
+  "53-44|18": {
+   "signatura": "53-44",
+   "snimek": 18,
+   "url": "https://aron.vychodoceskearchivy.cz/apu/4afb0cd7-3984-4d3d-9da5-63edf5b3a407/dao/4afb0cd7-3984-4d3d-9da5-63edf5b3a407/file/4c80c4bf-023a-4e5a-ada8-def66db8b4c3",
+   "vyrez": "celá strana",
+   "nahled": "img/zdroje/53-44_s018.jpg",
+   "velky": "img/zdroje/53-44_s018_velky.jpg"
   },
   "53-44|23": {
    "signatura": "53-44",
