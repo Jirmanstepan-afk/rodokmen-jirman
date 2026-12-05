@@ -6391,6 +6391,83 @@
         }
       ],
       "plyne": "Třetí zápis, který pojmenovává Kateřininy rodiče (po sňatku 1850 a narození Vincence 1851): Antonín Matěna, tkadlec z Velkého Poříčí, a Marie rozená Paštiálková z Poříčí č. 45. Přibyl druhý syn František; Kateřinino rodiště zápis neuvádí."
+    },
+    {
+      "key": "53-21|23",
+      "src": "img/zdroje/53-21_s023_velky.jpg",
+      "crop": [
+        0,
+        0,
+        2000,
+        681
+      ],
+      "entry": [
+        60,
+        185,
+        1990,
+        600
+      ],
+      "title": "Mrtvě narozené dítě Schimek – Velké Poříčí č. 16, 30. října 1792",
+      "zdroj": "SOA Zámrsk, sign. 53-21 (Velké Poříčí, narození), snímek 23, levá strana (pag. 38), 3. zápis",
+      "marks": [
+        {
+          "box": [
+            98,
+            195,
+            371,
+            470
+          ],
+          "lat": "Den 30. todtgeboren … Hebamme Maria Swoboda aus Gross-Poritsch",
+          "cs": "30. října (1792) mrtvě narozeno; porodní bába Marie Svobodová z Velkého Poříčí",
+          "pos": "top"
+        },
+        {
+          "box": [
+            244,
+            215,
+            352,
+            293
+          ],
+          "lat": "16",
+          "cs": "dům č. 16",
+          "pos": "top"
+        },
+        {
+          "box": [
+            400,
+            254,
+            645,
+            381
+          ],
+          "lat": "Schimek",
+          "cs": "příjmení dítěte Schimek (Šimek); jméno chybí, dítě bylo mrtvě narozené",
+          "pos": "top"
+        },
+        {
+          "box": [
+            1006,
+            195,
+            1211,
+            440
+          ],
+          "lat": "Anton Schimek, Feldgärtner",
+          "cs": "otec Anton (Antonín) Schimek, polní zahradník",
+          "pos": "bottom"
+        },
+        {
+          "box": [
+            1230,
+            195,
+            1436,
+            586
+          ],
+          "lat": "Katharina Schimekin, geborne Kostrhun(?) aus Gross-Poritsch",
+          "cs": "matka Kateřina, rozená Kostrhunová(?) z Velkého Poříčí (rodné jméno čteno nejistě)",
+          "pos": "bottom",
+          "nejiste": true
+        }
+      ],
+      "plyne": "Ve Velkém Poříčí žil roku 1792 Anton Schimek s manželkou Kateřinou; jejich mrtvě narozené dítě je zapsáno 30. 10. 1792. Že by to byl otec Marie Šimcové (*asi 1793/94, manželka Tobiáše Marouly), zápis nedokazuje – čísla domů 16 a 23 se liší a pro Marii se zde žádný křest nenašel."
     }
   ]
 }
