@@ -2,7 +2,7 @@
   "meta": {
     "title": "Rodokmen rodiny Jirman",
     "subtitle": "Štěpán Jirman a jeho předkové — podle veřejných matrik a rodinných podkladů",
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "timezone": "Europe/Helsinki",
     "sources_files": [
       "ROD-1.md",
@@ -8312,10 +8312,15 @@
       "id": "jakub-barcak",
       "name": "Jakub Barčák",
       "maiden": null,
-      "birth": null,
+      "birth": {
+        "display": "asi 1807/08",
+        "precision": "year",
+        "date": "1808",
+        "note": "Věk 42 let při sňatku 17. 9. 1850 (96-4228 snímek 17)."
+      },
       "baptism": null,
       "death": null,
-      "occupation": "výměnkář",
+      "occupation": "podruh (1850), výměnkář (1851)",
       "places": [
         "Nízká Srbská č. 43"
       ],
@@ -8343,19 +8348,35 @@
           "detail": "snímek 76",
           "apu": "32dc0308-37a8-442e-966b-23c39ed3029e",
           "url": "https://aron.vychodoceskearchivy.cz/apu/32dc0308-37a8-442e-966b-23c39ed3029e/dao/32dc0308-37a8-442e-966b-23c39ed3029e/file/b98fd398-e6c8-4c16-b108-2cf3bfd18e12"
+        },
+        {
+          "label": "ARON, sňatek 17. 9. 1850 Jakub Barčák (vdovec) × Kateřina Matěnová, Nízká Srbská",
+          "signatura": "96-4228",
+          "detail": "snímek 17, pag. 14; anotace img/zdroje/96-4228_s017_anotace.jpg",
+          "apu": "64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd"
         }
       ],
       "notes": [
         "Otec Vincence *1851; výměnkář v NS č. 43 (1851), v roce 1874 už nežil (†). Podle zápisu 1851 syn †Jakuba Barčáka, chalupníka (místo čteno nejistě), a †Veroniky (rodné příjmení nejisté) z NS č. 43.",
-        "Rodiče podle zápisu narození syna Vincence 14. 4. 1851 (96-15 snímek 50): † Jakub Barčák, chalupník, a † Veronika – kolo BY."
+        "Rodiče podle zápisu narození syna Vincence 14. 4. 1851 (96-15 snímek 50): † Jakub Barčák, chalupník, a † Veronika – kolo BY.",
+        "Sňatek 17. 9. 1850 (96-4228 snímek 17, pag. 14): vdovec od 1. 11. 1849, 42 let, podruh v Nízké Srbské č. 43, vlastní syn † Jakuba Barčáka, chalupníka a rolníka z (místo nečitelné), a † Veroniky (příjmení nečitelné). Jeho první manželka, zemřelá 1. 11. 1849, zatím není dohledána."
       ],
-      "interesting": []
+      "interesting": [
+        "Při sňatku 1850 byl vdovec od 1. 11. 1849 – Kateřina Matěnová byla jeho druhá manželka a Vincenc se narodil 14. 4. 1851, tedy 209 dní po svatbě.",
+        "Svědkem byl chalupník Jan z NS č. 43 – tedy z domu, kde ženich bydlel jako podruh; druhý svědek Jan byl chalupník z NS č. 61 (příjmení obou jsou nejistě čtena)."
+      ]
     },
     {
       "id": "katerina-matenova",
       "name": "Kateřina Barčáková",
       "maiden": "Matěnová",
-      "birth": null,
+      "birth": {
+        "display": "asi 1818/19",
+        "precision": "year",
+        "date": "1819",
+        "note": "Věk 31 let při sňatku 17. 9. 1850 (96-4228 snímek 17); křest zatím nenalezen."
+      },
       "baptism": null,
       "death": null,
       "occupation": null,
@@ -8386,11 +8407,19 @@
           "detail": "snímek 76",
           "apu": "32dc0308-37a8-442e-966b-23c39ed3029e",
           "url": "https://aron.vychodoceskearchivy.cz/apu/32dc0308-37a8-442e-966b-23c39ed3029e/dao/32dc0308-37a8-442e-966b-23c39ed3029e/file/b98fd398-e6c8-4c16-b108-2cf3bfd18e12"
+        },
+        {
+          "label": "ARON, sňatek 17. 9. 1850 Jakub Barčák (vdovec) × Kateřina Matěnová, Nízká Srbská",
+          "signatura": "96-4228",
+          "detail": "snímek 17, pag. 14; anotace img/zdroje/96-4228_s017_anotace.jpg",
+          "apu": "64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd"
         }
       ],
       "notes": [
         "Dcera Antonína Matěny, tkadlce a podruha z Velkého Poříčí, a Marie (příjmení nejisté) z Poříčí č. 45 (96-15 snímek 50; 96-4230 snímek 38). V zápisu 1874 (96-4232 snímek 76) psáno „Mašíny“.",
-        "Rodiče podle zápisu narození syna Vincence 14. 4. 1851 (96-15 snímek 50): Antonín Matěna, tkadlec a podruh z Velkého Poříčí, a Marie z Poříčí č. 45 – kolo BY."
+        "Rodiče podle zápisu narození syna Vincence 14. 4. 1851 (96-15 snímek 50): Antonín Matěna, tkadlec a podruh z Velkého Poříčí, a Marie z Poříčí č. 45 – kolo BY.",
+        "Sňatek 17. 9. 1850 (96-4228 snímek 17): Kateřina Matěnová, 31 let, vlastní dcera Antonína Matěny, tkadlce z Velkého Poříčí, a manželky jeho Marie, rozené Paštálkové z Poříčí č. 45 (čteno nejistě). Ženich vdovec Jakub Barčák. Z věku vychází narození asi 1818/19; křest není v rejstříku narozených 53-22 (1804–1831, písmeno M) ani na stranách říjen 1818 – listopad 1819."
       ],
       "interesting": []
     },
@@ -11487,10 +11516,18 @@
           "signatura": "96-15",
           "detail": "snímek 50; otec Jakub Barčák, výměnkář, „vlastní syn † Jakuba Barčáka, chalupníka … a manželky jeho † Veroniky“; matka Kateřina, „vlastní dcera Antonína Matěny, tkadlce a podruha z Velkého Poříčí, a manželky jeho Marye … z Poříčí No. 45“; výřez vypisy/96-15/n96-15-s50-1851-04-14-vincenc-barcak-prarodice-jakub-veronika-antonin-matena-marie.jpg",
           "apu": "https://aron.vychodoceskearchivy.cz/apu/89e9015b-d31a-4b96-8437-085cfa61151f/dao/89e9015b-d31a-4b96-8437-085cfa61151f/file/8665d411-be06-4ab6-9d35-13b4e2daabb2"
+        },
+        {
+          "label": "ARON, sňatek 17. 9. 1850 Jakub Barčák (vdovec) × Kateřina Matěnová, Nízká Srbská",
+          "signatura": "96-4228",
+          "detail": "snímek 17, pag. 14; anotace img/zdroje/96-4228_s017_anotace.jpg",
+          "apu": "64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd"
         }
       ],
       "notes": [
-        "Manželka Jakuba Barčáka st., matka Jakuba Barčáka; v dubnu 1851 už nežila („† Veroniky“, 96-15 snímek 50). Rodné příjmení je v zápisu čteno nejistě (Jelínková?) – viz dotaz q-barcak-matena-predci."
+        "Manželka Jakuba Barčáka st., matka Jakuba Barčáka; v dubnu 1851 už nežila („† Veroniky“, 96-15 snímek 50). Rodné příjmení je v zápisu čteno nejistě (Jelínková?) – viz dotaz q-barcak-matena-predci.",
+        "Jakub st. a Veronika jsou jmenováni i v zápisu sňatku jejich syna Jakuba 17. 9. 1850 (96-4228 snímek 17): oba už nežili; rodné příjmení Veroniky zůstává nečitelné."
       ],
       "interesting": []
     },
@@ -11501,7 +11538,7 @@
       "birth": null,
       "baptism": null,
       "death": null,
-      "occupation": "Tkadlec a podruh, Velké Poříčí",
+      "occupation": "tkadlec a podruh, Velké Poříčí",
       "places": [
         "Velké Poříčí"
       ],
@@ -11528,23 +11565,40 @@
           "detail": "snímek 76",
           "apu": "32dc0308-37a8-442e-966b-23c39ed3029e",
           "url": "https://aron.vychodoceskearchivy.cz/apu/32dc0308-37a8-442e-966b-23c39ed3029e/dao/32dc0308-37a8-442e-966b-23c39ed3029e/file/b98fd398-e6c8-4c16-b108-2cf3bfd18e12"
+        },
+        {
+          "label": "ARON, sňatek 17. 9. 1850 Jakub Barčák (vdovec) × Kateřina Matěnová, Nízká Srbská",
+          "signatura": "96-4228",
+          "detail": "snímek 17, pag. 14; anotace img/zdroje/96-4228_s017_anotace.jpg",
+          "apu": "64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd"
+        },
+        {
+          "label": "ARON, narození 28. 10. 1821 Anna Matinna, Velké Poříčí č. 85 (rodiče Antonín Matinna a Marie, dcera Antona Paštálky)",
+          "signatura": "53-22",
+          "detail": "snímek 57, pag. 106; anotace img/zdroje/53-22_s057_anotace.jpg",
+          "apu": "82d3e955-f63c-4250-96c1-795165e25a69",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/82d3e955-f63c-4250-96c1-795165e25a69"
         }
       ],
       "notes": [
-        "Otec Kateřiny Barčákové roz. Matěnové; v dubnu 1851 „Antonín Matěna, tkadlec a podruh z Velkého Poříčí“, k náchodskému panství (96-15 snímek 50). V zápisech z roku 1874 (96-4230 snímek 38, 96-4232 snímek 76) se příjmení čte i jako „Mašína/Matěna“."
+        "Otec Kateřiny Barčákové roz. Matěnové; v dubnu 1851 „Antonín Matěna, tkadlec a podruh z Velkého Poříčí“, k náchodskému panství (96-15 snímek 50). V zápisech z roku 1874 (96-4230 snímek 38, 96-4232 snímek 76) se příjmení čte i jako „Mašína/Matěna“.",
+        "Jmenován v zápisu sňatku dcery 17. 9. 1850 (96-4228 snímek 17: „Antonín Matěna, tkadlec z Velkého Poříčí, manželka Marie rozená Paštálková“) a v křestním zápisu dcery Anny 28. 10. 1821 (53-22 snímek 57: „Antonius Matinna, Inmann in loco“, žena Marie, dcera Antona Paštálky). Totožnost dvou zápisů: shoduje se příjmení Matinna/Matěna, postavení podruha ve Velkém Poříčí a jméno i rodné příjmení manželky. Sňatek s Marií zatím nenalezen (není v rejstříku oddaných 53-47 do 1832 pod tímto příjmením).",
+        "Pozor: Antonín Matinna, ženich 34 let z února 1825 (53-47 snímek 33), byl svobodný a bral Veroniku – to je jiný muž, ne manžel Marie."
       ],
       "interesting": []
     },
     {
       "id": "marie-matenova",
       "name": "Marie Matěnová",
-      "maiden": null,
+      "maiden": "Paštálková",
       "birth": null,
       "baptism": null,
       "death": null,
       "occupation": null,
       "places": [
-        "Velké Poříčí č. 45"
+        "Velké Poříčí č. 45 (1850)",
+        "Velké Poříčí č. 85 (1821, bydliště rodiny)"
       ],
       "branch": "barcak",
       "certainty": "potvrzeno",
@@ -11555,10 +11609,25 @@
           "signatura": "96-15",
           "detail": "snímek 50; otec Jakub Barčák, výměnkář, „vlastní syn † Jakuba Barčáka, chalupníka … a manželky jeho † Veroniky“; matka Kateřina, „vlastní dcera Antonína Matěny, tkadlce a podruha z Velkého Poříčí, a manželky jeho Marye … z Poříčí No. 45“; výřez vypisy/96-15/n96-15-s50-1851-04-14-vincenc-barcak-prarodice-jakub-veronika-antonin-matena-marie.jpg",
           "apu": "https://aron.vychodoceskearchivy.cz/apu/89e9015b-d31a-4b96-8437-085cfa61151f/dao/89e9015b-d31a-4b96-8437-085cfa61151f/file/8665d411-be06-4ab6-9d35-13b4e2daabb2"
+        },
+        {
+          "label": "ARON, sňatek 17. 9. 1850 Jakub Barčák (vdovec) × Kateřina Matěnová, Nízká Srbská",
+          "signatura": "96-4228",
+          "detail": "snímek 17, pag. 14; anotace img/zdroje/96-4228_s017_anotace.jpg",
+          "apu": "64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd"
+        },
+        {
+          "label": "ARON, narození 28. 10. 1821 Anna Matinna, Velké Poříčí č. 85 (rodiče Antonín Matinna a Marie, dcera Antona Paštálky)",
+          "signatura": "53-22",
+          "detail": "snímek 57, pag. 106; anotace img/zdroje/53-22_s057_anotace.jpg",
+          "apu": "82d3e955-f63c-4250-96c1-795165e25a69",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/82d3e955-f63c-4250-96c1-795165e25a69"
         }
       ],
       "notes": [
-        "Manželka Antonína Matěny, matka Kateřiny; podle zápisu 1851 „Marye rozené … z Poříčí No. 45“ (96-15 snímek 50). Rodné příjmení čteno nejistě (Pašťálková? Hadělková?) – viz dotaz q-barcak-matena-predci."
+        "Manželka Antonína Matěny, matka Kateřiny; podle zápisu 1851 „Marye rozené … z Poříčí No. 45“ (96-15 snímek 50). Rodné příjmení čteno nejistě (Pašťálková? Hadělková?) – viz dotaz q-barcak-matena-predci.",
+        "Rodné příjmení Paštálková: 1850 „rozené Paštálkové z Poříčí č. 45“ (96-4228 snímek 17, čteno nejistě); 1821 je zapsána jako „Maria Matinna, dcera po Antonu Paštálkovi (Pasthialka), podruhu z Velkého Poříčí č. 77“ (53-22 snímek 57) – oba zápisy se shodují v příjmení a Poříčí."
       ],
       "interesting": []
     },
@@ -12002,6 +12071,72 @@
       "aliases": [
         "Pidluzhna Maria Onyskivna"
       ]
+    },
+    {
+      "id": "anna-matenova-1821",
+      "name": "Anna Matěnová",
+      "maiden": "Matěnová (psáno Matinna)",
+      "birth": {
+        "display": "28. 10. 1821",
+        "precision": "exact",
+        "date": "1821-10-28",
+        "place": "Velké Poříčí č. 85",
+        "note": "V knize je u zápisu jediné datum (28.); měsíc říjen je v záhlaví nad řádkem."
+      },
+      "baptism": null,
+      "death": null,
+      "occupation": null,
+      "places": [
+        "Velké Poříčí č. 85"
+      ],
+      "branch": "barcak",
+      "certainty": "potvrzeno",
+      "living": false,
+      "sources": [
+        {
+          "label": "ARON, narození 28. 10. 1821 Anna Matinna, Velké Poříčí č. 85 (rodiče Antonín Matinna a Marie, dcera Antona Paštálky)",
+          "signatura": "53-22",
+          "detail": "snímek 57, pag. 106; anotace img/zdroje/53-22_s057_anotace.jpg",
+          "apu": "82d3e955-f63c-4250-96c1-795165e25a69",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/82d3e955-f63c-4250-96c1-795165e25a69"
+        }
+      ],
+      "notes": [
+        "Dcera Antonína Matinny (Matěny), podruha ve Velkém Poříčí, a Marie, dcery Antona Paštálky, podruha z Velkého Poříčí č. 77 (53-22 snímek 57, pag. 106). Pokřtil P. Waniečk(ek), kooperátor; porodní bába Dorota z Hronova.",
+        "Kmotři: Anna Kindlin(?), selka z Velkého Poříčí, a Anton Girard(?), podruh z Hronova (čtení jmen nejisté).",
+        "Sestra Kateřiny Barčákové roz. Matěnové – vyplývá ze stejných rodičů (Antonín Matěna × Marie Paštálková)."
+      ],
+      "interesting": [
+        "Rodinu Matěnových vede ve Velkém Poříčí kniha jako „Inmann“ – podruha bez vlastní chalupy; v domě č. 85 bydleli v roce 1821, matčin rodný dům je č. 77 a v roce 1850 se uvádí č. 45."
+      ]
+    },
+    {
+      "id": "anton-pastalka",
+      "name": "Anton Paštálka",
+      "maiden": null,
+      "birth": null,
+      "baptism": null,
+      "death": null,
+      "occupation": "podruh (Inmann), Velké Poříčí č. 77 (1821)",
+      "places": [
+        "Velké Poříčí č. 77 (1821)"
+      ],
+      "branch": "barcak",
+      "certainty": "potvrzeno",
+      "living": false,
+      "sources": [
+        {
+          "label": "ARON, narození 28. 10. 1821 Anna Matinna, Velké Poříčí č. 85 (rodiče Antonín Matinna a Marie, dcera Antona Paštálky)",
+          "signatura": "53-22",
+          "detail": "snímek 57, pag. 106; anotace img/zdroje/53-22_s057_anotace.jpg",
+          "apu": "82d3e955-f63c-4250-96c1-795165e25a69",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/82d3e955-f63c-4250-96c1-795165e25a69"
+        }
+      ],
+      "notes": [
+        "Otec Marie, manželky Antonína Matěny: v křestním zápisu vnučky Anny 28. 10. 1821 „Maria Matinna, Tochter nach dem Anton Pasthialka (Paštálka), Inmann aus Gross-Poříč N. 77“ (53-22 snímek 57, pag. 106). Příjmení je čteno z písma Pasth…(i)alka, shoduje se s příjmením Marie z 1850 (Paštálková). Jeho manželka ani narození nejsou známy."
+      ],
+      "interesting": []
     }
   ],
   "unions": [
@@ -14814,12 +14949,23 @@
         "jakub-barcak",
         "katerina-matenova"
       ],
-      "married": null,
+      "married": {
+        "display": "17. 9. 1850",
+        "date": "1850-09-17",
+        "place": "fara Machov (ženich z Nízké Srbské č. 43)"
+      },
       "children": [
         "vincenc-barcak"
       ],
       "certainty": "potvrzeno",
       "sources": [
+        {
+          "label": "ARON, sňatek 17. 9. 1850 Jakub Barčák (vdovec) × Kateřina Matěnová, Nízká Srbská",
+          "signatura": "96-4228",
+          "detail": "snímek 17, pag. 14; anotace img/zdroje/96-4228_s017_anotace.jpg",
+          "apu": "64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd"
+        },
         {
           "label": "ARON, narození 14. 4. 1851 Vincenc Barčák, NS č. 43",
           "signatura": "96-15",
@@ -14836,7 +14982,8 @@
         }
       ],
       "notes": [
-        "Rodiče Vincence *1851."
+        "Rodiče Vincence *1851.",
+        "Oddáni 17. 9. 1850 (96-4228 snímek 17): ženich vdovec od 1. 11. 1849, 42 let; nevěsta 31 let. Ohlášky 1., 8. a 15. 9. 1850; oddal farář Cajetan Egra (čteno nejistě). Svědci Jan (příjmení nejisté), chalupník z NS č. 61, a Jan (příjmení nejisté), chalupník z NS č. 43. Vincenc se narodil 14. 4. 1851."
       ]
     },
     {
@@ -15930,6 +16077,61 @@
       ],
       "notes": [
         "Rodiče Kateřiny Pidlužné podle jejího ukrajinského rodného listu. Datum sňatku na dokladu není. Patronymikum matky je čteno nejistě."
+      ]
+    },
+    {
+      "id": "u-antonin-matena-marie",
+      "partners": [
+        "antonin-matena",
+        "marie-matenova"
+      ],
+      "married": null,
+      "children": [
+        "katerina-matenova",
+        "anna-matenova-1821"
+      ],
+      "certainty": "potvrzeno",
+      "sources": [
+        {
+          "label": "ARON, sňatek 17. 9. 1850 Jakub Barčák (vdovec) × Kateřina Matěnová, Nízká Srbská",
+          "signatura": "96-4228",
+          "detail": "snímek 17, pag. 14; anotace img/zdroje/96-4228_s017_anotace.jpg",
+          "apu": "64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd"
+        },
+        {
+          "label": "ARON, narození 28. 10. 1821 Anna Matinna, Velké Poříčí č. 85 (rodiče Antonín Matinna a Marie, dcera Antona Paštálky)",
+          "signatura": "53-22",
+          "detail": "snímek 57, pag. 106; anotace img/zdroje/53-22_s057_anotace.jpg",
+          "apu": "82d3e955-f63c-4250-96c1-795165e25a69",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/82d3e955-f63c-4250-96c1-795165e25a69"
+        }
+      ],
+      "notes": [
+        "Rodiče Kateřiny jmenováni v jejím sňatku 17. 9. 1850 (96-4228 snímek 17) a rodiče Anny v jejím křestním zápisu 28. 10. 1821 (53-22 snímek 57). Sňatek Antonína s Marií zatím nenalezen."
+      ]
+    },
+    {
+      "id": "u-anton-pastalka",
+      "partners": [
+        "anton-pastalka"
+      ],
+      "married": null,
+      "children": [
+        "marie-matenova"
+      ],
+      "certainty": "potvrzeno",
+      "sources": [
+        {
+          "label": "ARON, narození 28. 10. 1821 Anna Matinna, Velké Poříčí č. 85 (rodiče Antonín Matinna a Marie, dcera Antona Paštálky)",
+          "signatura": "53-22",
+          "detail": "snímek 57, pag. 106; anotace img/zdroje/53-22_s057_anotace.jpg",
+          "apu": "82d3e955-f63c-4250-96c1-795165e25a69",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/82d3e955-f63c-4250-96c1-795165e25a69"
+        }
+      ],
+      "notes": [
+        "Manželka Antona Paštálky není známa; Marie je jmenována jako jeho dcera v křestním zápisu vnučky Anny 28. 10. 1821 (53-22 snímek 57)."
       ]
     }
   ],
@@ -18741,16 +18943,18 @@
     },
     {
       "id": "q-barcak-matena-predci",
-      "title": "Odkud pocházeli Jakub Barčák st. a jaká byla rodná příjmení Veroniky Barčákové a Marie Matěnové?",
-      "summary": "Zápis narození Vincence Barčáka 14. 4. 1851 (96-15 snímek 50) jmenuje oba páry prarodičů; jména jsou jistá, ale obec Jakuba st. a rodná příjmení obou babiček jsou čtena nejistě.",
-      "details": "Doloženo: † Jakub Barčák, chalupník, × † Veronika (rodiče Jakuba, výměnkáře z NS č. 43); Antonín Matěna, tkadlec a podruh z Velkého Poříčí, × Marie z Poříčí č. 45 (rodiče Kateřiny). Domněnka: obec Jakuba st. čtena „B?ezowice / Zbečník(?)“, snad farnost Hronov; Veronika rozená „Jelínková(?)“; Marie rozená „Pašťálková / Hadělková(?)“. Zápisy 1874 (96-4230 snímek 38, 96-4232 snímek 76) čtou Antonína i jako „Mašína“. Další krok: sňatek Jakuba Barčáka × Kateřiny Matěnové (96-14 / 96-4228) se jmény a čísly domů, pak křest Kateřiny v hronovských matrikách. Kolo CV (5. 12. 2026): Oprava – Velké Poříčí má vlastní digitalizované matriky už od 1784: narození 53-21 (5.1784–9.1804), 53-22 (1804–1831), 53-23 (1832–7.1841, rejstřík jen 1832–1834), 53-24 (8.1841–8.1850), 53-25 (7.1850–5.1862); oddaní 53-47 (11.1784–1832, rejstřík na konci), 53-48 (1833–1842), 53-49 (1843–11.1862). Sňatek Jakuba Barčáka × Kateřiny Matěnové NENÍ v oddacích knihách Poříčí 1843 – únor 1851 (53-49, snímky 4–39, čtena jména všech ženichů), ani v Machově 1836–1851 (96-16, snímky 3–29); 53-48 (1834–1842) čten jen částečně (snímky 5–23, jména ženichů místy oříznutá). V oddacím rejstříku 53-47 je Antonín Matinna (p. 60, únor 1825, snímek 33): ženich 34 let, podruh a tkadlec z Velkého Poříčí, nevěsta Veronika (30 let), dcera Josefa L… z Poříčí č. 5 a Anny rozené Matinové z č. 23. Povolání i obec odpovídají Antonínu Matěnovi z roku 1851, manželka 1851 je ale Marie z č. 45, ne Veronika; totožnost není prokázaná (možný druhý sňatek po Veronice, ten by byl v 53-48). Poznámka: Matinna je v indexu křtů 53-22 u dětí 1825–1829 (Veronika 1825, Anna 1826/1827, Maria 1829, Josefa), Kateřina tam není (rejstřík jen křestní jména čtená nejistě). Další krok: dočíst 53-48 (1834–1842) pro Antonína Matěnu × Marii a sňatek Barčák × Matěnová; křest Kateřiny hledat v 53-22/53-23 podle věku z jejího úmrtí (Machov Z 96-4231 / Poříčí).",
+      "title": "Odkud pocházeli Jakub Barčák st. a Veronika, kdy a kde se narodila Kateřina Matěnová a kdy se vzali Antonín Matěna s Marií Paštálkovou?",
+      "summary": "Kolo CW (5. 12. 2026) doložilo sňatek Jakuba Barčáka × Kateřiny Matěnové (17. 9. 1850, 96-4228 snímek 17: Kateřině 31 let) a Marii jako rozenou Paštálkovou, dceru Antona Paštálky (křest sestry Anny 1821, 53-22 snímek 57). Zůstává: křest Kateřiny (asi 1818/19), sňatek Antonína s Marií, původ Jakuba st. a rodné příjmení jeho ženy Veroniky.",
+      "details": "Doloženo (kolo CW): sňatek 17. 9. 1850 – ženich Jakub Barčák, vdovec od 1. 11. 1849, 42 let, podruh v NS č. 43, syn † Jakuba Barčáka, chalupníka a rolníka z (místo nečitelné), a † Veroniky; nevěsta Kateřina Matěnová, 31 let, vlastní dcera Antonína Matěny, tkadlce z Velkého Poříčí, a Marie rozené Paštálkové z Poříčí č. 45 (96-4228 snímek 17). Křest sestry Anny Matinny 28. 10. 1821, Velké Poříčí č. 85 (53-22 snímek 57): otec Antonín Matinna, podruh; matka Marie, dcera Antona Paštálky, podruha z Velkého Poříčí č. 77. Vyřazeno: Antonín Matinna, ženich 34 let z února 1825 (53-47 snímek 33), byl svobodný a bral Veroniku, dceru Josefa L…; to není manžel Marie (ta je v roce 1821 už jeho manželkou s dcerou) – kandidát z kola CV padá. Negativní: (1) oddací kniha Velké Poříčí 53-48 (1834–1842) přečtena celá (snímky 5–38) – Barčák, Matěna ani Matinna tam nejsou; (2) úmrtí Kateřiny v machovské matrice zemřelých 96-4231 (snímky 10–98, 1851–1897) jednoznačně nenalezeno, věk tedy z úmrtí zjistit nešlo, věk 31 let je až ze sňatku 1850; (3) křest Kateřiny není v rejstříku narozených Velké Poříčí 53-22 (1804–1831, písmeno M: roky 1815–1823 bez Kateřiny; Matinna jen Anna 1821, Antonius 1824, Veronika 1825) ani na stranách 53-22 od října 1818 do listopadu 1819 (snímky 45–49) – možná se narodila jinde (Marie pocházela z Poříčí, Antonín odjinud?). Další krok: sňatek Antonína Matěny s Marií Paštálkovou před říjnem 1821 (nenalezen pod příjmením Matěna v rejstříku oddaných 53-47; zkusit jiné farnosti – Hronov 53-53, Malé Poříčí – a pravopisné varianty Matinna/Martinetz/Mattina) a křest Kateřiny asi 1818/19 v okolních farnostech; rodiče Antona Paštálky (Poříčí č. 77); Jakub Barčák st. a Veronika (Jakubův křest asi 1807/08 – místo narození nečitelné); úmrtí Marie Matěnové (před 1851?) v knize zemřelých Velké Poříčí 53-69 (1840–1854).",
       "related_ids": [
         "jakub-barcak-st",
         "veronika-barcakova-st",
         "antonin-matena",
         "marie-matenova",
         "jakub-barcak",
-        "katerina-matenova"
+        "katerina-matenova",
+        "anna-matenova-1821",
+        "anton-pastalka"
       ],
       "sources": [
         {
@@ -18765,6 +18969,20 @@
           "detail": "snímek 33, p. 60; anotace img/zdroje/53-47_s033_anotace.jpg",
           "apu": "0ad1c357-d9f1-411b-a0e4-a8f29087232a",
           "url": "https://aron.vychodoceskearchivy.cz/apu/0ad1c357-d9f1-411b-a0e4-a8f29087232a"
+        },
+        {
+          "label": "ARON, sňatek 17. 9. 1850 Jakub Barčák × Kateřina Matěnová, Nízká Srbská",
+          "signatura": "96-4228",
+          "detail": "snímek 17, pag. 14; anotace img/zdroje/96-4228_s017_anotace.jpg",
+          "apu": "64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/64b80a94-d019-4fb3-a4bd-05d3c3a3ddbd"
+        },
+        {
+          "label": "ARON, narození 28. 10. 1821 Anna Matinna, Velké Poříčí č. 85 (matka Marie, dcera Antona Paštálky)",
+          "signatura": "53-22",
+          "detail": "snímek 57, pag. 106; anotace img/zdroje/53-22_s057_anotace.jpg",
+          "apu": "82d3e955-f63c-4250-96c1-795165e25a69",
+          "url": "https://aron.vychodoceskearchivy.cz/apu/82d3e955-f63c-4250-96c1-795165e25a69"
         }
       ]
     },
