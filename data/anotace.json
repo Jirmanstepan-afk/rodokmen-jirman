@@ -2290,14 +2290,14 @@
   },
   "53-47|33": {
    "soubor": "img/zdroje/53-47_s033_anotace.jpg",
-   "plyne": "Zápis z oddací knihy Velkého Poříčí (od 1784 vlastní matriky, signatury 53-21 až 53-25 a 53-47 až 53-49, všechny digitalizované) jmenuje v roce 1825 Antonína Matinnu, podruha a tkadlce z Poříčí, 34 let, s Veronikou. Povolání a obec se shodují s „Antonínem Matěnou, tkadlcem a podruhem z Velkého Poříčí“ ze zápisu 1851 (otec Kateřiny Barčákové), ale manželka v roce 1851 je Marie z č. 45, ne Veronika. Totožnost je tedy jen pravděpodobná: do stromu nejde; záznam ukazuje, kde hledat (Poříčí 53-47 až 53-49, křty 53-22/53-23).",
-   "titulek": "Sňatek Antonína Matěny (Matinna) a Veroniky – Velké Poříčí, únor 1825",
+   "plyne": "V Poříčí se kolem 1. 2. 1825 ženil podruh Anton Matinna, 34 let, VDOVEC, s Veronikou, dcerou Josefa L… z Poříčí č. 5. Opravuje dřívější čtení (kolo CV/CW): nešlo o svobodného ženicha, ale o vdovce – Marie, manželka Antona Matinny, zemřela 12. 1. 1824 (53-68 snímek 10). Je to tentýž muž jako ženich z Hronova 1814 (53-44 snímek 23, tehdy 24 let) a otec Anny *1821 (53-22 snímek 57): jediný Anton Matinna v rejstříku sňatků Poříčí, věk i místo sedí. Z tohoto manželství se 12. 6. 1825 narodila Veronika († 27. 6. 1825, 53-22 snímek 72).",
+   "titulek": "Sňatek Antonína Matěny (Matinna), vdovce, a Veroniky – Velké Poříčí, únor 1825",
    "oznaceno": [
     "Den 1.(7.?) [Februarius 1825] (?) → den (1. nebo 7.) února 1825 – záznam stojí těsně před 8. 2. 1825 na následující straně",
-    "56 (?) → číslo domu ženicha v rejstříku (56; v textu „N. 5…“)",
-    "Anton Matinna, Inmann und Weber aus Groß-Porzitsch → ženich Antonín Matěna (psáno Matinna), podruh a tkadlec z Velkého Poříčí",
+    "56 (?) → pořadové číslo záznamu 56 (v textu „N. 5“ je dům ženicha)",
+    "Anton Matinna, Inmann und Wittwer aus Groß-Porzitsch N. 5 → ženich Antonín Matěna (psáno Matinna), podruh a VDOVEC z Velkého Poříčí č. 5",
     "34 → věk ženicha 34 let (asi *1790/91)",
-    "Veronica, Tochter des Joseph Lor…, Inmann aus Groß-Porzitsch; Mutter Anna geb. Karl Matina, Inmann aus Hochsichl N. 23 (?) → nevěsta Veronika, dcera Josefa L…, podruha z Poříčí, a Anny rozené Matinové z č. 23; příjmení otce čteno nejistě",
+    "Veronica, Tochter des Joseph Lor…, Inmann aus Groß-Porzitsch N. 5; Mutter Anna geb. Karl Matina, Inmann aus Hochsichl N. 23 (?) → nevěsta Veronika, dcera Josefa L…, podruha z Poříčí č. 5, a Anny rozené Matinové z č. 23; příjmení otce čteno nejistě",
     "30 → věk nevěsty 30 let",
     "Beystand: Prokop Matzel(?), Richter aus Hronov; Anton Schimund(?), Kirchendiener aus Hronov (?) → svědci: Prokop M…, rychtář z Hronova, a Anton Š…, kostelník z Hronova – jména čtena nejistě",
     "Copulavit Joannes Zeidler Curatus (?) → oddával kurát Jan Zeidler (čteno nejistě)"
@@ -2339,6 +2339,98 @@
     "Bäuerin aus Gross-Poříč; Inmann aus Hronov → povolání kmotrů: selka z Velkého Poříčí; podruh z Hronova",
     "getauft v. P. Wanietschek Coop. (?) → pokřtil P. Waniečk(ek), kooperátor",
     "Hebamme Dorothea … aus Hronov (?) → porodní bába Dorota (příjmení nejisté) z Hronova"
+   ]
+  },
+  "53-44|23": {
+   "soubor": "img/zdroje/53-44_s023_anotace.jpg",
+   "plyne": "V Hronově se 16. 2. 1814 oženil Antonín Matěna (psáno Matinna), 24 let, syn Jakuba Matinny z Hronova č. 85, s Marií Paštálkovou, 21 let, dcerou Antona Paštálky, podruha z Velkého Poříčí č. 77. Stejný otec nevěsty a stejné číslo domu (77) jmenuje křestní zápis dcery Anny z roku 1821 (53-22 snímek 57) – nevěsta je tedy tatáž Marie, manželka Antonína Matinny. Svědkem byl otec nevěsty Anton Paštálka.",
+   "titulek": "Sňatek Antona Matinny a Marie Paštálkové – Hronov, 16. 2. 1814",
+   "oznaceno": [
+    "Februarius – Dm 16. → 16. února 1814",
+    "85 → pořadové číslo záznamu 85 (shoduje se s číslem domu ženicha, Hronov č. 85)",
+    "Anton Matinna, ehelicher Sohn nach dem Jakob Matinna, Häusler aus Hronow N. 85, Nachdem Herrschaft → ženich Antonín Matěna (psáno Matinna), vlastní syn Jakuba Matinny, domkáře z Hronova č. 85",
+    "24 → ženichovi 24 let (asi *1789/90)",
+    "Maria Paschtialkin, eheliche Tochter des Anton Paschtialka, Inmann aus Gross-Poříč N. 77, Nach der Herrschaft → nevěsta Marie Paštálková, vlastní dcera Antona Paštálky, podruha z Velkého Poříčí č. 77",
+    "21 → nevěstě 21 let (asi *1792/93)",
+    "Anton Kotzian(?) – Vormund des Bräutigams (?) → svědek a poručník ženicha: Anton K… (příjmení nejisté)",
+    "Anton Paschtialka – Vater der Braut → svědek Anton Paštálka, otec nevěsty",
+    "Anton Schimek(?) – Richter aus Hronow (?) → svědek Anton Šimek(?), rychtář z Hronova",
+    "Joseph Kübelsek(?) – Häusler aus Hronow (?) → svědek Josef K…, domkář z Hronova",
+    "Copulavit P. Pius Samuelis Cooperator → oddával kooperátor P. Pius Samuelis"
+   ]
+  },
+  "53-2|112": {
+   "soubor": "img/zdroje/53-2_s112_anotace.jpg",
+   "plyne": "Pokřtěn Jakub, syn Antona Matinny, podruha, a Marie, dcery Antona Paštálky; dům Hronov č. 85 je domem rodiny Antonína Matinny (ženichův dům ze sňatku 1814). Matka je shodná s nevěstou ze sňatku 16. 2. 1814 (53-44 snímek 23): jméno, otec Anton Paštálka i manžel Anton Matinna sedí. Jakub je starší bratr Anny (*1821) a Antonia (*1824). Kmotr Václav Kindl se objevuje i při křtu 1824.",
+   "titulek": "Křest Jakuba Matinny – Hronov č. 85, 31. 3. 1817",
+   "oznaceno": [
+    "März 31. → 31. března 1817",
+    "85 → číslo domu 85 (Hronov)",
+    "Jacobus Matinna → pokřtěný Jakub Matěna (psáno Matinna)",
+    "getauft v. Fr. Wanietschek Coop.; Hebamme Anna … (příjmení nečitelné) (?) → pokřtil kooperátor Fr. Wanietschek; porodní bába Anna (příjmení nečitelné)",
+    "Anton Matinna, Inmann → otec Antonín Matěna (Matinna), podruh",
+    "Maria Matinna, Tochter nach Anton Paschtialka, Inmann … (?) → matka Marie, dcera Antona Paštálky, podruha (místo bydliště nelze spolehlivě přečíst)",
+    "Wentzl Kindl + / Veronica …(?) + (?) → kmotři Václav Kindl a Veronika (příjmení nejisté)",
+    "Bauer / Bäuerin aus Gross-Poříč(?) (?) → kmotři: sedlák a selka (zřejmě z Velkého Poříčí)"
+   ]
+  },
+  "53-22|66": {
+   "soubor": "img/zdroje/53-22_s066_anotace.jpg",
+   "plyne": "Dítě Antona Matinny, podruha, a Marie, dcery Antona Paštálky, se narodilo 9. 1. 1824 a hned zemřelo (v knize zemřelých 10. 1. 1824, 53-68 snímek 10). Matka Marie zemřela za tři dny, 12. 1. 1824, po porodu. Zápis potvrzuje stejné rodiče jako křest Anny 1821 (53-22 snímek 57) a Jakuba 1817 (Hronov).",
+   "titulek": "Křest Antonia Matinny – Velké Poříčí, leden 1824 (zemřel)",
+   "oznaceno": [
+    "9. [Januarius] – Nro 60 (?) → 9. ledna 1824, pořadové číslo 60",
+    "Antonius Matinna → pokřtěný Antonín (Antonius) Matěna",
+    "getauft v. Fr. Wanietschek Coop.; Hebamme … (?) → pokřtil kooperátor Fr. Wanietschek; porodní bába (jméno nejisté)",
+    "† Im 9. Jänner 824 (?) → poznámka o smrti: leden 1824 (kniha zemřelých uvádí 10. 1. 1824)",
+    "Anton Matinna, Inmann → otec Antonín Matěna (Matinna), podruh",
+    "Maria Matinna, Tochter nach Anton Paschtialka, Inmann in Gross-Poříč N. 55(?), Nach Herrschaft (?) → matka Marie, dcera Antona Paštálky, podruha z Velkého Poříčí (číslo domu čteno nejistě)",
+    "Wenzel Kindl + / Maria Zimmerl(?) + (?) → kmotři Václav Kindl a Marie (příjmení nejisté)",
+    "Bauer aus Gross-Poříč / Bäuerin in Hronow (?) → kmotři: sedlák z Velkého Poříčí a selka v Hronově"
+   ]
+  },
+  "53-22|72": {
+   "soubor": "img/zdroje/53-22_s072_anotace.jpg",
+   "plyne": "Veronika, dcera Antona Matinny, podruha, a Veroniky, dcery Josefa L… z Velkého Poříčí č. 5, se narodila 12. 6. 1825 a zemřela po 15 dnech (27. 6., 53-68 snímek 12). Zápis dokládá druhé manželství Antonína Matěny po smrti Marie (1824).",
+   "titulek": "Křest Veroniky Matinny – Velké Poříčí, 12. 6. 1825 (zemřela 27. 6.)",
+   "oznaceno": [
+    "Junius 12 – Nro 133 → 12. června 1825, pořadové číslo 133",
+    "Veronica Matinne → pokřtěná Veronika Matěna (psáno Matinna)",
+    "getauft Johann Zeidler Pfarrer; Hebamme Dorothea Prausin aus Hronow (?) → pokřtil farář Jan Zeidler; porodní bába Dorota z Hronova",
+    "† Im 27. Juny 1825 → poznámka: zemřela 27. června 1825",
+    "Anton Matinna, Inmann → otec Antonín Matěna (Matinna), podruh",
+    "Veronica Matinna, Tochter nach dem Josef Lorenz(?), Inmann aus Gross-Poříč N. 5 (?) → matka Veronika, dcera Josefa L…, podruha z Velkého Poříčí č. 5 (druhá manželka)",
+    "Veronica Schade(?) / Anton Zinasch(?) (?) → kmotři Veronika (příjmení nejisté) a Anton (příjmení nejisté)",
+    "Hausfrau und Kramerin aus Gross-Poříč / Inmann aus Hronow (?) → kmotři: domkářka a obchodnice z Velkého Poříčí a podruh z Hronova"
+   ]
+  },
+  "53-68|10": {
+   "soubor": "img/zdroje/53-68_s010_anotace.jpg",
+   "plyne": "Za jediný týden ledna 1824 zemřelo v rodině Matinnových a Paštálkových tolik osob: 1. 1. Anna, dcera Antona Paštálky (při porodu), 10. 1. novorozený Antonín, syn Antona Matinny (křest 9. 1., 53-22 snímek 66), a 12. 1. jeho matka Marie, manželka Antona Matinny, po porodu. Marie Paštálková, matka Anny (*1821) a Jakuba (*1817), tedy zemřela 12. 1. 1824 – otec Antonín se 1. 2. 1825 znovu oženil.",
+   "titulek": "Úmrtí Marie Matinny (12. 1. 1824), jejího synka a sestry Anny – V. Poříčí",
+   "oznaceno": [
+    "Januarius, Dm 12. – N. 65 → 12. ledna 1824 (číslo 65)",
+    "Maria, Gemahlin des Anton Matinna, Inmann → Marie, manželka Antona Matinny, podruha",
+    "33 (?) → věk 33 let (nejisté čtení; podle sňatku 1814 asi 31)",
+    "Innerlicher Brand nach der Geburt → příčina smrti: vnitřní zánět (horečka) po porodu",
+    "Anna, hinterbliebene Tochter nach dem Anton Paschtialka, Inmann (?) → Anna, pozůstalá dcera po Antonu Paštálkovi, podruhovi (zemřela 1. 1. 1824, sestra Marie)",
+    "32 – In Kindsnöthen (?) → věk 32 (nejisté) – zemřela v porodních bolestech",
+    "Anton, ein Sohn des Anton Matinna, Inmann – Dm 10., N. 70 – Fraisen → 10. 1. 1824: Antonín, syn Antona Matinny, podruha, zemřel na křeče (dítě z 9. 1.)"
+   ]
+  },
+  "53-68|12": {
+   "soubor": "img/zdroje/53-68_s012_anotace.jpg",
+   "plyne": "Dcera Veronika (*12. 6. 1825) zemřela 27. 6. 1825 ve věku 15 dní a 1. 11. 1825 zemřel podruh Antonín Matinna (uvedeno 40 let, podle sňatků by měl asi 35). Podruh Anton Matinna je ve Velkém Poříčí jediný (rejstřík sňatků 53-47 i křtů 53-22), takže jde o muže, který se 1. 2. 1825 oženil jako vdovec s Veronikou. Kateřina (*asi 1818/19) a Anna (*1821) tak zůstaly bez matky (†1824) i otce (†1825).",
+   "titulek": "Úmrtí Veroniky Matinny (27. 6. 1825) a Antonína Matinny (1. 11. 1825) – Velké Poříčí",
+   "oznaceno": [
+    "Dm 27. [Junius] → 27. června 1825",
+    "Veronica, Tochter des Anton Matinna, Inmann → Veronika, dcera Antona Matinny, podruha",
+    "15 – Fraisen → věk 15 dní – zemřela na křeče",
+    "Novembr. 1. – N. 97 → 1. listopadu 1825 (číslo 97)",
+    "Antonius Matinna, Inmann → Antonín Matěna (Matinna), podruh",
+    "40 (?) (?) → věk 40 let (nejisté čtení)",
+    "Lungensucht → příčina smrti: souchotiny",
+    "versehen v. Joh. Zeidler Pfarrer, begraben v. Fr. Wanietschek Cooperator (?) → zaopatřil farář Jan Zeidler, pohřbil kooperátor Fr. Wanietschek"
    ]
   }
  }

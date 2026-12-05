@@ -1105,6 +1105,20 @@
    "nazev": "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 53-22 (poř.č. 3675), 1804-1831",
    "popis": "římskokatolická matrika NAROZENÝCH, římskokatolický index NAROZENÝCH, Velké Poříčí (9.1804-1831)",
    "url": "https://aron.vychodoceskearchivy.cz/apu/82d3e955-f63c-4250-96c1-795165e25a69"
+  },
+  "53-44": {
+   "apu": "4afb0cd7-3984-4d3d-9da5-63edf5b3a407",
+   "dao": "4afb0cd7-3984-4d3d-9da5-63edf5b3a407",
+   "nazev": "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 53-44 (poř.č. 3710), 1784-1832",
+   "popis": "římskokatolická matrika ODDANÝCH, římskokatolický index ODDANÝCH, Hronov (8.1784-1832)\ntéž vojenské zápisy do 9.1792",
+   "url": "https://aron.vychodoceskearchivy.cz/apu/4afb0cd7-3984-4d3d-9da5-63edf5b3a407"
+  },
+  "53-68": {
+   "apu": "c0696f55-ead5-4135-b89d-03c6783974a6",
+   "dao": "c0696f55-ead5-4135-b89d-03c6783974a6",
+   "nazev": "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 53-68 (poř.č. 3763), 1818-1839",
+   "popis": "římskokatolická matrika ZEMŘELÝCH, římskokatolický index ZEMŘELÝCH, Velké Poříčí (7.1818-1839)\nindex 1818-1834",
+   "url": "https://aron.vychodoceskearchivy.cz/apu/c0696f55-ead5-4135-b89d-03c6783974a6"
   }
  },
  "aliasy": {
@@ -4953,6 +4967,30 @@
    "nahled": "img/zdroje/53-22_s057.jpg",
    "velky": "img/zdroje/53-22_s057_velky.jpg"
   },
+  "53-22|66": {
+   "signatura": "53-22",
+   "snimek": 66,
+   "url": "https://aron.vychodoceskearchivy.cz/apu/82d3e955-f63c-4250-96c1-795165e25a69/dao/82d3e955-f63c-4250-96c1-795165e25a69/file/29468e4e-df47-4976-b91b-21ca5debf994",
+   "vyrez": "celá strana",
+   "nahled": "img/zdroje/53-22_s066.jpg",
+   "velky": "img/zdroje/53-22_s066_velky.jpg"
+  },
+  "53-22|72": {
+   "signatura": "53-22",
+   "snimek": 72,
+   "url": "https://aron.vychodoceskearchivy.cz/apu/82d3e955-f63c-4250-96c1-795165e25a69/dao/82d3e955-f63c-4250-96c1-795165e25a69/file/7e6c2d8a-26c7-4dd9-9c7e-0e35a65d31c6",
+   "vyrez": "celá strana",
+   "nahled": "img/zdroje/53-22_s072.jpg",
+   "velky": "img/zdroje/53-22_s072_velky.jpg"
+  },
+  "53-2|112": {
+   "signatura": "53-2",
+   "snimek": 112,
+   "url": "https://aron.vychodoceskearchivy.cz/apu/13eeb8ee-9fdf-4256-8634-dd432d76391f/dao/13eeb8ee-9fdf-4256-8634-dd432d76391f/file/9d7dcd50-e2fd-46ec-8264-0e2d29f51f9a",
+   "vyrez": "celá strana",
+   "nahled": "img/zdroje/53-2_s112.jpg",
+   "velky": "img/zdroje/53-2_s112_velky.jpg"
+  },
   "53-2|13": {
    "signatura": "53-2",
    "snimek": 13,
@@ -5212,6 +5250,14 @@
    "velky": "img/zdroje/53-4184_s074_velky.jpg",
    "vyrez_soubor": "z53-4184-s74-index-z-lit-s-1856-08-10-spacek-dorothea-hoch-sichel-iv-23.jpg"
   },
+  "53-44|23": {
+   "signatura": "53-44",
+   "snimek": 23,
+   "url": "https://aron.vychodoceskearchivy.cz/apu/4afb0cd7-3984-4d3d-9da5-63edf5b3a407/dao/4afb0cd7-3984-4d3d-9da5-63edf5b3a407/file/91343ae8-efe0-47a2-85da-c56fa99f59ed",
+   "vyrez": "celá strana",
+   "nahled": "img/zdroje/53-44_s023.jpg",
+   "velky": "img/zdroje/53-44_s023_velky.jpg"
+  },
   "53-47|33": {
    "signatura": "53-47",
    "snimek": 33,
@@ -5308,6 +5354,22 @@
    "vyrez": "celá strana",
    "nahled": "img/zdroje/53-64_s123.jpg",
    "velky": "img/zdroje/53-64_s123_velky.jpg"
+  },
+  "53-68|10": {
+   "signatura": "53-68",
+   "snimek": 10,
+   "url": "https://aron.vychodoceskearchivy.cz/apu/c0696f55-ead5-4135-b89d-03c6783974a6/dao/c0696f55-ead5-4135-b89d-03c6783974a6/file/f70b6db1-b8d9-4458-86bc-0ff5fa434a19",
+   "vyrez": "celá strana",
+   "nahled": "img/zdroje/53-68_s010.jpg",
+   "velky": "img/zdroje/53-68_s010_velky.jpg"
+  },
+  "53-68|12": {
+   "signatura": "53-68",
+   "snimek": 12,
+   "url": "https://aron.vychodoceskearchivy.cz/apu/c0696f55-ead5-4135-b89d-03c6783974a6/dao/c0696f55-ead5-4135-b89d-03c6783974a6/file/34ad03c5-ae3d-4317-a919-18025d9ff4ff",
+   "vyrez": "celá strana",
+   "nahled": "img/zdroje/53-68_s012.jpg",
+   "velky": "img/zdroje/53-68_s012_velky.jpg"
   },
   "53-72|20": {
    "signatura": "53-72",

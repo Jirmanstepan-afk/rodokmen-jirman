@@ -124,7 +124,23 @@ Vincenc se narodil 14. dubna 1851 v Nízké Srbské č. 43. Byl synem výměnká
 
 ![96-15/50] Narození Vincence Barčáka 14. dubna 1851. Farář do něj zapsal i oba páry prarodičů – Barčákovy a Matěnovy.
 
-> Domněnka: Veronika Barčáková mohla být rozená Jelínková a Marie Matěnová rozená Pašťálková nebo Hadělková; čtení je nejisté [?q-barcak-matena-predci]. U porodu byla porodní bába Alžběta Jirmanová z Machova č. 74. Marie byla dcerou podruha [[frantisek-kubecek-machov21|Františka Kubečka]] a [[frantiska-zidova|Františky]], dcery Karla Žida z Machova č. 11.
+Matěnovy jsem hledal ve Velkém Poříčí a v Hronově. Dvojice Antonín Matěna, tkadlec z Poříčí, a Marie rozená Paštálková se v zápisech jmenuje Matinna, což je německý přepis téhož jména. Vzali se v Hronově 16. února 1814. Ženich, čtyřiadvacetiletý Anton Matinna, byl synem domkáře Jakuba Matinny z Hronova č. 85. Nevěsta Marie, jednadvacetiletá, byla dcerou podruha [[anton-pastalka|Antona Paštálky]] z Velkého Poříčí č. 77, který byl i svatebním svědkem.[^53-44/23: sňatek Antona Matinny a Marie Paštálkové 16. 2. 1814]
+
+![53-44/23] Svatba Antona Matinny a Marie Paštálkové v Hronově 16. února 1814.
+
+Pár bydlel nejdřív v ženichově domě v Hronově. Tam se 31. března 1817 narodil syn Jakub a za kmotra byl Václav Kindl, sedlák z Velkého Poříčí.[^53-2/112: narození Jakuba Matinny 31. 3. 1817, Hronov č. 85] V roce 1821 už rodina bydlela ve Velkém Poříčí a 28. října se jí narodila dcera [[anna-matenova-1821|Anna]].[^53-22/57: narození Anny Matinny 28. 10. 1821] Dne 9. ledna 1824 se narodil syn Antonín, kmotrem byl znovu Václav Kindl.[^53-22/66: narození Antonia Matinny 9. 1. 1824] Zemřel hned druhý den. Matka Marie zemřela o dva dny později, 12. ledna 1824, na „vnitřní zánět po porodu“. Týž týden, 1. ledna, zemřela při porodu i Anna, „pozůstalá dcera po Antonu Paštálkovi“, zřejmě Mariina sestra.[^53-68/10: úmrtí Marie a Antonia Matinnových a Anny Paštálkové v lednu 1824]
+
+![53-68/10] Tři úmrtí z ledna 1824 ve Velkém Poříčí: Anna, dcera Antona Paštálky, malý Antonín a jeho matka Marie Matinnová.
+
+Antonín ovdověl ve třiatřiceti nebo čtyřiatřiceti letech a po třinácti měsících se oženil znovu. V únoru 1825 si vzal Veroniku, dceru podruha Josefa L… z Velkého Poříčí č. 5. Zápis ho výslovně označuje za vdovce („Inmann und Wittwer“).[^53-47/33: sňatek Antona Matinny, vdovce, a Veroniky, únor 1825] Dceru Veroniku měli 12. června 1825 a ta zemřela po patnácti dnech. Sám Antonín zemřel 1. listopadu 1825 na souchotiny.[^53-68/12: úmrtí Veroniky a Antonína Matinnových 1825]
+
+![53-47/33] Svatba Antona Matinny, vdovce, a Veroniky ve Velkém Poříčí v únoru 1825.
+
+Tady jsem v dřívějších kolech udělal chybu. Slovo „Wittwer“ jsem přečetl jako „Weber“ a ženicha z roku 1825 vyřadil jako jiného, svobodného muže. Teprve smrt Marie v lednu 1824 ukázala, že je to stejný člověk.
+
+> Domněnka: Kateřina, Annina starší sestra, se podle věku (31 let v září 1850) narodila kolem roku 1819, tedy mezi Jakubem a Annou. Její křest jsem nenašel. Zápisy z let 1850 a 1851 navíc uvádějí její rodiče bez křížku, ačkoli oba už od roku 1825 nežili. Nejspíš farář opsal jména z křestního listu, ale jistota to není [?q-barcak-matena-predci].
+
+> Domněnka: Veronika Barčáková mohla být rozená Jelínková; čtení je nejisté [?q-barcak-matena-predci]. U porodu byla porodní bába Alžběta Jirmanová z Machova č. 74. Marie byla dcerou podruha [[frantisek-kubecek-machov21|Františka Kubečka]] a [[frantiska-zidova|Františky]], dcery Karla Žida z Machova č. 11.
 
 Mariin křest jsem našel v machovské knize narozených. Narodila se 26. března 1854 v Machově a o tři dny později ji pokřtili. Číslo domu je v zápisu přepsané, nejspíš je to 21. Otec František Kubeček byl podruh, syn zesnulého [[karel-kubecek-machov19|Karla Kubečka]], chalupníka z Machova č. 19, a [[ludmila-kubeckova-machov19|Ludmily]]. Matka Františka byla dcerou zesnulého [[karel-zid-machov11|Karla Žida]], chalupníka z Machova č. 11, a [[anna-zidova-machov11|Anny]].[^96-4/63: narození Marie Kubečkové 26. 3. 1854]
 
