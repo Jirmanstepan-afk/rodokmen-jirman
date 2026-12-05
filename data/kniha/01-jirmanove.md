@@ -143,6 +143,14 @@ Zkoušel jsem jít o generaci dál. Křest Antonína (kolem roku 1790) ani Marie
 
 ![53-44/18] Svatba Jakuba Matinny z Dolního Adršpachu a Moniky z Hronova č. 85 dne 9. února 1807.
 
+Pak jsem prošel celofarní rejstřík narozených Hronova od roku 1742 do 1834, který sdružuje i obě Poříčí. Pod písmenem M je v letech 1817 až 1819 jediná Matinna: Jakub, narozený 31. března 1817.[^53-4178/101: rejstřík narozených farnosti Hronov, písmeno M, 1817–1819] Kateřina tam není, ani v dalších letech do 1824. Také Antonín s otcem Jakubem se v rejstříku mezi lety 1789 a 1791 nenašel, takže se nenarodil v hronovské farnosti. Dolní Adršpach má vlastní knihu narozených, bez rejstříku. Prošel jsem ji řádek po řádku od prosince 1788 do ledna 1791 a Matinnu jsem v ní nenašel, ale rukopis u příjmení otců čtu nejistě. Nemohu to tedy ani potvrdit, ani vyvrátit.
+
+![53-4178/101] Rejstřík narozených farnosti Hronov, písmeno M, 1817–1819. Jediná Matinna je Jakub 1817, Kateřina tu není.
+
+U Marie Paštálkové jsem v rejstříku pod písmenem P našel jen Annu Ludmilu a Václava Norberta z roku 1791 a Josefa z roku 1793. Rok 1792 je bez Paštálky a Annu Marii z roku 1794 (v zápisu čtu otce Josefa) mezi dcery Antona nepočítám.[^53-4178/116: rejstřík narozených farnosti Hronov, písmeno P, 1791–1793] Marie se tedy nejspíš nenarodila v hronovské farnosti.
+
+![53-4178/116] Rejstřík narozených farnosti Hronov, písmeno P, 1791–1793. Žádná Marie Paštálková.
+
 > Domněnka: Kateřina, Annina starší sestra, se podle věku (31 let v září 1850) narodila kolem roku 1819, tedy mezi Jakubem a Annou. Teď jsem její křest hledal řádek po řádku v Hronově i ve Velkém Poříčí od prosince 1817 do prosince 1820 a v rejstřících i pro roky 1814–1824. Žádná Matinna ani Matěnová, jejíž rodiče by byli Antonín a Marie, tam není. Zápisy z let 1850 a 1851 navíc uvádějí její rodiče bez křížku, ačkoli oba už od roku 1825 nežili. Nejspíš farář opsal jména z křestního listu, ale jistota to není. Proto už Kateřinu k Antonínovi a Marii nepřipojuji jako jistou dceru, jen jako kandidátku [?q-barcak-matena-predci].
 
 > Domněnka: Veronika Barčáková mohla být rozená Jelínková; čtení je nejisté [?q-barcak-matena-predci]. U porodu byla porodní bába Alžběta Jirmanová z Machova č. 74. Marie byla dcerou podruha [[frantisek-kubecek-machov21|Františka Kubečka]] a [[frantiska-zidova|Františky]], dcery Karla Žida z Machova č. 11.

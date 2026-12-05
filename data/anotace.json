@@ -2447,6 +2447,30 @@
     "40 → věk nevěsty 40 let",
     "Johann Klüger, Inmann aus Hronow; Anton Lorenz?, Bauer aus Nieder-Adersbach (?) → svědci: Jan Klüger, podruh z Hronova; Anton L…, sedlák z Dolního Adršpachu"
    ]
+  },
+  "53-4178|101": {
+   "soubor": "img/zdroje/53-4178_s101_anotace.jpg",
+   "plyne": "Negativní nález: v celofarním rejstříku narozených hronovské farnosti (zahrnuje Hronov, Velké Poříčí, Malé Poříčí aj.) pro písmeno M je v letech 1817–1819 jediný zápis příjmení Matinna – Jakub 31. 3. 1817 (matrika II, str. 210), tedy syn Antonína a Marie. Kateřina Matěnová (v kolem 1817–1820 očekávaná podle věku) tu není; stejný výsledek dalo prohlédnutí let 1814–1816 a 1820–1824. Pozor: rukopis rozlišuje Matinna / Matzel / Martinetz obtížně a Kateřina mohla být zapsána pod jiným písmenem (Mattěna, Mašina). Závěr proto není absolutní – větev ub-matena-1814 zůstává odpojená.",
+   "titulek": "Rejstřík narozených farnosti Hronov, lit. M, 1817–1819: Jakub Matinna ano, Kateřina ne",
+   "oznaceno": [
+    "A° 1817 → oddíl roku 1817 – 12 zápisů písmene M (Matzel, Martinetz, Müller, Matinna, Mikulaschek…)",
+    "Matinna Jacob · 31. März · Hronow · Nº II · 210 (?) → Jakub Matěna *31. 3. 1817 Hronov, matrika II, str. 210 – je jediný zápis příjmení Matinna v letech 1817–1819 (je to Jakub, syn Antonína a Marie, viz křest 53-2)",
+    "A° 1818 → rok 1818",
+    "Martinetz Anna (5. Juni) · Martinetz Maria (16. Dec.) · Mikulaschek Franz · Matzel Josepha (?) → 1818: čtyři zápisy, žádný s příjmením Matinna/Mattina – žádná Kateřina Matěnová",
+    "A° 1819: Matzel Josef · Matzel Ludmilla · Müller Josef (?) → 1819: žádná Matinna (Matzel/Müller jsou jiné rodiny)"
+   ]
+  },
+  "53-4178|116": {
+   "soubor": "img/zdroje/53-4178_s116_anotace.jpg",
+   "plyne": "Negativní nález: Marie Paštálková (v 1824 zemřela ve věku 33, v 1814 uvedena jako 21 – tedy narozená 1792/93) není v celofarním rejstříku narozených pod písmenem P: 1791 Anna Ludmila (20. 4.) a Václav Norbert (7. 11.), 1792 nic, 1793 Josef (2. 7.), 1794 Anna Maria (11. 9., matrika II str. 48; v zápisu 53-21 čten otec Josef, matka Dorota – rukopis jen částečně čitelný, tedy ne dcera Antona). Marie se tedy nenarodila ve Velkém Poříčí ani v jiné vsi hronovské farnosti pod jménem Paštálka (výhrada: jiný pravopis, např. pod B – Baschtialka).",
+   "titulek": "Farní rejstřík narozených Hronov 1742–1834, lit. P: Paštálkovi 1791–1793 – žádná Marie",
+   "oznaceno": [
+    "Paschtialka Anna Ludmilla · 20. April 1791 · Gross-Pořičí · Nº II · 28 (?) → Anna Ludmila Paštálková *20. 4. 1791 Velké Poříčí, matrika II, str. 28 (v zápisu 53-21 str. 28 čteno: otec Anton Paštálka, matka Kateřina Paštálková – okraj stránky, jen částečně čitelný)",
+    "Paschtialka Wenzl Norbert · 7. November 1791 · Gross-Pořičí · Nº II · 32 (?) → Václav Norbert Paštálka *7. 11. 1791 Velké Poříčí, II, str. 32 – chlapec, tedy ne Marie",
+    "A° 1792 → rok 1792 – v písmenu P žádný zápis Paschtialka",
+    "Pauliczek · Pinkawa · Müller · Preuss … (?) → 1792: osm zápisů (Pauliček, Pinkava, Müller, Preus…), žádná Paštálková",
+    "Paschtialka Josef · 2. Juli 1793 · Gross-Pořičí · Nº II · 41 (?) → Josef Paštálka *2. 7. 1793 Velké Poříčí, II, str. 41 – jediný Paštálka z roku 1793, chlapec"
+   ]
   }
  }
 }
