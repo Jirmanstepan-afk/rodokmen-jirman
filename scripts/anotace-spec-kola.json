@@ -6292,6 +6292,105 @@
         }
       ],
       "plyne": "Negativní nález: celofarní rejstřík narozených farnosti Náchod 1783–1840 (patří sem i Malé Poříčí, kde Kateřina nemohla být zapsána ve Velkém Poříčí) pod písmenem M v letech 1818–1820 nemá žádnou Kateřinu s příjmením Matinna/Matěna; jediná Kateřina je Martinetzová (1819, jiná rodina). Stejně dopadl i rejstřík 106-9 (1810–1824) pro 1817–1822. Výhrada: rukopis rejstříku nelze všude jistě přečíst a Kateřina mohla být zapsána pod jiným příjmením (Mašín / Mašina)."
+    },
+    {
+      "key": "96-15|59",
+      "src": "img/zdroje/96-15_s059_velky.jpg",
+      "crop": [
+        0,
+        0,
+        2000,
+        319
+      ],
+      "entry": [
+        50,
+        70,
+        1990,
+        300
+      ],
+      "title": "Narození Františka Barčáka – Nízká Srbská č. 43, 2. února 1853",
+      "zdroj": "SOA Zámrsk, sign. 96-15 (Nízká Srbská, narození 1836–1859), snímek 59, spodní zápis (rok 1853)",
+      "marks": [
+        {
+          "box": [
+            59,
+            78,
+            185,
+            185
+          ],
+          "lat": "dne 2ho Února narozen, dne 4ho pokřtěn",
+          "cs": "narozen 2. února, pokřtěn 4. února 1853 (rok je v záhlaví sloupce)",
+          "pos": "top"
+        },
+        {
+          "box": [
+            185,
+            88,
+            370,
+            146
+          ],
+          "lat": "43 Františeg",
+          "cs": "dům č. 43, jméno František; pod jménem pozdější poznámka (čtení nejisté)",
+          "pos": "top",
+          "nejiste": true
+        },
+        {
+          "box": [
+            517,
+            78,
+            996,
+            150
+          ],
+          "lat": "Jacub Barčák, katolík, výměnkář",
+          "cs": "otec Jakub Barčák, výměnkář z NS č. 43",
+          "pos": "top"
+        },
+        {
+          "box": [
+            517,
+            150,
+            996,
+            293
+          ],
+          "lat": "vlastní syn † Jakuba Barčáka … a Veroniky",
+          "cs": "jeho rodiče – zápis je opakuje stejně jako u bratra Vincence (1851); podrobnosti nejisté",
+          "nejiste": true
+        },
+        {
+          "box": [
+            1035,
+            78,
+            1494,
+            244
+          ],
+          "lat": "Kateřina, katolička, vlastní dcera Antonína Matěny, tkadlce a podruha z Velkého Poříčí, a manželky jeho Marie rozené Paštiálkové z Poříčí č. 45 … v zdejším okrese Náchodském",
+          "cs": "matka Kateřina, dcera tkadlce Antonína Matěny z Velkého Poříčí a Marie rozené Paštálkové z Poříčí č. 45 – potvrzuje čtení z roku 1851 (příjmení babičky ‚Paštiálková‘)",
+          "pos": "top"
+        },
+        {
+          "box": [
+            1514,
+            6,
+            1826,
+            215
+          ],
+          "lat": "Josef Plný(?), výměnník z NS č. 39; Anna, manželka Jana Šímy(?), chalupnice z NS č. 61",
+          "cs": "kmotři: Josef (příjmení čteno nejistě), výměnník z NS č. 39, a Anna, manželka chalupníka z NS č. 61 – obě jména nejistá",
+          "nejiste": true
+        },
+        {
+          "box": [
+            1830,
+            78,
+            1982,
+            205
+          ],
+          "lat": "Alžběta Jirmanová, porodní bába z Machova č. 74",
+          "cs": "porodní bába Alžběta Jirmanová z Machova č. 74 (příjmení Jirmanová; příbuznost s mým rodem není doložena)",
+          "pos": "top"
+        }
+      ],
+      "plyne": "Třetí zápis, který pojmenovává Kateřininy rodiče (po sňatku 1850 a narození Vincence 1851): Antonín Matěna, tkadlec z Velkého Poříčí, a Marie rozená Paštiálková z Poříčí č. 45. Přibyl druhý syn František; Kateřinino rodiště zápis neuvádí."
     }
   ]
 }

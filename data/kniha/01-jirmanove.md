@@ -124,6 +124,10 @@ Vincenc se narodil 14. dubna 1851 v Nízké Srbské č. 43. Byl synem výměnká
 
 ![96-15/50] Narození Vincence Barčáka 14. dubna 1851. Farář do něj zapsal i oba páry prarodičů – Barčákovy a Matěnovy.
 
+Vincenc měl bratra. Za dva roky po něm, 2. února 1853, se Jakubovi a Kateřině v Nízké Srbské č. 43 narodil syn [[frantisek-barcak-1853|František]], pokřtěn byl 4. února.[^96-15/59: narození Františka Barčáka 2. 2. 1853] Farář v zápise potřetí opakuje, že Kateřina je dcera tkadlce Antonína Matěny z Velkého Poříčí a Marie rozené Paštiálkové z Poříčí č. 45. Přibylo jen upřesnění, že jde o poříčské rodiny „v zdejším okrese Náchodském“. Kateřinino rodiště tam není. Porodní bába se jmenovala Alžběta Jirmanová a bydlela v Machově č. 74. Pod Františkovým jménem je malá pozdější poznámka s křížkem a datem. Nedokázal jsem ji přečíst, a tak jeho úmrtí nezapisuji. V dalších zápisech Nízké Srbské do listopadu 1859 už jiné dítě Jakuba a Kateřiny není.
+
+![96-15/59] Narození Františka Barčáka 2. února 1853. Matka je opět dcera Antonína Matěny a Marie Paštiálkové z Poříčí č. 45.
+
 Matěnovy jsem hledal ve Velkém Poříčí a v Hronově. Dvojice Antonín Matěna, tkadlec z Poříčí, a Marie rozená Paštálková se v zápisech jmenuje Matinna, což je německý přepis téhož jména. Vzali se v Hronově 16. února 1814. Ženich, čtyřiadvacetiletý Anton Matinna, byl synem domkáře Jakuba Matinny z Hronova č. 85. Nevěsta Marie, jednadvacetiletá, byla dcerou podruha [[anton-pastalka|Antona Paštálky]] z Velkého Poříčí č. 77, který byl i svatebním svědkem.[^53-44/23: sňatek Antona Matinny a Marie Paštálkové 16. 2. 1814]
 
 ![53-44/23] Svatba Antona Matinny a Marie Paštálkové v Hronově 16. února 1814.
