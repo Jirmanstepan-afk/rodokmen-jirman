@@ -1140,6 +1140,13 @@
    "nazev": "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 53-21 (poř.č. 3674), 1784-1804",
    "popis": "římskokatolická matrika NAROZENÝCH, římskokatolický index NAROZENÝCH, Velké Poříčí (5.1784-9.1804)",
    "url": "https://aron.vychodoceskearchivy.cz/apu/044afdf3-8720-4153-abe8-6a25637a6929"
+  },
+  "106-88": {
+   "apu": "4133ef67-614e-45d1-827f-c0de145c96ef",
+   "dao": "4133ef67-614e-45d1-827f-c0de145c96ef",
+   "nazev": "Státní oblastní archiv v Hradci Králové: Sbírka matrik Východočeského kraje, sign.: 106-88 (poř.č. 7648), 1783-1840",
+   "popis": "římskokatolický index NAROZENÝCH, farnost (Babí, Běloves, Bražec, Česká Čermná, Dobrošov, Dolní Radechová, Jizbice, Kramolna, Lipí, Malá Čermná, Malé Poříčí, Náchod - Horské předměstí, Náchod - Krajské předměstí, Náchod - město, Náchod - zámek, Pavlišov, Plhov, Pod Rozkoší, Pruty, Staré Město nad Metují, Trubějov, Vysokov)",
+   "url": "https://aron.vychodoceskearchivy.cz/apu/4133ef67-614e-45d1-827f-c0de145c96ef"
   }
  },
  "aliasy": {
@@ -1148,6 +1155,14 @@
   "13-7528|s. 106": 117
  },
  "snimky": {
+  "106-88|44": {
+   "signatura": "106-88",
+   "snimek": 44,
+   "url": "https://aron.vychodoceskearchivy.cz/apu/4133ef67-614e-45d1-827f-c0de145c96ef/dao/4133ef67-614e-45d1-827f-c0de145c96ef/file/e7c1898d-a1a5-42d0-b0d0-cf57de965ffd",
+   "vyrez": "celá strana",
+   "nahled": "img/zdroje/106-88_s044.jpg",
+   "velky": "img/zdroje/106-88_s044_velky.jpg"
+  },
   "117-1|137": {
    "signatura": "117-1",
    "snimek": 137,

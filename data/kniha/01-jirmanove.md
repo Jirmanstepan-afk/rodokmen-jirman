@@ -151,6 +151,10 @@ U Marie Paštálkové jsem v rejstříku pod písmenem P našel jen Annu Ludmilu
 
 ![53-4178/116] Rejstřík narozených farnosti Hronov, písmeno P, 1791–1793. Žádná Marie Paštálková.
 
+Pak jsem zkusil sousední farnost. Malé Poříčí patřilo do roku 1879 k Náchodu, takže Kateřina mohla být pokřtěna tam. V náchodských rejstřících narozených jsem pod písmenem M prošel léta 1817 až 1822 a žádnou Kateřinu Matinnu ani Matěnovou jsem nenašel. Jediná Kateřina na M je v roce 1819 Martinetzová, ale to je jiná rodina.[^106-88/44: index narozených farnosti Náchod, M, 1819–1820] Marii Paštálkovou jsem v náchodském rejstříku pod P v letech 1791 až 1793 také nenašel. Rukopis obou rejstříků čtu místy nejistě, takže ani tohle není konečné.
+
+![106-88/44] Index narozených farnosti Náchod, písmeno M, 1819–1820. Kateřina Matěnová tu není.
+
 > Domněnka: Kateřina, Annina starší sestra, se podle věku (31 let v září 1850) narodila kolem roku 1819, tedy mezi Jakubem a Annou. Teď jsem její křest hledal řádek po řádku v Hronově i ve Velkém Poříčí od prosince 1817 do prosince 1820 a v rejstřících i pro roky 1814–1824. Žádná Matinna ani Matěnová, jejíž rodiče by byli Antonín a Marie, tam není. Zápisy z let 1850 a 1851 navíc uvádějí její rodiče bez křížku, ačkoli oba už od roku 1825 nežili. Nejspíš farář opsal jména z křestního listu, ale jistota to není. Proto už Kateřinu k Antonínovi a Marii nepřipojuji jako jistou dceru, jen jako kandidátku [?q-barcak-matena-predci].
 
 > Domněnka: Veronika Barčáková mohla být rozená Jelínková; čtení je nejisté [?q-barcak-matena-predci]. U porodu byla porodní bába Alžběta Jirmanová z Machova č. 74. Marie byla dcerou podruha [[frantisek-kubecek-machov21|Františka Kubečka]] a [[frantiska-zidova|Františky]], dcery Karla Žida z Machova č. 11.
